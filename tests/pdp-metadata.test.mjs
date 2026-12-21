@@ -1,9 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { pdpProducts, pdpPath } from '../tools/pdp-metadata/pdp-metadata.js';
+import { pdpProducts, pdpPath, skuPrefixOf } from '../tools/pdp-metadata/pdp-metadata.js';
 
-const seeds = pdpProducts(fs.readFileSync('demo/seed/catalog/catalog-source.csv', 'utf8'));
+const prefix = skuPrefixOf(JSON.parse(fs.readFileSync('demo/seed/settings.json', 'utf8')));
+const seeds = pdpProducts(fs.readFileSync('demo/seed/catalog/catalog-source.csv', 'utf8'), prefix);
 
 test('seed sheet yields one PDP per configurable/simple product', () => {
   assert.equal(seeds.length, 58);
@@ -11,7 +12,7 @@ test('seed sheet yields one PDP per configurable/simple product', () => {
 });
 
 test('PDP path matches getProductLink shape', () => {
-  assert.equal(pdpPath('casa-dorada-blend', 'FRE-COF-CD'), '/products/casa-dorada-blend/fre-cof-cd');
+  assert.equal(pdpPath('casa-dorada-blend', 'FRS-FRE-COF-CD'), '/products/casa-dorada-blend/frs-fre-cof-cd');
 });
 
 test('committed metadata.json covers every PDP URL', () => {

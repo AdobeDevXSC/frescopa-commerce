@@ -10,7 +10,7 @@ Dependency-free; needs Node 18+. Not served (`tools/pdp-metadata/**` is in `.hlx
 
 One row per PDP: the 58 configurable and simple products in `demo/seed/catalog/catalog-source.csv`
 (variants share their parent's page). URLs use the same shape as `getProductLink()` in
-`scripts/commerce.js`: `/products/{url_key}/{sku}`, lowercased (e.g. `/products/casa-dorada-blend/fre-cof-cd`).
+`scripts/commerce.js`: `/products/{url_key}/{sku}`, lowercased, where the SKU carries the sync's `skuPrefix` from `demo/seed/settings.json` (e.g. `/products/casa-dorada-blend/frs-fre-cof-cd`).
 
 ## Run
 
@@ -21,10 +21,10 @@ node pdp-metadata.js [--config=<path-or-url>] [--origin=<site origin>] [--out=me
 
 - Reads the ACO endpoint and `headers.all`/`headers.cs` from the repo's `config.json` (`public.default`).
 - Queries ACO read-only for each SKU (`meta_title`, `meta_description`, `meta_keyword`, price, images, variants).
-  If a SKU is missing from ACO, it falls back to the seed sheet name and short description and warns.
+  If a SKU is missing from ACO, it falls back to the seed sheet name and short description and warns; it also warns about SKUs with no ACO price.
 - Default `og:url` origin is the `main` `.aem.live` site; pass `--origin` for the production domain.
-- Prices: used from ACO when it returns them; otherwise offers fall back to `guest_price` from the seed sheet (per variant for configurables).
-- Images: used from ACO unless missing or still a frescopa-v2 URL, in which case the AEM Assets URL from `demo/seed/catalog/image-urls.json` is used.
+- Prices and images come from ACO (guest price book, AEM Assets URLs).
+- Keywords are empty where ACO has no `metaKeyword`; nothing is invented.
   image sync so they point at this site's images.
 
 `npm test` at the repo root checks that `metadata.json` covers every PDP URL.

@@ -54,61 +54,18 @@ export function parseCsv(text) {
   return body.map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ''])));
 }
 
-/** PDP rows (configurable + simple) from the catalog source sheet. */
-export function pdpProducts(csvText) {
-  const rows = parseCsv(csvText);
-  return rows
+/** PDP rows (configurable + simple) from the catalog source sheet; SKUs get the sync's prefix. */
+export function pdpProducts(csvText, skuPrefix = '') {
+  return parseCsv(csvText)
     .filter((r) => r.sku && r.type !== 'variant')
     .map((r) => ({
-      sku: r.sku,
-      urlKey: r.url_key,
-      name: r.name,
-      shortDescription: r.short_description,
-      price: r.guest_price,
-      imageFile: r.image_file,
-      variants: rows.filter((v) => v.type === 'variant' && v.parent_sku === r.sku)
-        .map((v) => ({
-          sku: v.sku, name: v.name, price: v.guest_price, imageFile: v.image_file,
-        })),
+      sku: `${skuPrefix}${r.sku}`, urlKey: r.url_key, name: r.name, shortDescription: r.short_description,
     }));
 }
 
-const isV2Image = (url = '') => /frescopa-v2--/.test(url);
-
-/** ACO can still serve v2 image URLs; image-urls.json maps seed image files to AEM Assets URLs. */
-function assetUrl(imageUrls, file, acoUrl) {
-  return (!acoUrl || isV2Image(acoUrl)) && imageUrls[file] ? imageUrls[file] : acoUrl;
-}
-
-const hasPrice = (v) => v.product?.price?.final?.amount;
-
-/** ACO has no guest prices until the catalog sync lands; use the seed sheet's guest_price then. */
-function withSeedPrices(seed, p, variants, currency, imageUrls) {
-  const amount = (value) => ({ final: { amount: { value: Number(value), currency } } });
-  if (variants.some(hasPrice) || p?.price || p?.priceRange) {
-    return {
-      p,
-      variants: variants.map(({ product: v }) => {
-        const file = seed.variants.find((sv) => sv.sku.toLowerCase() === v.sku.toLowerCase())?.imageFile;
-        return { product: { ...v, images: [{ url: assetUrl(imageUrls, file, v.images?.[0]?.url) }] } };
-      }),
-    };
-  }
-  if (seed.variants.length) {
-    return {
-      p,
-      variants: seed.variants.filter((v) => v.price).map((v) => ({
-        product: {
-          sku: v.sku,
-          name: v.name,
-          inStock: true,
-          images: [{ url: imageUrls[v.imageFile] }],
-          price: amount(v.price),
-        },
-      })),
-    };
-  }
-  return { p: { ...p, price: seed.price ? amount(seed.price) : undefined }, variants };
+/** skuPrefix from demo/seed/settings.json, applied by the catalog sync (demo/lib/mapping.mjs). */
+export function skuPrefixOf(settings) {
+  return settings.settings.data.find((r) => r.key === 'skuPrefix')?.value || '';
 }
 
 /** Same shape as getProductLink() in scripts/commerce.js. */
@@ -161,16 +118,16 @@ export function jsonLd(p, url, variants) {
   return JSON.stringify(schema);
 }
 
-/** Builds one bulk-metadata row. `acoProduct` is null when ACO does not have the SKU yet. */
-export function buildRow(seed, acoProduct, acoVariants, origin, currency = 'USD', imageUrls = {}) {
-  const { p, variants } = withSeedPrices(seed, acoProduct || {}, acoVariants, currency, imageUrls);
+/** Builds one bulk-metadata row. `acoProduct` is null when ACO does not have the SKU. */
+export function buildRow(seed, acoProduct, variants, origin) {
+  const p = acoProduct || {};
   const urlPath = pdpPath(p.urlKey || seed.urlKey, seed.sku);
   const url = `${origin}${urlPath}`;
   const title = decode(p.metaTitle || p.name || seed.name);
   let description = clean(p.metaDescription || p.shortDescription || seed.shortDescription
     || p.description);
   if (description.length > 200) description = `${description.slice(0, 197)}...`;
-  let image = assetUrl(imageUrls, seed.imageFile, p.images?.[0]?.url) || '';
+  let image = p.images?.[0]?.url || '';
   if (image.startsWith('//')) image = `https:${image}`;
   const product = {
     ...p, name: p.name || seed.name, sku: seed.sku, image, description,
@@ -232,10 +189,9 @@ async function main() {
   const origin = (args.origin || DEFAULT_ORIGIN).replace(/\/$/, '');
   const out = args.out || path.join(here, 'metadata.json');
   const seedCsv = path.join(root, 'demo/seed/catalog/catalog-source.csv');
-  const seeds = pdpProducts(fs.readFileSync(seedCsv, 'utf8'));
+  const settings = JSON.parse(fs.readFileSync(path.join(root, 'demo/seed/settings.json'), 'utf8'));
+  const seeds = pdpProducts(fs.readFileSync(seedCsv, 'utf8'), skuPrefixOf(settings));
   const config = await loadConfig(args.config);
-  const imageUrls = JSON.parse(fs.readFileSync(path.join(root, 'demo/seed/catalog/image-urls.json'), 'utf8'));
-  const currency = config.analytics?.['base-currency-code'] || 'USD';
 
   const found = new Map();
   const variantsBySku = new Map();
@@ -249,12 +205,14 @@ async function main() {
     batch.forEach((s, j) => variantsBySku.set(s.sku, data[`v${j}`]?.variants || []));
   }
 
-  const rows = seeds.map((s) => buildRow(s, found.get(s.sku.toLowerCase()), variantsBySku.get(s.sku) || [], origin, currency, imageUrls));
+  const rows = seeds.map((s) => buildRow(s, found.get(s.sku.toLowerCase()), variantsBySku.get(s.sku) || [], origin));
   fs.writeFileSync(out, `${JSON.stringify(toSheet(rows), null, 2)}\n`);
 
   const missing = seeds.filter((s) => !found.has(s.sku.toLowerCase())).map((s) => s.sku);
+  const noPrice = rows.filter((r) => !JSON.parse(r['json-ld']).offers.length).map((r) => r.sku);
   console.log(`Wrote ${rows.length} PDP rows to ${out} (${seeds.length} expected)`);
   if (missing.length) console.warn(`Not in ACO, seed-sheet fallback used for: ${missing.join(', ')}`);
+  if (noPrice.length) console.warn(`No ACO price for: ${noPrice.join(', ')}`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
