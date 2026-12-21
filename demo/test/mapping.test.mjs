@@ -220,6 +220,8 @@ test('toFeedProducts: two-axis coffee expands to a parent with configurations an
   assert.equal(kids.length, 2);
   assert.equal(kids[0].sku, 'P-COF-CD-12-WB');
   assert.deepEqual(kids[0].links, [{ type: 'VARIANT_OF', sku: 'P-COF-CD' }]);
+  assert.ok(kids.every((k) => Array.isArray(k.visibleIn) && k.visibleIn.length === 0), 'variants are not visible on their own');
+  assert.deepEqual(parent.visibleIn, ['CATALOG', 'SEARCH']);
   assert.deepEqual(kids[0].attributes, [
     { code: 'brand', values: ['Frescopa'] },
     { code: 'category', values: ['Coffee'] },
