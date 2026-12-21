@@ -52,6 +52,6 @@ test('applyOverrides fills blanks only and the committed CSV has prices and note
     sku: 'A', guest_price: '9.00', description: 'keep', notes: 'placeholder',
   });
   const rows = parseCsv(fs.readFileSync(path.join(dir, 'catalog-source.csv'), 'utf8'));
-  assert.equal(rows.filter((r) => r.type !== 'configurable' && !r.guest_price).length, 2);
+  assert.equal(rows.filter((r) => r.type !== 'configurable' && !r.guest_price).length, 0);
   assert.ok(rows.every((r) => r.notes === 'from-v2' || r.notes === 'placeholder'));
 });
