@@ -62,8 +62,8 @@ test('loadImageUrls accepts strings or { url } and tolerates a missing file', ()
   assert.deepEqual(loadImageUrls(path.join(dir, 'nope.json')), {});
 });
 
-test('committed catalog-source.csv only lacks prices for the known unpriced SKUs', () => {
+test('committed catalog-source.csv has a guest_price on every row that needs one', () => {
   const real = parseCsv(fs.readFileSync(path.join(dir, 'catalog-source.csv'), 'utf8'));
   const { missingPrices } = buildProducts(real, { placeholderImages: true, allowMissingPrices: true });
-  assert.ok(missingPrices.length <= 2, `unexpected unpriced SKUs: ${missingPrices}`);
+  assert.deepEqual(missingPrices, []);
 });
