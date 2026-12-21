@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  toFeedProduct, toFeedPrices, toFeedPriceBooks, toFeedMetadata, hashOf, round2, prefixed,
+  toFeedProduct, toFeedProducts, toFeedPrices, toFeedPriceBooks, toFeedMetadata, hashOf, round2, prefixed,
 } from '../lib/mapping.mjs';
 
 const settings = { locale: 'en-US', skuPrefix: 'P-' };
@@ -152,4 +152,115 @@ test('hashOf: stable sha1 and sensitive to change', () => {
   assert.equal(hashOf({ a: 1 }), hashOf({ a: 1 }));
   assert.notEqual(hashOf({ a: 1 }), hashOf({ a: 2 }));
   assert.match(hashOf('x'), /^[0-9a-f]{40}$/);
+});
+
+const books2 = [{ priceBookId: 'guest' }, { priceBookId: 'member', derivedFrom: 'guest', adjustPercent: -15 }];
+const guest = (regular) => [{ priceBookId: 'guest', regular }];
+
+const coffee = {
+  sku: 'COF-CD',
+  name: 'Classic Dark',
+  urlKey: 'classic-dark',
+  status: 'ENABLED',
+  brand: 'Frescopa',
+  category: 'Coffee',
+  description: 'Dark roast.',
+  images: [{ url: 'https://x/cd.jpg' }],
+  options: [
+    {
+      code: 'size', label: 'Size', type: 'CONFIGURABLE', values: [{ id: '12', label: '12 oz' }, { id: '2lb', label: '2 lb' }],
+    },
+    {
+      code: 'grind', label: 'Grind', type: 'CONFIGURABLE', values: [{ id: 'wb', label: 'Whole bean' }, { id: 'dr', label: 'Drip' }],
+    },
+  ],
+  variants: [
+    {
+      sku: 'COF-CD-12-WB', name: 'Classic Dark 12 oz Whole bean', urlKey: 'classic-dark-12-wb', status: 'ENABLED', optionValues: { size: '12', grind: 'wb' }, prices: guest(14),
+    },
+    {
+      sku: 'COF-CD-2LB-DR', name: 'Classic Dark 2 lb Drip', urlKey: 'classic-dark-2lb-dr', status: 'ENABLED', optionValues: { size: '2lb', grind: 'dr' }, prices: guest(40), description: 'Own text.',
+    },
+  ],
+};
+
+test('toFeedProducts: simple product stays a single product without configurations or links', () => {
+  const out = toFeedProducts(base, { settings });
+  assert.deepEqual(out, [toFeedProduct(base, { settings })]);
+  assert.equal('configurations' in out[0], false);
+  assert.equal('links' in out[0], false);
+});
+
+test('toFeedProducts: two-axis coffee expands to a parent with configurations and VARIANT_OF children', () => {
+  const [parent, ...kids] = toFeedProducts(coffee, { settings });
+  assert.equal(parent.sku, 'P-COF-CD');
+  assert.equal('links' in parent, false);
+  assert.deepEqual(parent.configurations, [
+    {
+      attributeCode: 'size',
+      label: 'Size',
+      type: 'CONFIGURABLE',
+      defaultVariantReferenceId: 'COF-CD-size-12',
+      values: [
+        { variantReferenceId: 'COF-CD-size-12', label: '12 oz' },
+        { variantReferenceId: 'COF-CD-size-2lb', label: '2 lb' },
+      ],
+    },
+    {
+      attributeCode: 'grind',
+      label: 'Grind',
+      type: 'CONFIGURABLE',
+      defaultVariantReferenceId: 'COF-CD-grind-wb',
+      values: [
+        { variantReferenceId: 'COF-CD-grind-wb', label: 'Whole bean' },
+        { variantReferenceId: 'COF-CD-grind-dr', label: 'Drip' },
+      ],
+    },
+  ]);
+  assert.equal(kids.length, 2);
+  assert.equal(kids[0].sku, 'P-COF-CD-12-WB');
+  assert.deepEqual(kids[0].links, [{ type: 'VARIANT_OF', sku: 'P-COF-CD' }]);
+  assert.deepEqual(kids[0].attributes, [
+    { code: 'brand', values: ['Frescopa'] },
+    { code: 'category', values: ['Coffee'] },
+    { code: 'size', values: ['12 oz'], variantReferenceId: 'COF-CD-size-12' },
+    { code: 'grind', values: ['Whole bean'], variantReferenceId: 'COF-CD-grind-wb' },
+  ]);
+  assert.equal(kids[0].description, 'Dark roast.');
+  assert.deepEqual(kids[0].images, [{ url: 'https://x/cd.jpg', roles: ['BASE', 'SMALL', 'THUMBNAIL'] }]);
+  assert.equal(kids[1].description, 'Own text.');
+  assert.equal(hasUndefined(parent) || kids.some(hasUndefined), false);
+});
+
+test('toFeedProducts: colour-swatch product keeps colorHex and uses SWATCH type', () => {
+  const kettle = {
+    sku: 'KTL-X',
+    name: 'Kettle',
+    urlKey: 'kettle',
+    status: 'ENABLED',
+    options: [{
+      code: 'color', label: 'Color', type: 'SWATCH', values: [{ id: 'CRM', label: 'Cream', colorHex: '#F5EBDD' }, { id: 'SLT', label: 'Slate', colorHex: '#4A545C' }],
+    }],
+    variants: [
+      {
+        sku: 'KTL-X-CRM', name: 'Kettle Cream', urlKey: 'kettle-cream', status: 'ENABLED', optionValues: { color: 'CRM' }, prices: guest(50), images: [{ url: 'https://x/crm.jpg' }],
+      },
+    ],
+  };
+  const [parent, kid] = toFeedProducts(kettle, { settings });
+  assert.equal(parent.configurations[0].type, 'SWATCH');
+  assert.deepEqual(parent.configurations[0].values[1], { variantReferenceId: 'KTL-X-color-SLT', label: 'Slate', colorHex: '#4A545C' });
+  assert.deepEqual(kid.images, [{ url: 'https://x/crm.jpg', roles: ['BASE', 'SMALL', 'THUMBNAIL'] }]);
+  assert.deepEqual(kid.attributes, [{ code: 'color', values: ['Cream'], variantReferenceId: 'KTL-X-color-CRM' }]);
+});
+
+test('toFeedPrices: configurable parent is skipped; variants get guest and derived member prices', () => {
+  const out = toFeedPrices(coffee, { settings, priceBooks: books2 });
+  assert.deepEqual(out, [
+    { sku: 'P-COF-CD-12-WB', priceBookId: 'guest', regular: 14 },
+    { sku: 'P-COF-CD-12-WB', priceBookId: 'member', regular: 11.9 },
+    { sku: 'P-COF-CD-2LB-DR', priceBookId: 'guest', regular: 40 },
+    { sku: 'P-COF-CD-2LB-DR', priceBookId: 'member', regular: 34 },
+  ]);
+  assert.equal(out.some((p) => p.sku === 'P-COF-CD'), false);
 });

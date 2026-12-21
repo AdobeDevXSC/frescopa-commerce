@@ -19,7 +19,7 @@ export function printReport(result, catalog) {
 async function main() {
   const args = parseArgs();
   if (args.help) { console.log(HELP); return; }
-  const catalog = await loadCatalog({ source: args.source });
+  const catalog = await loadCatalog({ source: args.source, dir: args['seed-dir'] });
   const result = validateCatalog({ schema: loadSchema(), ...catalog });
   printReport(result, catalog);
   if (!result.ok) process.exitCode = 1;

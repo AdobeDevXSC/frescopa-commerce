@@ -16,7 +16,7 @@ async function main() {
   const args = parseArgs();
   if (args.help || (!args.yes && !args['dry-run'])) { console.log(HELP); if (!args.help) process.exitCode = 1; return; }
   const cfg = acoConfig();
-  const catalog = await loadCatalog({ source: args.source });
+  const catalog = await loadCatalog({ source: args.source, dir: args['seed-dir'] });
   const { locale, skuPrefix } = catalog.settings;
   if (!skuPrefix) throw new Error('settings › skuPrefix is empty; refusing to reset without a demo SKU prefix.');
   const state = readState(cfg.tenantId);

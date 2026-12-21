@@ -66,8 +66,8 @@
     ]
   },
   "metadata": {
-    "total": 2,
-    "limit": 2,
+    "total": 8,
+    "limit": 8,
     "offset": 0,
     "data": [
       {
@@ -86,6 +86,60 @@
         "filterable": "true",
         "searchable": "true",
         "sortable": "true",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "collection",
+        "label": "Collection",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "size",
+        "label": "Size",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "pack",
+        "label": "Pack",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "color",
+        "label": "Color",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "badge",
+        "label": "Badge",
+        "dataType": "TEXT",
+        "filterable": "false",
+        "searchable": "true",
+        "sortable": "false",
         "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
       }
     ]

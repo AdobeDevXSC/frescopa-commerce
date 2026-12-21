@@ -25,12 +25,30 @@ Multi-sheet with these tabs (a single plain sheet is read as the `settings` tab)
 | --- | --- | --- |
 | `settings` | `key`, `value` | Keys: `locale` (default `en-US`), `skuPrefix` (prepended to every SKU at sync, so demos on a shared tenant do not collide), `catalogViewId`, `defaultPriceBookId` (defaults to the first price book), `customer`, `label`, `demoId`. Other keys are kept as-is. |
 | `price-books` | `priceBookId`, `name`, `currency`, `shopperGroup`, `derivedFrom`, `adjustPercent` | `currency` defaults to USD. `derivedFrom` + `adjustPercent` computes a book from another one (14.99 at -15 gives 12.74). A price set explicitly on the product wins over a derived one. `shopperGroup` ties the book to a customer group for segment pricing. |
-| `metadata` | `code`, `label`, `dataType`, `filterable`, `searchable`, `sortable`, `visibleIn` | One row per ACO attribute. `dataType` defaults to TEXT. Booleans accept `true`, `yes`, `y`, `1`, `x`. `visibleIn` is a comma list (default `PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS`). Every attribute code used on a product must have a row; add `brand` and `category` rows to make them filterable. |
+| `metadata` | `code`, `label`, `dataType`, `filterable`, `searchable`, `sortable`, `visibleIn` | One row per ACO attribute. `dataType` defaults to TEXT. Booleans accept `true`, `yes`, `y`, `1`, `x`. `visibleIn` is a comma list (default `PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS`). Every attribute code used on a product (or option) must have a row; add `brand` and `category` rows to make them filterable. The seed also defines `collection`, `size`, `grind`, `pack` and `color` (filterable) and `badge` (not filterable, used by listing badges). |
 | `shoppers` | `email`, `name`, `group` | Demo shoppers and their segment (matches `shopperGroup`). |
 
 ## Editing products
 
 Open a document under `/products` in the form editor: fill in sku, name, urlKey (lowercase, digits, hyphens; the storefront builds `/products/{urlKey}/{sku}` from it, and it is sent to ACO as `slug`), status, category, brand, descriptions, `visibleIn` (CATALOG_AND_SEARCH, CATALOG, SEARCH, HIDDEN), images (https URLs; the first image becomes BASE, SMALL, THUMBNAIL), prices (one per price book id) and extra attributes (code + value). SKUs and URL keys must be unique across the catalog. Save, then run `npm run validate`.
+
+## Configurable products (options and variants)
+
+A product document can describe a configurable product: add `options[]` and `variants[]` to the same document. The sync expands it into one ACO parent plus one child product per variant.
+
+- `options[]`: `{code, label, type, values[]}`. `type` is `CONFIGURABLE` or `SWATCH`; each value is `{id, label, colorHex?}` (SWATCH values need `colorHex`). Every option `code` needs a row in the `metadata` tab (for example `size`, `grind`, `pack`, `color`).
+- `variants[]`: `{sku, name, urlKey, status, optionValues, images[], prices[], attributes[]}`. `optionValues` maps each option code to a value id (`{"size": "12", "grind": "wb"}`). Variant SKUs and URL keys are unique across the whole catalog, and each option combination is used once.
+- **Prices go on the variants.** `prices` is required only when there are no variants, and a configurable product with its own `prices` fails validation (ACO configurable parents carry no price). `member` is still derived from `guest` per variant.
+- **Parent** (`FRS-<sku>`): gets `configurations[]` (`attributeCode`, `label`, `type`, `defaultVariantReferenceId` = first value, `values[]` with `variantReferenceId` and `colorHex`). `variantReferenceId` is `<parentSku>-<code>-<valueId>` (no SKU prefix).
+- **Children** (`FRS-<variant sku>`): carry `attributes[{code, values:[value label], variantReferenceId}]` for each option and `links: [{type: "VARIANT_OF", sku: "FRS-<parent sku>"}]`. They inherit the parent's `brand`, `category`, `description`, `shortDescription`, `visibleIn` and `images` when the variant omits them.
+- **State, reset and verify** work on the emitted products, so each parent and child has its own hash. `verify` expects parents and simple products as search hits and checks each variant's price per price book through `ComplexProductView.variants` (that query is not yet exercised against a live tenant).
+- **DA round trip:** `seed:push` writes the nested `options`/`variants` as linked blocks in the structured-content HTML and they read back intact, except that DA turns numeric-looking strings (`"12"`) into numbers; the loader converts option value ids back to strings (`normalizeProduct`). The form editor cannot render the free-keyed `optionValues` object well, so edit variants in the JSON seed or the HTML document directly.
+
+To try it without touching the seed, point any command at another directory: `npm run sync -- --source=local --seed-dir=test/fixtures/configurable --dry-run` lists the parent (`configurable: size×2, grind×2`) and its children (`VARIANT_OF <parent>`).
+
+### Categories
+
+`category` is a fixed list in the schema enum (`demo/schema/aco-product.schema.json`, the only place to edit): Coffee, Tea, Drinkware, Equipment, Pantry & Treats, Gifts. The family mapping (COF/RSV/ORG → Coffee, TEA → Tea, DRK → Drinkware, EQP/GRD/ESP/SSB/STV/SCL/BAT/ACC/STG → Equipment, PAN → Pantry & Treats, GFT → Gifts) is a proposal awaiting approval. The previous values (Coffee Machines, Bagged Coffee, Coffee Pods, Bundles, Accessories) stay in the enum only until the current seed products are replaced.
 
 ## ACO prerequisites
 
@@ -48,7 +66,7 @@ Run from `demo/`.
 
 | Command | What it does | Flags |
 | --- | --- | --- |
-| `npm run validate` | Schema and cross-document checks (duplicate SKUs/URL keys, unknown price books or attributes) | `--source=local\|da` |
+| `npm run validate` | Schema and cross-document checks (duplicate SKUs/URL keys, unknown price books or attributes) | `--source=local\|da`, `--seed-dir=<dir>` (with local) |
 | `npm run sync` | Push attribute metadata, price books, products and prices to ACO, in that order; only changes are sent | `--source=local\|da`, `--dry-run` (no ACO calls, credentials optional), `--prune` (delete demo SKUs, prices, books and attributes that disappeared), `--force` (resend everything), `--debug` |
 | `npm run verify` | Query the storefront GraphQL per price book and check every searchable demo SKU and its price | `--source=local\|da`, `--view=<catalogViewId>` (default: settings) |
 | `npm run reset` | Delete this demo's prices and products (only SKUs starting with `skuPrefix`) | `--yes` (required), `--all` (also price books and attributes), `--dry-run`, `--source=local\|da` |
@@ -56,7 +74,7 @@ Run from `demo/`.
 | `npm run seed:from-live` | Rebuild `demo/seed/products` from the live Fréscopa catalog | none |
 | `npm test` / `npm run lint` | Unit tests (node:test) / ESLint for the demo tooling | |
 
-`--source=local` reads `demo/seed`; the default reads DA. Last-synced hashes are kept in `demo/.state/<tenant>.json` (gitignored); delete it or use `--force` to resend everything.
+`--source=local` reads `demo/seed` (or `--seed-dir=<dir>`); the default reads DA. Last-synced hashes are kept in `demo/.state/<tenant>.json` (gitignored); delete it or use `--force` to resend everything.
 
 ## Limits
 

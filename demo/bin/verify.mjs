@@ -10,7 +10,9 @@ Needs ACO_TENANT_ID, ACO_REGION, ACO_ENVIRONMENT and a catalog view id (settings
 
 const QUERY = `query($page: Int!) { productSearch(phrase: "", page_size: 100, current_page: $page) {
   total_count page_info { total_pages }
-  items { productView { sku name ... on SimpleProductView { price { final { amount { value currency } } } } } } } }`;
+  items { productView { sku name
+    ... on SimpleProductView { price { final { amount { value currency } } } }
+    ... on ComplexProductView { variants { variants { product { sku price { final { amount { value currency } } } } } } } } } } }`;
 
 async function search(endpoint, headers) {
   const found = new Map();
@@ -23,7 +25,11 @@ async function search(endpoint, headers) {
     const body = await res.json();
     if (!res.ok || !body.data) throw new Error(`GraphQL ${res.status}: ${JSON.stringify(body.errors || body).slice(0, 400)}`);
     const { items, page_info: info } = body.data.productSearch;
-    items.forEach(({ productView: v }) => found.set(v.sku, v.price?.final?.amount?.value));
+    items.forEach(({ productView: v }) => {
+      found.set(v.sku, v.price?.final?.amount?.value);
+      // Configurable parents have no price; each variant is checked instead.
+      (v.variants?.variants || []).forEach(({ product: p }) => found.set(p.sku, p.price?.final?.amount?.value));
+    });
     if (page >= (info?.total_pages || 1)) break;
   }
   return found;
@@ -33,12 +39,17 @@ async function main() {
   const args = parseArgs();
   if (args.help) { console.log(HELP); return; }
   const cfg = acoConfig();
-  const catalog = await loadCatalog({ source: args.source });
+  const catalog = await loadCatalog({ source: args.source, dir: args['seed-dir'] });
   const viewId = args.view || catalog.settings.catalogViewId;
   if (!viewId) throw new Error('No catalog view id. Create one in ACO, then set settings › catalogViewId (or pass --view=).');
   const endpoint = graphqlEndpoint(cfg);
   const feeds = buildFeeds(catalog);
-  const expected = feeds.products.filter((p) => p.value.status === 'ENABLED' && p.value.visibleIn.includes('SEARCH')).map((p) => p.key);
+  // Variants are returned inside their parent, so only parents and simple products are expected as search hits.
+  const expected = feeds.products
+    .filter((p) => p.value.status === 'ENABLED' && p.value.visibleIn.includes('SEARCH') && !p.value.links?.length)
+    .map((p) => p.key);
+
+  const variantSkus = new Set(feeds.products.filter((p) => p.value.links?.length).map((p) => p.key));
 
   let problems = 0;
   for (const book of catalog.priceBooks) {
@@ -47,9 +58,11 @@ async function main() {
     });
     const want = new Map(feeds.prices.filter((p) => p.value.priceBookId === book.priceBookId).map((p) => [p.value.sku, p.value.regular]));
     const missing = expected.filter((sku) => !found.has(sku));
+    const missingVariants = [...want.keys()].filter((sku) => variantSkus.has(sku) && !found.has(sku));
     const wrong = [...want].filter(([sku, price]) => found.has(sku) && found.get(sku) !== price);
-    problems += missing.length + wrong.length;
-    console.log(`${book.priceBookId.padEnd(12)} found ${expected.length - missing.length}/${expected.length}${wrong.length ? `, ${wrong.length} price mismatch` : ''}`);
+    problems += missing.length + missingVariants.length + wrong.length;
+    console.log(`${book.priceBookId.padEnd(12)} found ${expected.length - missing.length}/${expected.length}${missingVariants.length ? `, ${missingVariants.length} variant price(s) missing` : ''}${wrong.length ? `, ${wrong.length} price mismatch` : ''}`);
+    missingVariants.forEach((sku) => console.log(`    missing variant ${sku}`));
     missing.forEach((sku) => console.log(`    missing ${sku}`));
     wrong.forEach(([sku, price]) => console.log(`    ${sku} expected ${price}, got ${found.get(sku)}`));
   }

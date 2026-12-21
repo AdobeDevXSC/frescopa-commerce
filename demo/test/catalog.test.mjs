@@ -24,3 +24,13 @@ test('loadLocalCatalog: products sorted with /products/<name> paths', () => {
   assert.deepEqual(c.products.map((p) => p.path), ['/products/beans', '/products/espresso', '/products/tea']);
   assert.equal(c.products[1].data.sku, 'ESP-1');
 });
+
+test('configurable fixtures: validate, expand and survive the DA structured-content round trip', async () => {
+  const { convertJsonToHtml, convertHtmlToJson } = await import('@adobe/da-sc-sdk');
+  const { normalizeProduct } = await import('../lib/catalog.mjs');
+  const c = loadLocalCatalog(path.join(path.dirname(dir), 'configurable'));
+  const coffee = c.products.find((p) => p.data.sku === 'COF-TEST').data;
+  const { html } = convertJsonToHtml({ json: { metadata: { schemaName: 'aco-product' }, data: coffee } });
+  const back = normalizeProduct(convertHtmlToJson({ html }).json.data);
+  assert.deepEqual(back, coffee);
+});
