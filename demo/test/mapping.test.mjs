@@ -277,10 +277,10 @@ const saleData = (salePrice) => ({
 });
 const priceOf = (out, book) => out.find((p) => p.priceBookId === book);
 
-test('toFeedPrices: sale becomes a fixed-amount discount only inside its window (inclusive)', () => {
+test('toFeedPrices: sale becomes a discount priced at the sale price only inside its window (inclusive)', () => {
   const ctx = (asOf) => ({ settings, priceBooks: saleBooks, asOf });
   assert.equal(priceOf(toFeedPrices(saleData(16), ctx('2026-11-15')), 'guest').discounts, undefined);
-  assert.deepEqual(priceOf(toFeedPrices(saleData(16), ctx('2026-11-16')), 'guest').discounts, [{ code: 'seasonal_sale', price: 4 }]);
+  assert.deepEqual(priceOf(toFeedPrices(saleData(16), ctx('2026-11-16')), 'guest').discounts, [{ code: 'seasonal_sale', price: 16 }]);
   assert.equal(priceOf(toFeedPrices(saleData(16), ctx('2026-12-31')), 'guest').discounts.length, 1);
   assert.equal(priceOf(toFeedPrices(saleData(16), ctx('2027-01-01')), 'guest').discounts, undefined);
 });
@@ -289,7 +289,7 @@ test('toFeedPrices: member never stacks; the lower of sale and member price wins
   const ctx = { settings, priceBooks: saleBooks, asOf: '2026-11-20' };
   // member regular is 17; a 15% sale (17) ties it, a 20% sale (16) beats it, a 10% sale (18) loses
   assert.equal(priceOf(toFeedPrices(saleData(17), ctx), 'member').discounts, undefined);
-  assert.deepEqual(priceOf(toFeedPrices(saleData(16), ctx), 'member').discounts, [{ code: 'seasonal_sale', price: 1 }]);
+  assert.deepEqual(priceOf(toFeedPrices(saleData(16), ctx), 'member').discounts, [{ code: 'seasonal_sale', price: 16 }]);
   assert.equal(priceOf(toFeedPrices(saleData(18), ctx), 'member').discounts, undefined);
   assert.equal(priceOf(toFeedPrices(saleData(16), ctx), 'member').regular, 17);
 });
