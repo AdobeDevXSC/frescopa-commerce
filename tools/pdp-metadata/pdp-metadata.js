@@ -1,0 +1,220 @@
+/* eslint-disable no-console */
+// Generates metadata.json for https://www.aem.live/docs/bulk-metadata.
+// One row per PDP (configurable or simple product), at /products/{urlKey}/{sku}.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(here, '../..');
+const DEFAULT_ORIGIN = 'https://main--frescopa-commerce--adobedevxsc.aem.live';
+
+const PRODUCT_FIELDS = `
+  sku name urlKey shortDescription description metaTitle metaDescription metaKeyword
+  lastModifiedAt inStock
+  images(roles: ["image"]) { url }
+  attributes(roles: []) { name value }
+  ... on SimpleProductView { price { final { amount { currency value } } } }
+  ... on ComplexProductView { priceRange { minimum { final { amount { currency value } } } } }`;
+
+const VARIANTS_FIELDS = `
+  variants {
+    product {
+      sku name inStock
+      images(roles: ["image"]) { url }
+      ... on SimpleProductView { price { final { amount { currency value } } } }
+    }
+  }`;
+
+const COLUMNS = [
+  'URL', 'title', 'description', 'keywords', 'sku', 'og:type', 'og:title', 'og:description',
+  'og:url', 'og:image', 'og:image:secure_url', 'last-modified', 'json-ld',
+];
+
+export function parseCsv(text) {
+  const rows = [];
+  let row = [];
+  let cell = '';
+  let quoted = false;
+  for (let i = 0; i < text.length; i += 1) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"' && text[i + 1] === '"') { cell += '"'; i += 1; } else if (c === '"') quoted = false;
+      else cell += c;
+    } else if (c === '"') quoted = true;
+    else if (c === ',') { row.push(cell); cell = ''; } else if (c === '\n' || c === '\r') {
+      if (c === '\r' && text[i + 1] === '\n') i += 1;
+      row.push(cell); cell = '';
+      if (row.length > 1 || row[0] !== '') rows.push(row);
+      row = [];
+    } else cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  const [head, ...body] = rows;
+  return body.map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ''])));
+}
+
+/** PDP rows (configurable + simple) from the catalog source sheet; SKUs get the sync's prefix. */
+export function pdpProducts(csvText, skuPrefix = '') {
+  return parseCsv(csvText)
+    .filter((r) => r.sku && r.type !== 'variant')
+    .map((r) => ({
+      sku: `${skuPrefix}${r.sku}`, urlKey: r.url_key, name: r.name, shortDescription: r.short_description,
+    }));
+}
+
+/** skuPrefix from demo/seed/settings.json, applied by the catalog sync (demo/lib/mapping.mjs). */
+export function skuPrefixOf(settings) {
+  return settings.settings.data.find((r) => r.key === 'skuPrefix')?.value || '';
+}
+
+/** Same shape as getProductLink() in scripts/commerce.js. */
+export const pdpPath = (urlKey, sku) => `/products/${urlKey}/${sku}`.toLowerCase();
+
+const decode = (s) => s
+  .replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  .replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&amp;/g, '&');
+
+function clean(html = '') {
+  return decode(html.replace(/<[^>]+>/g, '')).trim();
+}
+
+export function jsonLd(p, url, variants) {
+  const price = p.price?.final?.amount || p.priceRange?.minimum?.final?.amount;
+  const schema = {
+    '@context': 'http://schema.org',
+    '@type': 'Product',
+    name: p.name,
+    description: p.description,
+    image: p.image,
+    offers: [],
+    productID: p.sku,
+    sku: p.sku,
+    url,
+    '@id': url,
+  };
+  const brand = p.attributes?.find((a) => a.name === 'brand')?.value;
+  if (brand) schema.brand = { '@type': 'Brand', name: brand };
+  const avail = (inStock) => (inStock ? 'http://schema.org/InStock' : 'http://schema.org/OutOfStock');
+  if (variants.length > 1) {
+    variants.forEach(({ product: v }) => {
+      const a = v.price?.final?.amount;
+      if (!a) return;
+      schema.offers.push({
+        '@type': 'Offer',
+        name: v.name,
+        image: v.images?.[0]?.url,
+        price: a.value,
+        priceCurrency: a.currency,
+        availability: avail(v.inStock),
+        sku: v.sku,
+      });
+    });
+  } else if (price) {
+    schema.offers.push({
+      '@type': 'Offer', price: price.value, priceCurrency: price.currency, availability: avail(p.inStock),
+    });
+  }
+  return JSON.stringify(schema);
+}
+
+/** Builds one bulk-metadata row. `acoProduct` is null when ACO does not have the SKU. */
+export function buildRow(seed, acoProduct, variants, origin) {
+  const p = acoProduct || {};
+  const urlPath = pdpPath(p.urlKey || seed.urlKey, seed.sku);
+  const url = `${origin}${urlPath}`;
+  const title = decode(p.metaTitle || p.name || seed.name);
+  let description = clean(p.metaDescription || p.shortDescription || seed.shortDescription
+    || p.description);
+  if (description.length > 200) description = `${description.slice(0, 197)}...`;
+  let image = p.images?.[0]?.url || '';
+  if (image.startsWith('//')) image = `https:${image}`;
+  const product = {
+    ...p, name: p.name || seed.name, sku: seed.sku, image, description,
+  };
+  return {
+    URL: urlPath,
+    title,
+    description,
+    keywords: p.metaKeyword || '',
+    sku: seed.sku,
+    'og:type': 'product',
+    'og:title': title,
+    'og:description': description,
+    'og:url': url,
+    'og:image': image,
+    'og:image:secure_url': image,
+    'last-modified': p.lastModifiedAt || '',
+    'json-ld': jsonLd(product, url, variants),
+  };
+}
+
+export function toSheet(rows) {
+  return {
+    data: {
+      total: rows.length,
+      limit: rows.length,
+      offset: 0,
+      data: rows,
+      ':colWidths': COLUMNS.map(() => 100),
+    },
+    ':names': ['data'],
+    ':version': 3,
+    ':type': 'multi-sheet',
+  };
+}
+
+async function query(config, gql) {
+  const res = await fetch(config['commerce-endpoint'], {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', ...config.headers?.all, ...config.headers?.cs },
+    body: JSON.stringify({ query: gql }),
+  });
+  if (!res.ok) throw new Error(`ACO request failed: ${res.status}`);
+  const json = await res.json();
+  if (json.errors) throw new Error(`ACO errors: ${JSON.stringify(json.errors)}`);
+  return json.data;
+}
+
+async function loadConfig(arg) {
+  const src = arg || path.join(root, 'config.json');
+  const text = /^https?:/.test(src) ? await (await fetch(src)).text() : fs.readFileSync(src, 'utf8');
+  const cfg = JSON.parse(text).public?.default;
+  if (!cfg?.['commerce-endpoint']) throw new Error(`No public.default.commerce-endpoint in ${src}`);
+  return cfg;
+}
+
+async function main() {
+  const args = Object.fromEntries(process.argv.slice(2).map((a) => a.replace(/^--/, '').split('=')));
+  const origin = (args.origin || DEFAULT_ORIGIN).replace(/\/$/, '');
+  const out = args.out || path.join(here, 'metadata.json');
+  const seedCsv = path.join(root, 'demo/seed/catalog/catalog-source.csv');
+  const settings = JSON.parse(fs.readFileSync(path.join(root, 'demo/seed/settings.json'), 'utf8'));
+  const seeds = pdpProducts(fs.readFileSync(seedCsv, 'utf8'), skuPrefixOf(settings));
+  const config = await loadConfig(args.config);
+
+  const found = new Map();
+  const variantsBySku = new Map();
+  for (let i = 0; i < seeds.length; i += 20) {
+    const batch = seeds.slice(i, i + 20);
+    const list = batch.map((s) => `"${s.sku}"`).join(',');
+    const alias = (prefix) => batch.map((s, j) => `${prefix}${j}: variants(sku: "${s.sku}") { ${VARIANTS_FIELDS} }`).join('\n');
+    // eslint-disable-next-line no-await-in-loop
+    const data = await query(config, `query { products(skus: [${list}]) { ${PRODUCT_FIELDS} } ${alias('v')} }`);
+    data.products.forEach((p) => found.set(p.sku.toLowerCase(), p));
+    batch.forEach((s, j) => variantsBySku.set(s.sku, data[`v${j}`]?.variants || []));
+  }
+
+  const rows = seeds.map((s) => buildRow(s, found.get(s.sku.toLowerCase()), variantsBySku.get(s.sku) || [], origin));
+  fs.writeFileSync(out, `${JSON.stringify(toSheet(rows), null, 2)}\n`);
+
+  const missing = seeds.filter((s) => !found.has(s.sku.toLowerCase())).map((s) => s.sku);
+  const noPrice = rows.filter((r) => !JSON.parse(r['json-ld']).offers.length).map((r) => r.sku);
+  console.log(`Wrote ${rows.length} PDP rows to ${out} (${seeds.length} expected)`);
+  if (missing.length) console.warn(`Not in ACO, seed-sheet fallback used for: ${missing.join(', ')}`);
+  if (noPrice.length) console.warn(`No ACO price for: ${noPrice.join(', ')}`);
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  main().catch((e) => { console.error(e); process.exit(1); });
+}

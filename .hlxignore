@@ -12,3 +12,4 @@ tools/importer/**
 *.map
 postinstall.js
 build.mjs
+tools/pdp-metadata/**
