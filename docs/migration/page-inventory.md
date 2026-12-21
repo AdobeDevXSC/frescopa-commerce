@@ -1,5 +1,7 @@
 # Page inventory (Phase 0)
 
+> Historical: this inventory describes the original live site and its old bare SKUs (for example `csm5125`, `hbdr212`). The catalog now uses `FRE-`, `TMP-` and `BRW-` SKUs (see `frescopa-v2-merge-plan.md`).
+
 Built on 2026-10-22 from `https://frescopa.coffee/sitemap.xml` (116 URLs) and `sitemap-content.xml` (117 URLs; the one extra is `/rise-and-shine`), plus each page's `.plain.html`. I checked rendered pages in a browser to see runtime product grids, forms and link targets. This replaces the "initial" table in `content-inventory.md`; status codes there are from 2026-10-19.
 
 **Status: page list confirmed on 2026-10-22.** Decisions are recorded in [Decisions](#decisions).

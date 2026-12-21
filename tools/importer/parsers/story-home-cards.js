@@ -11,9 +11,9 @@
 export default function parse(element, { document }) {
   const text = (n) => (n ? n.textContent.replace(/\s+/g, ' ').trim() : '');
   const PRODUCTS = {
-    bag: ['https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5f861728-7e97-4513-ab01-d6d174f244d6', 'House Blend - Dark Roast'],
-    pod: ['https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da', 'Morning Muse - Light Roast'],
-    mug: ['https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d99d2ffb-650f-48c3-803e-5af07960da05', 'Cappuccino Mug'],
+    bag: ['https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a61e3c88-d311-4d68-8922-d916fe317a82', 'Noche Buena Dark Roast'],
+    pod: ['https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:2e8ba173-be2c-40d3-9d83-2d1e545266e0', 'Casa Dorada Single-Serve Pods 24 ct'],
+    mug: ['https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:3de34a8d-5929-4df9-aa32-8f0e141951f5', 'Linden Ceramic Mug 12 oz'],
   };
   const img = ([src, alt]) => {
     const i = document.createElement('img');
