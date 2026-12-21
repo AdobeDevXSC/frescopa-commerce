@@ -55,12 +55,34 @@ function validateVariants({
     for (const a of v.attributes || []) {
       if (a?.code && !metaCodes.has(a.code)) add(errors, where, `attribute "${a.code}" has no row in settings › metadata`);
     }
+    validateExtras({
+      doc: v, where, add, errors, metaCodes,
+    });
   });
   for (const o of options) {
     for (const v of o.values || []) {
       if (!variants.some((x) => String(x.optionValues?.[o.code]) === String(v.id))) {
         add(warnings, path, `option "${o.code}" value "${v.id}" is not used by any variant`);
       }
+    }
+  }
+}
+
+// Sale fields and localizations of one product or variant (`doc`), reported at `where`.
+function validateExtras({
+  doc, where, add, errors, metaCodes,
+}) {
+  for (const p of doc.prices || []) {
+    if (p.salePrice !== undefined && !(p.salePrice < p.regular)) add(errors, where, `salePrice ${p.salePrice} must be below the regular price ${p.regular}`);
+    if (p.saleStart && p.saleEnd && p.saleStart > p.saleEnd) add(errors, where, `saleStart ${p.saleStart} is after saleEnd ${p.saleEnd}`);
+    if ((p.saleStart || p.saleEnd || p.discountPct !== undefined) && p.salePrice === undefined) add(errors, where, 'sale dates need a salePrice');
+  }
+  const seen = new Set();
+  for (const l of doc.localizations || []) {
+    if (seen.has(l.locale)) add(errors, where, `duplicate localization "${l.locale}"`);
+    seen.add(l.locale);
+    for (const a of l.attributes || []) {
+      if (a?.code && !metaCodes.has(a.code)) add(errors, `${where} (${l.locale})`, `attribute "${a.code}" has no row in settings › metadata`);
     }
   }
 }
@@ -110,6 +132,9 @@ export function validateCatalog({
     for (const a of data.attributes || []) {
       if (a?.code && !metaCodes.has(a.code)) add(errors, path, `attribute "${a.code}" has no row in settings › metadata`);
     }
+    validateExtras({
+      doc: data, where: path, add, errors, metaCodes,
+    });
     if (isConfigurable(data) || (data.options || []).length) {
       validateVariants({
         path, data, add, errors, warnings, bookIds, metaCodes, seenSku, seenUrlKey,

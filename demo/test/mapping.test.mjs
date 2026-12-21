@@ -264,3 +264,65 @@ test('toFeedPrices: configurable parent is skipped; variants get guest and deriv
   ]);
   assert.equal(out.some((p) => p.sku === 'P-COF-CD'), false);
 });
+
+const saleBooks = [
+  { priceBookId: 'guest' },
+  { priceBookId: 'member', derivedFrom: 'guest', adjustPercent: -15 },
+];
+const saleData = (salePrice) => ({
+  sku: 'S1',
+  prices: [{
+    priceBookId: 'guest', regular: 20, salePrice, saleStart: '2026-11-16', saleEnd: '2026-12-31',
+  }],
+});
+const priceOf = (out, book) => out.find((p) => p.priceBookId === book);
+
+test('toFeedPrices: sale becomes a fixed-amount discount only inside its window (inclusive)', () => {
+  const ctx = (asOf) => ({ settings, priceBooks: saleBooks, asOf });
+  assert.equal(priceOf(toFeedPrices(saleData(16), ctx('2026-11-15')), 'guest').discounts, undefined);
+  assert.deepEqual(priceOf(toFeedPrices(saleData(16), ctx('2026-11-16')), 'guest').discounts, [{ code: 'seasonal_sale', price: 4 }]);
+  assert.equal(priceOf(toFeedPrices(saleData(16), ctx('2026-12-31')), 'guest').discounts.length, 1);
+  assert.equal(priceOf(toFeedPrices(saleData(16), ctx('2027-01-01')), 'guest').discounts, undefined);
+});
+
+test('toFeedPrices: member never stacks; the lower of sale and member price wins', () => {
+  const ctx = { settings, priceBooks: saleBooks, asOf: '2026-11-20' };
+  // member regular is 17; a 15% sale (17) ties it, a 20% sale (16) beats it, a 10% sale (18) loses
+  assert.equal(priceOf(toFeedPrices(saleData(17), ctx), 'member').discounts, undefined);
+  assert.deepEqual(priceOf(toFeedPrices(saleData(16), ctx), 'member').discounts, [{ code: 'seasonal_sale', price: 1 }]);
+  assert.equal(priceOf(toFeedPrices(saleData(18), ctx), 'member').discounts, undefined);
+  assert.equal(priceOf(toFeedPrices(saleData(16), ctx), 'member').regular, 17);
+});
+
+test('toFeedProduct: multi-value attributes keep every value and skip empty ones', () => {
+  const p = toFeedProduct({ ...base, attributes: [{ code: 'o', values: ['a', 'b'] }, { code: 'e', values: [] }, { code: 's', value: 'x' }] }, { settings });
+  assert.deepEqual(p.attributes, [{ code: 'o', values: ['a', 'b'] }, { code: 's', values: ['x'] }]);
+});
+
+test('toFeedProducts: extra locales reuse the sku with the localized text and option labels', () => {
+  const data = {
+    ...base,
+    name: 'Alpha',
+    options: [{
+      code: 'size', label: 'Size', type: 'CONFIGURABLE', values: [{ id: 'a', label: 'Big' }],
+    }],
+    localizations: [{ locale: 'es-US', name: 'Alfa', category: 'Café' }],
+    variants: [{
+      sku: 'A1-B',
+      name: 'Alpha Big',
+      urlKey: 'alpha-big',
+      optionValues: { size: 'a' },
+      prices: [],
+      localizations: [{ locale: 'es-US', name: 'Alfa Grande', optionLabels: [{ code: 'size', label: 'Grande' }] }],
+    }],
+  };
+  assert.equal(toFeedProducts(data, { settings }).length, 2);
+  const out = toFeedProducts(data, { settings, locales: ['en-US', 'es-US'] });
+  assert.equal(out.length, 4);
+  const es = out.filter((p) => p.source.locale === 'es-US');
+  assert.deepEqual(es.map((p) => p.sku), ['P-A1', 'P-A1-B']);
+  assert.equal(es[0].name, 'Alfa');
+  assert.equal(es[0].configurations[0].values[0].label, 'Grande');
+  assert.deepEqual(es[1].attributes.find((a) => a.code === 'size').values, ['Grande']);
+  assert.equal(toFeedMetadata([{ code: 'x', label: 'X' }], { settings, locales: ['en-US', 'es-US'] }).length, 2);
+});

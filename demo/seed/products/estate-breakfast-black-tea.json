@@ -11,11 +11,97 @@
     "brand": "Frescopa",
     "shortDescription": "A robust black tea with malt, honey, and dried fruit.",
     "description": "Estate Breakfast is a robust black tea blended from Assam and Ceylon estates. It brews a deep copper cup with malt, honey, and dried fruit, and it stands up well to milk and sugar. Tasting notes include malt, honey, and dried fruit.\n\nThe leaves are rolled and dried for strength, so the tea tastes full even when steeped quickly. It is the tea we put on the table at breakfast and keep in the office kitchen. Steep at 208 degrees for 4 minutes. Keep it sealed in a cool, dry place away from light and strong odors, and every box ships in recyclable packaging.",
+    "featured": true,
     "images": [
       {
         "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f956c044-2578-471a-8e6a-da1671752af9",
         "label": "Tea sachet box with a few pyramid sachets in front, muted sage packaging with a white label, label reads Estate Breakfast Black Tea",
         "role": "BASE"
+      }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Best seller"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "malt",
+          "honey",
+          "dried fruit"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "tea_type",
+        "value": "Black"
+      },
+      {
+        "code": "is_featured",
+        "value": "true"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "true"
+      },
+      {
+        "code": "on_sale",
+        "value": "true"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Té Negro Desayuno de Finca",
+        "shortDescription": "Un té negro robusto con malta, miel y fruta seca.",
+        "description": "Desayuno de Finca es un té negro robusto, mezclado con tés de fincas de Assam y Ceilán. Prepara una taza color cobre intenso con malta, miel y fruta seca, y resiste muy bien la leche y el azúcar. Notas de cata: malta, miel y fruta seca.\n\nLas hojas se enrollan y se secan para dar fuerza, así que el té sabe pleno incluso con una infusión corta. Es el té que ponemos en la mesa del desayuno y en la cocina de la oficina. Infusiona a 208 grados durante 4 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+        "category": "Té",
+        "attributes": [
+          {
+            "code": "flavor_notes",
+            "values": [
+              "malta",
+              "miel",
+              "fruta seca"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Negro"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          },
+          {
+            "code": "badge",
+            "value": "Más vendido"
+          }
+        ]
       }
     ],
     "options": [
@@ -51,7 +137,102 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 11
+            "regular": 11,
+            "salePrice": 9.35,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 15
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Best seller"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "malt",
+              "honey",
+              "dried fruit"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Black"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Té Negro Desayuno de Finca, 20 unidades",
+            "shortDescription": "Un té negro robusto con malta, miel y fruta seca.",
+            "description": "Desayuno de Finca es un té negro robusto, mezclado con tés de fincas de Assam y Ceilán. Prepara una taza color cobre intenso con malta, miel y fruta seca, y resiste muy bien la leche y el azúcar. Notas de cata: malta, miel y fruta seca.\n\nLas hojas se enrollan y se secan para dar fuerza, así que el té sabe pleno incluso con una infusión corta. Es el té que ponemos en la mesa del desayuno y en la cocina de la oficina. Infusiona a 208 grados durante 4 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "malta",
+                  "miel",
+                  "fruta seca"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Negro"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "true"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              },
+              {
+                "code": "badge",
+                "value": "Más vendido"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "20 unidades"
+              }
+            ]
           }
         ]
       },
@@ -66,7 +247,102 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 23
+            "regular": 23,
+            "salePrice": 20.7,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 10
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Best seller"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "malt",
+              "honey",
+              "dried fruit"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Black"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Té Negro Desayuno de Finca, 50 unidades",
+            "shortDescription": "Un té negro robusto con malta, miel y fruta seca.",
+            "description": "Desayuno de Finca es un té negro robusto, mezclado con tés de fincas de Assam y Ceilán. Prepara una taza color cobre intenso con malta, miel y fruta seca, y resiste muy bien la leche y el azúcar. Notas de cata: malta, miel y fruta seca.\n\nLas hojas se enrollan y se secan para dar fuerza, así que el té sabe pleno incluso con una infusión corta. Es el té que ponemos en la mesa del desayuno y en la cocina de la oficina. Infusiona a 208 grados durante 4 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "malta",
+                  "miel",
+                  "fruta seca"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Negro"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "true"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              },
+              {
+                "code": "badge",
+                "value": "Más vendido"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "50 unidades"
+              }
+            ]
           }
         ]
       },
@@ -81,7 +357,102 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 40
+            "regular": 40,
+            "salePrice": 34,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 15
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Best seller"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "malt",
+              "honey",
+              "dried fruit"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Black"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Té Negro Desayuno de Finca, 100 unidades",
+            "shortDescription": "Un té negro robusto con malta, miel y fruta seca.",
+            "description": "Desayuno de Finca es un té negro robusto, mezclado con tés de fincas de Assam y Ceilán. Prepara una taza color cobre intenso con malta, miel y fruta seca, y resiste muy bien la leche y el azúcar. Notas de cata: malta, miel y fruta seca.\n\nLas hojas se enrollan y se secan para dar fuerza, así que el té sabe pleno incluso con una infusión corta. Es el té que ponemos en la mesa del desayuno y en la cocina de la oficina. Infusiona a 208 grados durante 4 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "malta",
+                  "miel",
+                  "fruta seca"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Negro"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "true"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              },
+              {
+                "code": "badge",
+                "value": "Más vendido"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "100 unidades"
+              }
+            ]
           }
         ]
       }

@@ -23,6 +23,51 @@
         "priceBookId": "guest",
         "regular": 14
       }
+    ],
+    "attributes": [
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Jarabe de vainilla en vaina, 750 ml",
+        "shortDescription": "Un jarabe de vainilla en vaina natural para café y té.",
+        "description": "Este jarabe se hace con vainilla en vaina natural y azúcar de caña, con un dulzor cálido y redondo que no sabe artificial. Convierte un café sencillo en un latte de vainilla en segundos. Cada paquete es de 750 ml. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nCada botella contiene setecientos cincuenta mililitros y trae una bomba dosificadora. Usa de media onza a una onza por taza y guarda la botella en un lugar fresco y seco. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Despensa",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

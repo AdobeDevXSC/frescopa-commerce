@@ -67,14 +67,26 @@ Run from `demo/`.
 | Command | What it does | Flags |
 | --- | --- | --- |
 | `npm run validate` | Schema and cross-document checks (duplicate SKUs/URL keys, unknown price books or attributes) | `--source=local\|da`, `--seed-dir=<dir>` (with local) |
-| `npm run sync` | Push attribute metadata, price books, products and prices to ACO, in that order; only changes are sent | `--source=local\|da`, `--dry-run` (no ACO calls, credentials optional), `--prune` (delete demo SKUs, prices, books and attributes that disappeared), `--force` (resend everything), `--debug` |
+| `npm run sync` | Push attribute metadata, price books, products and prices to ACO, in that order; only changes are sent | `--source=local\|da`, `--dry-run` (no ACO calls, credentials optional), `--prune` (delete demo SKUs, prices, books and attributes that disappeared), `--force` (resend everything), `--locales=en-US,es-US` (default: base locale only), `--as-of=YYYY-MM-DD` (date used to decide active sales, default today), `--debug` |
 | `npm run verify` | Query the storefront GraphQL per price book and check every searchable demo SKU and its price | `--source=local\|da`, `--view=<catalogViewId>` (default: settings) |
 | `npm run reset` | Delete this demo's prices and products (only SKUs starting with `skuPrefix`) | `--yes` (required), `--all` (also price books and attributes), `--dry-run`, `--source=local\|da` |
+| `npm run delete-skus` | Delete explicit SKUs (their prices in every price book, then the products). Dry run unless `--yes`. Default SKUs: the retired B2B `FRS-TMP-GRD-CB`, `FRS-BRW-BAT-12` | `--skus=FRS-A,FRS-B`, `--locales=en-US,es-US`, `--yes`, `--source=local\|da` |
+| `npm run catalog:master -- <products.csv>` | Rebuild `seed/catalog/products-master.csv` (non-B2B rows, used columns only) from the full product master | |
 | `npm run seed:push` | Write `demo/seed` into DA (skips documents that already exist) | `--dry-run`, `--overwrite` (replace existing docs), `--only=slug1,slug2` |
 | `npm run catalog:import` | Regenerate `demo/seed/products` from `seed/catalog/catalog-source.csv` + `image-urls.json` (replaces the removed `seed:from-live`) | `--placeholder-images`, `--allow-missing-prices`, `--dry-run`, `--out=<dir>` |
 | `npm test` / `npm run lint` | Unit tests (node:test) / ESLint for the demo tooling | |
 
 `--source=local` reads `demo/seed` (or `--seed-dir=<dir>`); the default reads DA. Last-synced hashes are kept in `demo/.state/<tenant>.json` (gitignored); delete it or use `--force` to resend everything.
+
+## Product master (`seed/catalog/products-master.csv`)
+
+The product master (`products.csv`: SKU x locale en_US and es_US) is the source of descriptions, badges, featured flags, filter attributes, sale prices and Spanish text. B2B rows (`b2b_only=true`, so `TMP-GRD-CB` and `BRW-BAT-12`) and the small-business and enterprise price columns are not committed. `npm run catalog:source` merges it into `catalog-source.csv` (descriptions, badge, featured), then `npm run catalog:import` writes the seed. The committed seed has 148 SKUs (23 configurable, 90 variants, 35 simple).
+
+**Attributes.** `roast_level`, `origin_country`, `origin_region`, `flavor_notes`, `flavor_profile`, `coffee_type`, `process`, `certifications`, `brew_method`, `caffeine_level`, `tea_type`, `equipment_type`, `badge`, `is_featured`, `is_new`, `is_best_seller`, `on_sale`. Pipe-delimited cells become multi-value attributes (`schema Attribute.values`). Booleans are the text `true`/`false`. All are filterable; the descriptive ones are also searchable (`seed/settings.json` › metadata).
+
+**Sales.** `price_sale`, `sale_start`, `sale_end`, `discount_pct` land on the guest price. ACO prices have no dates, so `sync` turns the sale into a fixed-amount discount (`seasonal_sale`, regular minus sale price) only when the sync date is inside the window; a sync outside it sends the plain price and removes the discount. Run `sync` on or after the start date and again after the end date (`--as-of` previews another date). The member book stays guest x 0.85 on the regular price and never stacks with the sale: members get the lower of the member price and the sale price (a 15% sale equals the member price, a 20% sale beats it, a 10% sale loses to it).
+
+**Spanish (es-US).** Product `localizations` hold the es_US name, descriptions, category, attributes and variant option labels. They are sent only with `--locales=en-US,es-US` (or a `locales` setting), which also adds es-US attribute metadata. Before sending, ACO needs an es-US catalog source/locale, a catalog view that serves it, and the storefront header `AC-Source-Locale: es-US` (see the PR for details). Option and attribute labels have no Spanish in the master and stay in English.
 
 ## Limits
 

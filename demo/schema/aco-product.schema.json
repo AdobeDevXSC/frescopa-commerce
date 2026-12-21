@@ -46,6 +46,27 @@
           "type": "number",
           "title": "Regular price",
           "minimum": 0
+        },
+        "salePrice": {
+          "type": "number",
+          "title": "Sale price (final price while the sale runs)",
+          "minimum": 0
+        },
+        "saleStart": {
+          "type": "string",
+          "title": "Sale start (YYYY-MM-DD)",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "saleEnd": {
+          "type": "string",
+          "title": "Sale end (YYYY-MM-DD, inclusive)",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "discountPct": {
+          "type": "number",
+          "title": "Discount % (informational)",
+          "minimum": 0,
+          "maximum": 100
         }
       }
     },
@@ -53,8 +74,7 @@
       "type": "object",
       "title": "Attribute",
       "required": [
-        "code",
-        "value"
+        "code"
       ],
       "properties": {
         "code": {
@@ -64,7 +84,15 @@
         },
         "value": {
           "type": "string",
-          "title": "Value"
+          "title": "Value (single value)"
+        },
+        "values": {
+          "type": "array",
+          "title": "Values (multi-value attribute)",
+          "maxItems": 20,
+          "items": {
+            "type": "string"
+          }
         }
       }
     },
@@ -198,9 +226,85 @@
         "attributes": {
           "type": "array",
           "title": "Extra attributes",
-          "maxItems": 20,
+          "maxItems": 30,
           "items": {
             "$ref": "#/$defs/Attribute"
+          }
+        },
+        "localizations": {
+          "type": "array",
+          "title": "Localizations (other locales)",
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/Localization"
+          }
+        }
+      }
+    },
+    "OptionLabel": {
+      "type": "object",
+      "title": "Option label",
+      "required": [
+        "code",
+        "label"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "Option code",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "label": {
+          "type": "string",
+          "title": "Localized value label"
+        }
+      }
+    },
+    "Localization": {
+      "type": "object",
+      "title": "Localization",
+      "required": [
+        "locale"
+      ],
+      "properties": {
+        "locale": {
+          "type": "string",
+          "title": "Locale (for example es-US)",
+          "pattern": "^[a-z]{2}-[A-Z]{2}$"
+        },
+        "name": {
+          "type": "string",
+          "title": "Product name",
+          "maxLength": 120
+        },
+        "category": {
+          "type": "string",
+          "title": "Category"
+        },
+        "shortDescription": {
+          "type": "string",
+          "title": "Short description",
+          "maxLength": 400
+        },
+        "description": {
+          "type": "string",
+          "title": "Description",
+          "maxLength": 4000
+        },
+        "attributes": {
+          "type": "array",
+          "title": "Attributes (replace the same codes)",
+          "maxItems": 30,
+          "items": {
+            "$ref": "#/$defs/Attribute"
+          }
+        },
+        "optionLabels": {
+          "type": "array",
+          "title": "Option value labels (variants)",
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/OptionLabel"
           }
         }
       }
@@ -312,7 +416,7 @@
     "attributes": {
       "type": "array",
       "title": "Extra attributes",
-      "maxItems": 20,
+      "maxItems": 30,
       "items": {
         "$ref": "#/$defs/Attribute"
       }
@@ -331,6 +435,14 @@
       "maxItems": 100,
       "items": {
         "$ref": "#/$defs/Variant"
+      }
+    },
+    "localizations": {
+      "type": "array",
+      "title": "Localizations (other locales)",
+      "maxItems": 5,
+      "items": {
+        "$ref": "#/$defs/Localization"
       }
     }
   }

@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 7.5
       }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Filters"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Filtros de papel cónicos Brewlane, 100 unidades",
+        "shortDescription": "Filtros cónicos sin blanquear para vertido manual y cafeteras de goteo.",
+        "description": "Estos filtros cónicos sin blanquear se ajustan a la mayoría de los goteros de vertido manual y cafeteras de goteo. El papel es lo bastante delgado para dejar pasar los aceites y lo bastante denso para mantener la taza libre de sedimento. Especificaciones: construcción de papel. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nCada caja trae cien filtros en una funda resellable. Enjuaga un filtro con agua caliente antes de preparar para quitar el sabor a papel y precalentar la jarra. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Filtros"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

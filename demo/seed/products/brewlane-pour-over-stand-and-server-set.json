@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 45
       }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Pour-over brewer"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Set de soporte y jarra Brewlane para vertido manual",
+        "shortDescription": "Una jarra de vidrio, un gotero de acero y un soporte de madera para vertido manual.",
+        "description": "Este set combina una jarra de vidrio con un soporte de madera y acero y un gotero de acero inoxidable, para que prepares café por vertido manual en la encimera sin buscar una taza. La jarra tiene marcas de medida en onzas y tazas. Especificaciones: construcción de vidrio, acero inoxidable y madera, capacidad de 24 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nPrepara hasta veinticuatro onzas en un solo vertido y sirve también como jarra de mesa. Lava a mano el soporte de madera y el gotero, y pon la jarra de vidrio en la rejilla superior del lavavajillas. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 12 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Cafetera de vertido manual"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

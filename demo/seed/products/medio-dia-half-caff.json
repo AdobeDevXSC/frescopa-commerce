@@ -18,6 +18,153 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Medium"
+      },
+      {
+        "code": "origin_country",
+        "values": [
+          "Brazil",
+          "Colombia"
+        ]
+      },
+      {
+        "code": "origin_region",
+        "value": "Latin America"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "hazelnut",
+          "brown sugar",
+          "cocoa"
+        ]
+      },
+      {
+        "code": "flavor_profile",
+        "value": "Chocolate + Nut"
+      },
+      {
+        "code": "coffee_type",
+        "value": "Blend"
+      },
+      {
+        "code": "process",
+        "value": "Washed"
+      },
+      {
+        "code": "brew_method",
+        "values": [
+          "Drip",
+          "Pour-over",
+          "French press"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Half-caff"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "true"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Medio Día Medio Descafeinado",
+        "shortDescription": "La mitad de la cafeína, con avellana, azúcar morena y cacao.",
+        "description": "Medio Día combina a partes iguales cafés brasileños y colombianos con y sin cafeína. Sabe a avellana y azúcar morena con un final de cacao, y te da la comodidad de una taza clásica con la mitad del efecto. El sabor comienza con avellana, sigue con azúcar morena y cierra con cacao. Tiene cuerpo medio y acidez baja.\n\nLa hicimos para la segunda y la tercera taza del día, cuando quieres el ritual sin los nervios. Se prepara suave y baja en acidez, y sigue dulce al enfriarse. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medio"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brasil",
+              "Colombia"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "value": "América Latina"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "avellana",
+              "azúcar morena",
+              "cacao"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nuez"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Mezcla"
+          },
+          {
+            "code": "process",
+            "value": "Lavado"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Goteo",
+              "Vertido manual",
+              "Prensa francesa"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Medio descafeinado"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "size",
@@ -63,7 +210,160 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 16
+            "regular": 16,
+            "salePrice": 14.4,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 10
+          }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Colombia"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "hazelnut",
+              "brown sugar",
+              "cocoa"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Half-caff"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Medio Día Medio Descafeinado, 12 oz, Grano entero",
+            "shortDescription": "La mitad de la cafeína, con avellana, azúcar morena y cacao.",
+            "description": "Medio Día combina a partes iguales cafés brasileños y colombianos con y sin cafeína. Sabe a avellana y azúcar morena con un final de cacao, y te da la comodidad de una taza clásica con la mitad del efecto. El sabor comienza con avellana, sigue con azúcar morena y cierra con cacao. Tiene cuerpo medio y acidez baja.\n\nLa hicimos para la segunda y la tercera taza del día, cuando quieres el ritual sin los nervios. Se prepara suave y baja en acidez, y sigue dulce al enfriarse. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Colombia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "avellana",
+                  "azúcar morena",
+                  "cacao"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Medio descafeinado"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -79,7 +379,160 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 16
+            "regular": 16,
+            "salePrice": 12.8,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 20
+          }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Colombia"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "hazelnut",
+              "brown sugar",
+              "cocoa"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Half-caff"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Medio Día Medio Descafeinado, 12 oz, Goteo",
+            "shortDescription": "La mitad de la cafeína, con avellana, azúcar morena y cacao.",
+            "description": "Medio Día combina a partes iguales cafés brasileños y colombianos con y sin cafeína. Sabe a avellana y azúcar morena con un final de cacao, y te da la comodidad de una taza clásica con la mitad del efecto. El sabor comienza con avellana, sigue con azúcar morena y cierra con cacao. Tiene cuerpo medio y acidez baja.\n\nLa hicimos para la segunda y la tercera taza del día, cuando quieres el ritual sin los nervios. Se prepara suave y baja en acidez, y sigue dulce al enfriarse. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Colombia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "avellana",
+                  "azúcar morena",
+                  "cacao"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Medio descafeinado"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -95,7 +548,160 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 37
+            "regular": 37,
+            "salePrice": 33.3,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 10
+          }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Colombia"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "hazelnut",
+              "brown sugar",
+              "cocoa"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Half-caff"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Medio Día Medio Descafeinado, 2 lb, Grano entero",
+            "shortDescription": "La mitad de la cafeína, con avellana, azúcar morena y cacao.",
+            "description": "Medio Día combina a partes iguales cafés brasileños y colombianos con y sin cafeína. Sabe a avellana y azúcar morena con un final de cacao, y te da la comodidad de una taza clásica con la mitad del efecto. El sabor comienza con avellana, sigue con azúcar morena y cierra con cacao. Tiene cuerpo medio y acidez baja.\n\nLa hicimos para la segunda y la tercera taza del día, cuando quieres el ritual sin los nervios. Se prepara suave y baja en acidez, y sigue dulce al enfriarse. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Colombia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "avellana",
+                  "azúcar morena",
+                  "cacao"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Medio descafeinado"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -111,7 +717,160 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 37
+            "regular": 37,
+            "salePrice": 29.6,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 20
+          }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Colombia"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "hazelnut",
+              "brown sugar",
+              "cocoa"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Half-caff"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Medio Día Medio Descafeinado, 2 lb, Goteo",
+            "shortDescription": "La mitad de la cafeína, con avellana, azúcar morena y cacao.",
+            "description": "Medio Día combina a partes iguales cafés brasileños y colombianos con y sin cafeína. Sabe a avellana y azúcar morena con un final de cacao, y te da la comodidad de una taza clásica con la mitad del efecto. El sabor comienza con avellana, sigue con azúcar morena y cierra con cacao. Tiene cuerpo medio y acidez baja.\n\nLa hicimos para la segunda y la tercera taza del día, cuando quieres el ritual sin los nervios. Se prepara suave y baja en acidez, y sigue dulce al enfriarse. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Colombia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "avellana",
+                  "azúcar morena",
+                  "cacao"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Medio descafeinado"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       }

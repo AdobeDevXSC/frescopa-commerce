@@ -22,6 +22,151 @@
       {
         "code": "collection",
         "value": "Reserve"
+      },
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Light"
+      },
+      {
+        "code": "origin_country",
+        "value": "Colombia"
+      },
+      {
+        "code": "origin_region",
+        "value": "Latin America"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "red apple",
+          "rose",
+          "caramel"
+        ]
+      },
+      {
+        "code": "flavor_profile",
+        "value": "Fruit + Floral"
+      },
+      {
+        "code": "coffee_type",
+        "value": "Single origin"
+      },
+      {
+        "code": "process",
+        "value": "Honey"
+      },
+      {
+        "code": "certifications",
+        "value": "Direct trade"
+      },
+      {
+        "code": "brew_method",
+        "values": [
+          "Pour-over",
+          "Drip"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "true"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Huila Pink Bourbon",
+        "shortDescription": "Una variedad poco común con manzana roja, rosa y caramelo.",
+        "description": "Pink Bourbon es una variedad poco común que se cultiva en las montañas de Huila, Colombia, y se procesa secando las cerezas con parte de su pulpa todavía en el grano. El proceso honey aporta dulzor a manzana roja, un aroma a rosa y un final a caramelo. El sabor comienza con manzana roja, sigue con rosa y cierra con caramelo. Tiene cuerpo ligero y acidez media.\n\nLos lotes limitados cambian con cada cosecha, por eso cada bolsa lleva la fecha de tostado y la finca. Recomendamos un vertido manual lento, que resalta las delicadas notas florales. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Claro"
+          },
+          {
+            "code": "origin_country",
+            "value": "Colombia"
+          },
+          {
+            "code": "origin_region",
+            "value": "América Latina"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "manzana roja",
+              "rosa",
+              "caramelo"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruta + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Origen único"
+          },
+          {
+            "code": "process",
+            "value": "Honey"
+          },
+          {
+            "code": "certifications",
+            "value": "Comercio directo"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Vertido manual",
+              "Goteo"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
       }
     ],
     "options": [
@@ -76,6 +221,161 @@
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "value": "Colombia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "red apple",
+              "rose",
+              "caramel"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Honey"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Huila Pink Bourbon, 10 oz, Grano entero",
+            "shortDescription": "Una variedad poco común con manzana roja, rosa y caramelo.",
+            "description": "Pink Bourbon es una variedad poco común que se cultiva en las montañas de Huila, Colombia, y se procesa secando las cerezas con parte de su pulpa todavía en el grano. El proceso honey aporta dulzor a manzana roja, un aroma a rosa y un final a caramelo. El sabor comienza con manzana roja, sigue con rosa y cierra con caramelo. Tiene cuerpo ligero y acidez media.\n\nLos lotes limitados cambian con cada cosecha, por eso cada bolsa lleva la fecha de tostado y la finca. Recomendamos un vertido manual lento, que resalta las delicadas notas florales. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Colombia"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "manzana roja",
+                  "rosa",
+                  "caramelo"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Honey"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "10 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -98,6 +398,161 @@
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "value": "Colombia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "red apple",
+              "rose",
+              "caramel"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Honey"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Huila Pink Bourbon, 10 oz, Goteo",
+            "shortDescription": "Una variedad poco común con manzana roja, rosa y caramelo.",
+            "description": "Pink Bourbon es una variedad poco común que se cultiva en las montañas de Huila, Colombia, y se procesa secando las cerezas con parte de su pulpa todavía en el grano. El proceso honey aporta dulzor a manzana roja, un aroma a rosa y un final a caramelo. El sabor comienza con manzana roja, sigue con rosa y cierra con caramelo. Tiene cuerpo ligero y acidez media.\n\nLos lotes limitados cambian con cada cosecha, por eso cada bolsa lleva la fecha de tostado y la finca. Recomendamos un vertido manual lento, que resalta las delicadas notas florales. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Colombia"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "manzana roja",
+                  "rosa",
+                  "caramelo"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Honey"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "10 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -120,6 +575,161 @@
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "value": "Colombia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "red apple",
+              "rose",
+              "caramel"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Honey"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Huila Pink Bourbon, 2 lb, Grano entero",
+            "shortDescription": "Una variedad poco común con manzana roja, rosa y caramelo.",
+            "description": "Pink Bourbon es una variedad poco común que se cultiva en las montañas de Huila, Colombia, y se procesa secando las cerezas con parte de su pulpa todavía en el grano. El proceso honey aporta dulzor a manzana roja, un aroma a rosa y un final a caramelo. El sabor comienza con manzana roja, sigue con rosa y cierra con caramelo. Tiene cuerpo ligero y acidez media.\n\nLos lotes limitados cambian con cada cosecha, por eso cada bolsa lleva la fecha de tostado y la finca. Recomendamos un vertido manual lento, que resalta las delicadas notas florales. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Colombia"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "manzana roja",
+                  "rosa",
+                  "caramelo"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Honey"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -142,6 +752,161 @@
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "value": "Colombia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "red apple",
+              "rose",
+              "caramel"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Honey"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Huila Pink Bourbon, 2 lb, Goteo",
+            "shortDescription": "Una variedad poco común con manzana roja, rosa y caramelo.",
+            "description": "Pink Bourbon es una variedad poco común que se cultiva en las montañas de Huila, Colombia, y se procesa secando las cerezas con parte de su pulpa todavía en el grano. El proceso honey aporta dulzor a manzana roja, un aroma a rosa y un final a caramelo. El sabor comienza con manzana roja, sigue con rosa y cierra con caramelo. Tiene cuerpo ligero y acidez media.\n\nLos lotes limitados cambian con cada cosecha, por eso cada bolsa lleva la fecha de tostado y la finca. Recomendamos un vertido manual lento, que resalta las delicadas notas florales. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Colombia"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "manzana roja",
+                  "rosa",
+                  "caramelo"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Honey"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       }

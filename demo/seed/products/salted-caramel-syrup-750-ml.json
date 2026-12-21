@@ -23,6 +23,51 @@
         "priceBookId": "guest",
         "regular": 14
       }
+    ],
+    "attributes": [
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Jarabe de caramelo salado, 750 ml",
+        "shortDescription": "Un jarabe de caramelo salado cocido lentamente, con sal marina.",
+        "description": "Este jarabe de caramelo salado se cocina lentamente con azúcar de caña hasta que toma un tono ámbar profundo, y se termina con una pizca de sal marina. Tiene un dulzor mantecoso sin resultar pesado. Cada paquete es de 750 ml. Contiene: leche. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nCada botella de setecientos cincuenta mililitros trae una bomba dosificadora. Agrégalo a lattes, rocíalo sobre helado o mezcla una cucharada en avena. Guárdalo a temperatura ambiente. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Despensa",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

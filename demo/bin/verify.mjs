@@ -69,7 +69,9 @@ async function main() {
     const found = await search(endpoint, {
       'AC-View-ID': viewId, 'AC-Price-Book-ID': book.priceBookId, 'AC-Source-Locale': catalog.settings.locale,
     });
-    const want = new Map(feeds.prices.filter((p) => p.value.priceBookId === book.priceBookId).map((p) => [p.value.sku, p.value.regular]));
+    const finalPrice = ({ regular, discounts }) => Math.round((regular - (discounts?.[0]?.price || 0)) * 100) / 100;
+    const bookPrices = feeds.prices.filter((p) => p.value.priceBookId === book.priceBookId);
+    const want = new Map(bookPrices.map((p) => [p.value.sku, finalPrice(p.value)]));
     const missing = expected.filter((sku) => !found.has(sku));
     const missingVariants = [...want.keys()].filter((sku) => variantSkus.has(sku) && !found.has(sku));
     const wrong = [...want].filter(([sku, price]) => found.has(sku) && found.get(sku) !== price);

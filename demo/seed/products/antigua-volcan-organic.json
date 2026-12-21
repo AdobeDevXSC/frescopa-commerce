@@ -11,6 +11,7 @@
     "brand": "Frescopa",
     "shortDescription": "An organic Guatemalan with cocoa, orange zest, and warm spice.",
     "description": "Grown in the shadow of three volcanoes in Antigua, Guatemala, this organic and fair trade coffee carries the mineral richness of the soil. The cup has cocoa and orange zest up front and a warm spice finish. Tasting notes include cocoa, orange zest, and warm spice, carried by a medium body and medium acidity.\n\nWe buy from a cooperative that pays above the fair trade minimum and shares its harvest data with us. The medium roast keeps the volcanic sweetness and gives a clean, rounded body. It brews well in a drip machine, a pour-over, or a French press, and it holds up with milk. For the freshest cup, keep the bag closed tightly and use it within three weeks of opening.",
+    "featured": true,
     "images": [
       {
         "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:572ecb48-4bea-42de-86d8-37b645533112",
@@ -22,6 +23,159 @@
       {
         "code": "collection",
         "value": "Organic"
+      },
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Medium"
+      },
+      {
+        "code": "origin_country",
+        "value": "Guatemala"
+      },
+      {
+        "code": "origin_region",
+        "value": "Latin America"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "cocoa",
+          "orange zest",
+          "warm spice"
+        ]
+      },
+      {
+        "code": "flavor_profile",
+        "value": "Spice + Earth"
+      },
+      {
+        "code": "coffee_type",
+        "value": "Single origin"
+      },
+      {
+        "code": "process",
+        "value": "Washed"
+      },
+      {
+        "code": "certifications",
+        "values": [
+          "Organic",
+          "Fair trade"
+        ]
+      },
+      {
+        "code": "brew_method",
+        "values": [
+          "Drip",
+          "Pour-over",
+          "French press"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "true"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Antigua Volcán Orgánico",
+        "shortDescription": "Un guatemalteco orgánico con cacao, ralladura de naranja y especias cálidas.",
+        "description": "Cultivado a la sombra de tres volcanes en Antigua, Guatemala, este café orgánico y de comercio justo lleva la riqueza mineral del suelo. La taza tiene cacao y ralladura de naranja al frente y un final de especias cálidas. Entre las notas de cata destacan cacao, ralladura de naranja y especias cálidas, con cuerpo medio y acidez media.\n\nCompramos a una cooperativa que paga por encima del mínimo de comercio justo y comparte con nosotros los datos de su cosecha. El tostado medio conserva el dulzor volcánico y da un cuerpo limpio y redondo. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medio"
+          },
+          {
+            "code": "origin_country",
+            "value": "Guatemala"
+          },
+          {
+            "code": "origin_region",
+            "value": "América Latina"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cacao",
+              "ralladura de naranja",
+              "especias cálidas"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Especias + Tierra"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Origen único"
+          },
+          {
+            "code": "process",
+            "value": "Lavado"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Orgánico",
+              "Comercio justo"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Goteo",
+              "Vertido manual",
+              "Prensa francesa"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
       }
     ],
     "options": [
@@ -80,6 +234,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Guatemala"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cocoa",
+              "orange zest",
+              "warm spice"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Spice + Earth"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Antigua Volcán Orgánico, 12 oz, Grano entero",
+            "shortDescription": "Un guatemalteco orgánico con cacao, ralladura de naranja y especias cálidas.",
+            "description": "Cultivado a la sombra de tres volcanes en Antigua, Guatemala, este café orgánico y de comercio justo lleva la riqueza mineral del suelo. La taza tiene cacao y ralladura de naranja al frente y un final de especias cálidas. Entre las notas de cata destacan cacao, ralladura de naranja y especias cálidas, con cuerpo medio y acidez media.\n\nCompramos a una cooperativa que paga por encima del mínimo de comercio justo y comparte con nosotros los datos de su cosecha. El tostado medio conserva el dulzor volcánico y da un cuerpo limpio y redondo. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Guatemala"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cacao",
+                  "ralladura de naranja",
+                  "especias cálidas"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Especias + Tierra"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -102,6 +411,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Guatemala"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cocoa",
+              "orange zest",
+              "warm spice"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Spice + Earth"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Antigua Volcán Orgánico, 12 oz, Goteo",
+            "shortDescription": "Un guatemalteco orgánico con cacao, ralladura de naranja y especias cálidas.",
+            "description": "Cultivado a la sombra de tres volcanes en Antigua, Guatemala, este café orgánico y de comercio justo lleva la riqueza mineral del suelo. La taza tiene cacao y ralladura de naranja al frente y un final de especias cálidas. Entre las notas de cata destacan cacao, ralladura de naranja y especias cálidas, con cuerpo medio y acidez media.\n\nCompramos a una cooperativa que paga por encima del mínimo de comercio justo y comparte con nosotros los datos de su cosecha. El tostado medio conserva el dulzor volcánico y da un cuerpo limpio y redondo. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Guatemala"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cacao",
+                  "ralladura de naranja",
+                  "especias cálidas"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Especias + Tierra"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -124,6 +588,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Guatemala"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cocoa",
+              "orange zest",
+              "warm spice"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Spice + Earth"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Antigua Volcán Orgánico, 2 lb, Grano entero",
+            "shortDescription": "Un guatemalteco orgánico con cacao, ralladura de naranja y especias cálidas.",
+            "description": "Cultivado a la sombra de tres volcanes en Antigua, Guatemala, este café orgánico y de comercio justo lleva la riqueza mineral del suelo. La taza tiene cacao y ralladura de naranja al frente y un final de especias cálidas. Entre las notas de cata destacan cacao, ralladura de naranja y especias cálidas, con cuerpo medio y acidez media.\n\nCompramos a una cooperativa que paga por encima del mínimo de comercio justo y comparte con nosotros los datos de su cosecha. El tostado medio conserva el dulzor volcánico y da un cuerpo limpio y redondo. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Guatemala"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cacao",
+                  "ralladura de naranja",
+                  "especias cálidas"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Especias + Tierra"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -146,6 +765,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Guatemala"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cocoa",
+              "orange zest",
+              "warm spice"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Spice + Earth"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Antigua Volcán Orgánico, 2 lb, Goteo",
+            "shortDescription": "Un guatemalteco orgánico con cacao, ralladura de naranja y especias cálidas.",
+            "description": "Cultivado a la sombra de tres volcanes en Antigua, Guatemala, este café orgánico y de comercio justo lleva la riqueza mineral del suelo. La taza tiene cacao y ralladura de naranja al frente y un final de especias cálidas. Entre las notas de cata destacan cacao, ralladura de naranja y especias cálidas, con cuerpo medio y acidez media.\n\nCompramos a una cooperativa que paga por encima del mínimo de comercio justo y comparte con nosotros los datos de su cosecha. El tostado medio conserva el dulzor volcánico y da un cuerpo limpio y redondo. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Guatemala"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cacao",
+                  "ralladura de naranja",
+                  "especias cálidas"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Especias + Tierra"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -168,6 +942,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Guatemala"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cocoa",
+              "orange zest",
+              "warm spice"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Spice + Earth"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Antigua Volcán Orgánico, 5 lb, Grano entero",
+            "shortDescription": "Un guatemalteco orgánico con cacao, ralladura de naranja y especias cálidas.",
+            "description": "Cultivado a la sombra de tres volcanes en Antigua, Guatemala, este café orgánico y de comercio justo lleva la riqueza mineral del suelo. La taza tiene cacao y ralladura de naranja al frente y un final de especias cálidas. Entre las notas de cata destacan cacao, ralladura de naranja y especias cálidas, con cuerpo medio y acidez media.\n\nCompramos a una cooperativa que paga por encima del mínimo de comercio justo y comparte con nosotros los datos de su cosecha. El tostado medio conserva el dulzor volcánico y da un cuerpo limpio y redondo. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Guatemala"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cacao",
+                  "ralladura de naranja",
+                  "especias cálidas"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Especias + Tierra"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "5 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -190,6 +1119,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Guatemala"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cocoa",
+              "orange zest",
+              "warm spice"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Spice + Earth"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Antigua Volcán Orgánico, 5 lb, Goteo",
+            "shortDescription": "Un guatemalteco orgánico con cacao, ralladura de naranja y especias cálidas.",
+            "description": "Cultivado a la sombra de tres volcanes en Antigua, Guatemala, este café orgánico y de comercio justo lleva la riqueza mineral del suelo. La taza tiene cacao y ralladura de naranja al frente y un final de especias cálidas. Entre las notas de cata destacan cacao, ralladura de naranja y especias cálidas, con cuerpo medio y acidez media.\n\nCompramos a una cooperativa que paga por encima del mínimo de comercio justo y comparte con nosotros los datos de su cosecha. El tostado medio conserva el dulzor volcánico y da un cuerpo limpio y redondo. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Guatemala"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cacao",
+                  "ralladura de naranja",
+                  "especias cálidas"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Especias + Tierra"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "5 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       }

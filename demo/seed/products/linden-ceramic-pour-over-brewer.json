@@ -11,6 +11,7 @@
     "brand": "Frescopa",
     "shortDescription": "A hand-glazed ceramic dripper for one clean cup at a time.",
     "description": "The Linden dripper is a hand-glazed ceramic cone with spiral ridges that guide water evenly through the grounds. It brews one clean, balanced cup at a time and sits on most mugs and servers. Specifications at a glance: ceramic construction, 20 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nIt fits a standard cone paper filter and holds enough grounds for up to sixteen ounces. Rinse the filter first to warm the ceramic, and wash the dripper by hand or on the top rack of a dishwasher. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 12-month warranty covers manufacturing defects.",
+    "featured": true,
     "images": [
       {
         "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:aa7e1918-9723-4bd6-a0c0-ce9acd72d5cb",
@@ -22,6 +23,67 @@
       {
         "priceBookId": "guest",
         "regular": 38
+      }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Best seller"
+      },
+      {
+        "code": "equipment_type",
+        "value": "Pour-over brewer"
+      },
+      {
+        "code": "is_featured",
+        "value": "true"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "true"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Gotero de cerámica Linden para vertido manual",
+        "shortDescription": "Un gotero de cerámica esmaltado a mano para una taza limpia a la vez.",
+        "description": "El gotero Linden es un cono de cerámica esmaltado a mano con estrías en espiral que guían el agua de manera pareja a través del café. Prepara una taza limpia y equilibrada a la vez y se apoya en la mayoría de las tazas y jarras. Especificaciones: construcción de cerámica, capacidad de 20 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nAdmite un filtro de papel cónico estándar y tiene espacio para café suficiente para hasta dieciséis onzas. Enjuaga primero el filtro para calentar la cerámica y lava el gotero a mano o en la rejilla superior del lavavajillas. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 12 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Cafetera de vertido manual"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Más vendido"
+          }
+        ]
       }
     ]
   }

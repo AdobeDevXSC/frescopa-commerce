@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 48
       }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Stovetop kettle"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Tetera de cuello de cisne Kettlewright para estufa",
+        "shortDescription": "Una tetera de 32 oz con cuello de cisne para inducción y gas.",
+        "description": "Esta tetera para estufa tiene un pico delgado de cuello de cisne para un vertido lento y constante, y un asa que se mantiene fría y se inclina lejos del calor. El cuerpo de acero inoxidable funciona en estufas de gas, eléctricas y de inducción. Especificaciones: construcción de acero inoxidable, capacidad de 32 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nTiene capacidad para treinta y dos onzas y una tapa plana en el pico que conserva el calor hasta que viertes. Lávala a mano y sécala bien para mantener el acabado brillante. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Tetera para estufa"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

@@ -18,6 +18,165 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Light"
+      },
+      {
+        "code": "origin_country",
+        "values": [
+          "Ethiopia",
+          "Guatemala"
+        ]
+      },
+      {
+        "code": "origin_region",
+        "values": [
+          "Africa",
+          "Latin America"
+        ]
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "lemon zest",
+          "honey",
+          "jasmine"
+        ]
+      },
+      {
+        "code": "flavor_profile",
+        "value": "Citrus + Bright"
+      },
+      {
+        "code": "coffee_type",
+        "value": "Blend"
+      },
+      {
+        "code": "process",
+        "value": "Washed"
+      },
+      {
+        "code": "certifications",
+        "value": "Direct trade"
+      },
+      {
+        "code": "brew_method",
+        "values": [
+          "Pour-over",
+          "Drip"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Mezcla Alba Matutina",
+        "shortDescription": "Un tostado claro y brillante con ralladura de limón, miel y jazmín.",
+        "description": "Alba es una mezcla de tostado claro que combina cafés lavados de Etiopía con lotes guatemaltecos de fincas de gran altura. Los granos etíopes elevan la taza con jazmín y ralladura de limón, y los guatemaltecos aportan debajo un dulzor a miel. El sabor comienza con ralladura de limón, sigue con miel y cierra con jazmín. Tiene cuerpo ligero y acidez alta.\n\nTostamos Alba justo lo necesario para resaltar el dulzor sin tapar las delicadas notas florales. Está pensada para una mañana tranquila y una taza limpia y brillante que nunca sabe filosa ni agria. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Claro"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Etiopía",
+              "Guatemala"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "África",
+              "América Latina"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "ralladura de limón",
+              "miel",
+              "jazmín"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Cítrico + Brillante"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Mezcla"
+          },
+          {
+            "code": "process",
+            "value": "Lavado"
+          },
+          {
+            "code": "certifications",
+            "value": "Comercio directo"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Vertido manual",
+              "Goteo"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "size",
@@ -65,6 +224,167 @@
             "priceBookId": "guest",
             "regular": 15.5
           }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Ethiopia",
+              "Guatemala"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Africa",
+              "Latin America"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "lemon zest",
+              "honey",
+              "jasmine"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Citrus + Bright"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla Alba Matutina, 12 oz, Grano entero",
+            "shortDescription": "Un tostado claro y brillante con ralladura de limón, miel y jazmín.",
+            "description": "Alba es una mezcla de tostado claro que combina cafés lavados de Etiopía con lotes guatemaltecos de fincas de gran altura. Los granos etíopes elevan la taza con jazmín y ralladura de limón, y los guatemaltecos aportan debajo un dulzor a miel. El sabor comienza con ralladura de limón, sigue con miel y cierra con jazmín. Tiene cuerpo ligero y acidez alta.\n\nTostamos Alba justo lo necesario para resaltar el dulzor sin tapar las delicadas notas florales. Está pensada para una mañana tranquila y una taza limpia y brillante que nunca sabe filosa ni agria. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Etiopía",
+                  "Guatemala"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "África",
+                  "América Latina"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "ralladura de limón",
+                  "miel",
+                  "jazmín"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Cítrico + Brillante"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
+          }
         ]
       },
       {
@@ -80,6 +400,167 @@
           {
             "priceBookId": "guest",
             "regular": 15.5
+          }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Ethiopia",
+              "Guatemala"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Africa",
+              "Latin America"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "lemon zest",
+              "honey",
+              "jasmine"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Citrus + Bright"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla Alba Matutina, 12 oz, Goteo",
+            "shortDescription": "Un tostado claro y brillante con ralladura de limón, miel y jazmín.",
+            "description": "Alba es una mezcla de tostado claro que combina cafés lavados de Etiopía con lotes guatemaltecos de fincas de gran altura. Los granos etíopes elevan la taza con jazmín y ralladura de limón, y los guatemaltecos aportan debajo un dulzor a miel. El sabor comienza con ralladura de limón, sigue con miel y cierra con jazmín. Tiene cuerpo ligero y acidez alta.\n\nTostamos Alba justo lo necesario para resaltar el dulzor sin tapar las delicadas notas florales. Está pensada para una mañana tranquila y una taza limpia y brillante que nunca sabe filosa ni agria. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Etiopía",
+                  "Guatemala"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "África",
+                  "América Latina"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "ralladura de limón",
+                  "miel",
+                  "jazmín"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Cítrico + Brillante"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -97,6 +578,167 @@
             "priceBookId": "guest",
             "regular": 36
           }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Ethiopia",
+              "Guatemala"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Africa",
+              "Latin America"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "lemon zest",
+              "honey",
+              "jasmine"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Citrus + Bright"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla Alba Matutina, 2 lb, Grano entero",
+            "shortDescription": "Un tostado claro y brillante con ralladura de limón, miel y jazmín.",
+            "description": "Alba es una mezcla de tostado claro que combina cafés lavados de Etiopía con lotes guatemaltecos de fincas de gran altura. Los granos etíopes elevan la taza con jazmín y ralladura de limón, y los guatemaltecos aportan debajo un dulzor a miel. El sabor comienza con ralladura de limón, sigue con miel y cierra con jazmín. Tiene cuerpo ligero y acidez alta.\n\nTostamos Alba justo lo necesario para resaltar el dulzor sin tapar las delicadas notas florales. Está pensada para una mañana tranquila y una taza limpia y brillante que nunca sabe filosa ni agria. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Etiopía",
+                  "Guatemala"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "África",
+                  "América Latina"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "ralladura de limón",
+                  "miel",
+                  "jazmín"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Cítrico + Brillante"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
+          }
         ]
       },
       {
@@ -112,6 +754,167 @@
           {
             "priceBookId": "guest",
             "regular": 36
+          }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Ethiopia",
+              "Guatemala"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Africa",
+              "Latin America"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "lemon zest",
+              "honey",
+              "jasmine"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Citrus + Bright"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla Alba Matutina, 2 lb, Goteo",
+            "shortDescription": "Un tostado claro y brillante con ralladura de limón, miel y jazmín.",
+            "description": "Alba es una mezcla de tostado claro que combina cafés lavados de Etiopía con lotes guatemaltecos de fincas de gran altura. Los granos etíopes elevan la taza con jazmín y ralladura de limón, y los guatemaltecos aportan debajo un dulzor a miel. El sabor comienza con ralladura de limón, sigue con miel y cierra con jazmín. Tiene cuerpo ligero y acidez alta.\n\nTostamos Alba justo lo necesario para resaltar el dulzor sin tapar las delicadas notas florales. Está pensada para una mañana tranquila y una taza limpia y brillante que nunca sabe filosa ni agria. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Etiopía",
+                  "Guatemala"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "África",
+                  "América Latina"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "ralladura de limón",
+                  "miel",
+                  "jazmín"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Cítrico + Brillante"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       }

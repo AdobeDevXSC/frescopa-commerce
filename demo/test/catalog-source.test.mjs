@@ -33,11 +33,12 @@ test('slugify and csv round trip', () => {
   assert.deepEqual(rows, [{ sku: 'A', name: 'x, "y"' }]);
 });
 
-test('buildRows: manifest yields 150 rows, 23/90/37, no B2B, parents exist', () => {
+test('buildRows: manifest yields 148 rows, 23/90/35, no B2B, parents exist', () => {
   const rows = buildRows(parseCsv(fs.readFileSync(path.join(dir, 'sku_image_manifest.csv'), 'utf8')));
   const count = (t) => rows.filter((r) => r.type === t).length;
-  assert.equal(rows.length, 150);
-  assert.deepEqual([count('configurable'), count('variant'), count('simple')], [23, 90, 37]);
+  assert.equal(rows.length, 148);
+  assert.deepEqual([count('configurable'), count('variant'), count('simple')], [23, 90, 35]);
+  ['TMP-GRD-CB', 'BRW-BAT-12'].forEach((sku) => assert.ok(!rows.some((r) => r.sku === `FRE-${sku}` || r.sku === sku)));
   assert.equal(rows.filter((r) => r.sku.startsWith('FRE-B2B')).length, 0);
   const skus = new Set(rows.map((r) => r.sku));
   rows.filter((r) => r.type === 'variant').forEach((r) => assert.ok(skus.has(r.parent_sku), r.sku));
@@ -53,5 +54,20 @@ test('applyOverrides fills blanks only and the committed CSV has prices and note
   });
   const rows = parseCsv(fs.readFileSync(path.join(dir, 'catalog-source.csv'), 'utf8'));
   assert.equal(rows.filter((r) => r.type !== 'configurable' && !r.guest_price).length, 0);
-  assert.ok(rows.every((r) => ['from-v2', 'placeholder'].includes(r.notes) || r.notes.endsWith('price invented at user request')));
+  assert.ok(rows.every((r) => ['from-v2', 'placeholder', 'products.csv'].includes(r.notes) || r.notes.endsWith('price invented at user request')));
+});
+
+test('products-master.csv: 148 non-B2B SKUs in en_US and es_US, guest prices match the catalog', () => {
+  const master = parseCsv(fs.readFileSync(path.join(dir, 'products-master.csv'), 'utf8'));
+  const en = master.filter((m) => m.locale === 'en_US');
+  assert.equal(master.length, 296);
+  assert.equal(en.length, 148);
+  assert.equal(master.filter((m) => m.locale === 'es_US').length, 148);
+  assert.ok(!master.some((m) => /^(TMP-GRD-CB|BRW-BAT-12)$/.test(m.sku)));
+  assert.equal(en.filter((m) => m.price_sale).length, 30);
+  const rows = parseCsv(fs.readFileSync(path.join(dir, 'catalog-source.csv'), 'utf8'));
+  const price = new Map(rows.map((r) => [r.sku, r.guest_price]));
+  en.filter((m) => price.get(m.sku)).forEach((m) => assert.equal(Number(price.get(m.sku)), Number(m.price_default), m.sku));
+  const cd = rows.find((r) => r.sku === 'FRE-COF-CD');
+  assert.equal(cd.description, en.find((m) => m.sku === 'FRE-COF-CD').description);
 });

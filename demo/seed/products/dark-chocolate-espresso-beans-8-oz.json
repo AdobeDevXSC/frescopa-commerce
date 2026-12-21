@@ -21,7 +21,56 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 12
+        "regular": 12,
+        "salePrice": 10.8,
+        "saleStart": "2026-11-16",
+        "saleEnd": "2026-12-31",
+        "discountPct": 10
+      }
+    ],
+    "attributes": [
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "true"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Granos de espresso con chocolate oscuro, 8 oz",
+        "shortDescription": "Granos de espresso cubiertos de chocolate oscuro.",
+        "description": "Granos de espresso tostados enteros cubiertos de chocolate oscuro, con un crujido nítido y un sabor profundo a café en cada bocado. Son ligeramente amargos y no demasiado dulces. Cada paquete es de 8 oz. Contiene: soya. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nCada bolsa de ocho onzas es resellable. Como son granos de café de verdad, una porción tiene aproximadamente la cafeína de media taza de café, así que disfrútalos con moderación. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Despensa",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ]
       }
     ]
   }

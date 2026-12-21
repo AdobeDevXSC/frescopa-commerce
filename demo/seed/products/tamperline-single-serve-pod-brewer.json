@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 89
       }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Single-serve brewer"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Cafetera de cápsulas individuales Tamperline",
+        "shortDescription": "Una cafetera compacta de porción individual con tres tamaños de taza.",
+        "description": "La cafetera de cápsulas prepara una taza en menos de un minuto, con cápsulas que se ajustan a la forma estándar de porción individual. Un dial sencillo te permite elegir entre una taza pequeña, mediana o grande. Especificaciones: construcción de plástico y acero inoxidable, capacidad de 40 onzas, alimentación eléctrica. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nEl depósito de agua tiene capacidad para cuarenta onzas y se retira para llenarlo en el fregadero. El portacápsulas se levanta para enjuagarlo, y un apagado automático desconecta la máquina dos horas después de la última preparación. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 12 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Cafetera de porción individual"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

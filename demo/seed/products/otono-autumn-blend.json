@@ -18,6 +18,161 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Medium"
+      },
+      {
+        "code": "origin_country",
+        "values": [
+          "Brazil",
+          "Guatemala",
+          "Kenya"
+        ]
+      },
+      {
+        "code": "origin_region",
+        "values": [
+          "Latin America",
+          "Africa"
+        ]
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "maple",
+          "roasted hazelnut",
+          "dried fig"
+        ]
+      },
+      {
+        "code": "flavor_profile",
+        "value": "Chocolate + Nut"
+      },
+      {
+        "code": "coffee_type",
+        "value": "Seasonal blend"
+      },
+      {
+        "code": "process",
+        "value": "Washed"
+      },
+      {
+        "code": "brew_method",
+        "values": [
+          "Drip",
+          "Pour-over",
+          "French press"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Mezcla de Otoño",
+        "shortDescription": "Una mezcla acogedora de otoño con maple, avellana tostada e higo seco.",
+        "description": "Otoño es una mezcla de temporada que sabe tal como se siente la estación, con dulzor a maple, avellana tostada y un final a higo seco. Los granos brasileños y guatemaltecos construyen el cuerpo, y un toque de café keniano da un ligero impulso. En la taza encontrarás maple, avellana tostada y higo seco, con cuerpo medio y acidez media.\n\nLa tostamos a un punto medio con un desarrollo un poco más largo para suavizar las asperezas. Es un café cómodo para las mañanas frescas y combina muy bien con productos de panadería. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medio"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brasil",
+              "Guatemala",
+              "Kenia"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "América Latina",
+              "África"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "maple",
+              "avellana tostada",
+              "higo seco"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nuez"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Mezcla de temporada"
+          },
+          {
+            "code": "process",
+            "value": "Lavado"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Goteo",
+              "Vertido manual",
+              "Prensa francesa"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "size",
@@ -65,6 +220,171 @@
             "priceBookId": "guest",
             "regular": 17.5
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Seasonal"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Guatemala",
+              "Kenya"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Africa"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "maple",
+              "roasted hazelnut",
+              "dried fig"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Seasonal blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla de Otoño, 12 oz, Grano entero",
+            "shortDescription": "Una mezcla acogedora de otoño con maple, avellana tostada e higo seco.",
+            "description": "Otoño es una mezcla de temporada que sabe tal como se siente la estación, con dulzor a maple, avellana tostada y un final a higo seco. Los granos brasileños y guatemaltecos construyen el cuerpo, y un toque de café keniano da un ligero impulso. En la taza encontrarás maple, avellana tostada y higo seco, con cuerpo medio y acidez media.\n\nLa tostamos a un punto medio con un desarrollo un poco más largo para suavizar las asperezas. Es un café cómodo para las mañanas frescas y combina muy bien con productos de panadería. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Guatemala",
+                  "Kenia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "África"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "maple",
+                  "avellana tostada",
+                  "higo seco"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla de temporada"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "De temporada"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
+          }
         ]
       },
       {
@@ -80,6 +400,171 @@
           {
             "priceBookId": "guest",
             "regular": 17.5
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Seasonal"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Guatemala",
+              "Kenya"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Africa"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "maple",
+              "roasted hazelnut",
+              "dried fig"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Seasonal blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla de Otoño, 12 oz, Goteo",
+            "shortDescription": "Una mezcla acogedora de otoño con maple, avellana tostada e higo seco.",
+            "description": "Otoño es una mezcla de temporada que sabe tal como se siente la estación, con dulzor a maple, avellana tostada y un final a higo seco. Los granos brasileños y guatemaltecos construyen el cuerpo, y un toque de café keniano da un ligero impulso. En la taza encontrarás maple, avellana tostada y higo seco, con cuerpo medio y acidez media.\n\nLa tostamos a un punto medio con un desarrollo un poco más largo para suavizar las asperezas. Es un café cómodo para las mañanas frescas y combina muy bien con productos de panadería. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Guatemala",
+                  "Kenia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "África"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "maple",
+                  "avellana tostada",
+                  "higo seco"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla de temporada"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "De temporada"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -97,6 +582,171 @@
             "priceBookId": "guest",
             "regular": 40
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Seasonal"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Guatemala",
+              "Kenya"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Africa"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "maple",
+              "roasted hazelnut",
+              "dried fig"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Seasonal blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla de Otoño, 2 lb, Grano entero",
+            "shortDescription": "Una mezcla acogedora de otoño con maple, avellana tostada e higo seco.",
+            "description": "Otoño es una mezcla de temporada que sabe tal como se siente la estación, con dulzor a maple, avellana tostada y un final a higo seco. Los granos brasileños y guatemaltecos construyen el cuerpo, y un toque de café keniano da un ligero impulso. En la taza encontrarás maple, avellana tostada y higo seco, con cuerpo medio y acidez media.\n\nLa tostamos a un punto medio con un desarrollo un poco más largo para suavizar las asperezas. Es un café cómodo para las mañanas frescas y combina muy bien con productos de panadería. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Guatemala",
+                  "Kenia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "África"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "maple",
+                  "avellana tostada",
+                  "higo seco"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla de temporada"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "De temporada"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
+          }
         ]
       },
       {
@@ -112,6 +762,171 @@
           {
             "priceBookId": "guest",
             "regular": 40
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Seasonal"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Guatemala",
+              "Kenya"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Africa"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "maple",
+              "roasted hazelnut",
+              "dried fig"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Seasonal blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla de Otoño, 2 lb, Goteo",
+            "shortDescription": "Una mezcla acogedora de otoño con maple, avellana tostada e higo seco.",
+            "description": "Otoño es una mezcla de temporada que sabe tal como se siente la estación, con dulzor a maple, avellana tostada y un final a higo seco. Los granos brasileños y guatemaltecos construyen el cuerpo, y un toque de café keniano da un ligero impulso. En la taza encontrarás maple, avellana tostada y higo seco, con cuerpo medio y acidez media.\n\nLa tostamos a un punto medio con un desarrollo un poco más largo para suavizar las asperezas. Es un café cómodo para las mañanas frescas y combina muy bien con productos de panadería. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Guatemala",
+                  "Kenia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "África"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "maple",
+                  "avellana tostada",
+                  "higo seco"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla de temporada"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "De temporada"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       }

@@ -23,6 +23,99 @@
         "priceBookId": "guest",
         "regular": 14.5
       }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Dark"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "dark cocoa",
+          "toasted sugar",
+          "orange peel"
+        ]
+      },
+      {
+        "code": "coffee_type",
+        "value": "Blend"
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Cápsulas para espresso Fuego, 20 unidades",
+        "shortDescription": "Veinte cápsulas para espresso de nuestra mezcla Fuego.",
+        "description": "Las cápsulas Fuego llevan nuestra mezcla para espresso a una máquina de cápsulas, con una dosis densa de café molido y una crema espesa. La taza es rica y dulce, con cacao oscuro y cáscara de naranja. Cada paquete es de 20 uds. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nCada caja trae veinte cápsulas de aluminio que se ajustan a la mayoría de las máquinas de cápsulas, y cada una está sellada para conservar el aroma. Prepara un shot corto para espresso o uno largo para una taza más grande estilo americano. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Oscuro"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cacao oscuro",
+              "azúcar tostada",
+              "cáscara de naranja"
+            ]
+          },
+          {
+            "code": "coffee_type",
+            "value": "Mezcla"
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
+      }
     ]
   }
 }

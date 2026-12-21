@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 59
       }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Manual burr grinder"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Molino manual Tamperline",
+        "shortDescription": "Un molino compacto de rebabas de acero para viajes y camping.",
+        "description": "El Molino manual es un molino de rebabas compacto con un juego de rebabas de acero inoxidable y una manivela suave. Cabe en una maleta de viaje y muele lo suficiente para dos tazas en cerca de un minuto. Especificaciones: construcción de acero inoxidable, capacidad de 1 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nUn dial debajo de las rebabas ajusta la molienda de espresso a gruesa, y el recipiente removible guarda cerca de una onza de café molido. No necesita electricidad, por eso es ideal para viajes y camping. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Molino manual de rebabas"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

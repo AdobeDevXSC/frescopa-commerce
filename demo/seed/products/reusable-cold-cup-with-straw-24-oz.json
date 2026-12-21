@@ -23,6 +23,67 @@
         "priceBookId": "guest",
         "regular": 18
       }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Seasonal"
+      },
+      {
+        "code": "equipment_type",
+        "value": "Cold cup"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Vaso reutilizable para bebidas frías con popote, 24 oz",
+        "shortDescription": "Un vaso reutilizable de 24 oz para bebidas frías, con tapa y popote.",
+        "description": "Este vaso reutilizable para bebidas frías es de plástico duradero sin BPA, con cuerpo transparente y tapa y popote a juego. Está hecho para café helado, cold brew y té con hielo. Especificaciones: construcción de plástico sin bpa, capacidad de 24 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nTiene capacidad para veinticuatro onzas y una tapa de rosca que sella contra salpicaduras. El popote es reutilizable, y todo el set se puede lavar en la rejilla superior del lavavajillas. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo.",
+        "category": "Vajilla y vasos",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Vaso para bebidas frías"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "De temporada"
+          }
+        ]
+      }
     ]
   }
 }

@@ -23,6 +23,89 @@
         "priceBookId": "guest",
         "regular": 26
       }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Seasonal"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "peach",
+          "malt"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "tea_type",
+        "value": "Black"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Té helado negro con durazno en botellas de 12 oz, paquete de 12",
+        "shortDescription": "Un paquete de doce botellas de té helado negro con durazno, ligeramente endulzado.",
+        "description": "Este té helado listo para beber se prepara con té negro y se termina con durazno maduro, con el azúcar justa para sentirse dulce sin ser almibarado. Es refrescante directo de la botella. Cada paquete es de 12 oz x 12. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nCada botella contiene doce onzas, y el paquete de doce viene en un cartón reciclable. Sírvelo frío y agita antes de abrir porque el durazno puede asentarse. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Té",
+        "attributes": [
+          {
+            "code": "flavor_notes",
+            "values": [
+              "durazno",
+              "malta"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Negro"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "De temporada"
+          }
+        ]
+      }
     ]
   }
 }

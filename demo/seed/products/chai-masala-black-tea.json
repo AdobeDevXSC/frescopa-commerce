@@ -18,6 +18,91 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Seasonal"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "cardamom",
+          "ginger",
+          "cinnamon"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "tea_type",
+        "value": "Chai"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Té Chai Masala Negro",
+        "shortDescription": "Un chai especiado con cardamomo, jengibre y canela.",
+        "description": "Chai Masala combina un té negro fuerte con cardamomo, canela, jengibre, clavo y pimienta negra enteros. Primero se sienten las especias y luego se asienta un final maltoso y cálido. Notas de cata: cardamomo, jengibre y canela.\n\nDéjalo infusionar un poco más que un té normal para extraer las especias. Agrega leche espumada y una cucharada de miel para un chai latte, o tómalo solo en un día frío. Infusiona a 208 grados durante 5 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+        "category": "Té",
+        "attributes": [
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cardamomo",
+              "jengibre",
+              "canela"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Chai"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "De temporada"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "pack",
@@ -53,6 +138,97 @@
             "priceBookId": "guest",
             "regular": 12
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Seasonal"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cardamom",
+              "ginger",
+              "cinnamon"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Chai"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Té Chai Masala Negro, 20 unidades",
+            "shortDescription": "Un chai especiado con cardamomo, jengibre y canela.",
+            "description": "Chai Masala combina un té negro fuerte con cardamomo, canela, jengibre, clavo y pimienta negra enteros. Primero se sienten las especias y luego se asienta un final maltoso y cálido. Notas de cata: cardamomo, jengibre y canela.\n\nDéjalo infusionar un poco más que un té normal para extraer las especias. Agrega leche espumada y una cucharada de miel para un chai latte, o tómalo solo en un día frío. Infusiona a 208 grados durante 5 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cardamomo",
+                  "jengibre",
+                  "canela"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Chai"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "De temporada"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "20 unidades"
+              }
+            ]
+          }
         ]
       },
       {
@@ -68,6 +244,97 @@
             "priceBookId": "guest",
             "regular": 26
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Seasonal"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cardamom",
+              "ginger",
+              "cinnamon"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Chai"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Té Chai Masala Negro, 50 unidades",
+            "shortDescription": "Un chai especiado con cardamomo, jengibre y canela.",
+            "description": "Chai Masala combina un té negro fuerte con cardamomo, canela, jengibre, clavo y pimienta negra enteros. Primero se sienten las especias y luego se asienta un final maltoso y cálido. Notas de cata: cardamomo, jengibre y canela.\n\nDéjalo infusionar un poco más que un té normal para extraer las especias. Agrega leche espumada y una cucharada de miel para un chai latte, o tómalo solo en un día frío. Infusiona a 208 grados durante 5 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cardamomo",
+                  "jengibre",
+                  "canela"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Chai"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "De temporada"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "50 unidades"
+              }
+            ]
+          }
         ]
       },
       {
@@ -82,6 +349,97 @@
           {
             "priceBookId": "guest",
             "regular": 44
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Seasonal"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cardamom",
+              "ginger",
+              "cinnamon"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Chai"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Té Chai Masala Negro, 100 unidades",
+            "shortDescription": "Un chai especiado con cardamomo, jengibre y canela.",
+            "description": "Chai Masala combina un té negro fuerte con cardamomo, canela, jengibre, clavo y pimienta negra enteros. Primero se sienten las especias y luego se asienta un final maltoso y cálido. Notas de cata: cardamomo, jengibre y canela.\n\nDéjalo infusionar un poco más que un té normal para extraer las especias. Agrega leche espumada y una cucharada de miel para un chai latte, o tómalo solo en un día frío. Infusiona a 208 grados durante 5 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cardamomo",
+                  "jengibre",
+                  "canela"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Chai"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "De temporada"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "100 unidades"
+              }
+            ]
           }
         ]
       }

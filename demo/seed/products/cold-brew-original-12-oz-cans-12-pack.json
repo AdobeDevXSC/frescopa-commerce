@@ -23,6 +23,97 @@
         "priceBookId": "guest",
         "regular": 24
       }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Medium"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "chocolate",
+          "cherry"
+        ]
+      },
+      {
+        "code": "coffee_type",
+        "value": "Blend"
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Cold brew original en latas de 12 oz, paquete de 12",
+        "shortDescription": "Un paquete de doce latas de cold brew sin azúcar.",
+        "description": "Este cold brew listo para beber se prepara lentamente y se enlata fresco, sin azúcar añadida ni crema. Sabe suave y achocolatado, y conserva su sabor aun cuando se entibia. Cada paquete es de 12 oz x 12. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nCada lata contiene doce onzas, y un paquete de doce llena un estante del refrigerador. Tómalo directo de la lata, sírvelo con hielo o agrégale un chorrito de leche o de bebida de avena. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medio"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "chocolate",
+              "cereza"
+            ]
+          },
+          {
+            "code": "coffee_type",
+            "value": "Mezcla"
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
+      }
     ]
   }
 }
