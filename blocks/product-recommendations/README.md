@@ -16,7 +16,7 @@ The Product Recommendations block provides personalized product recommendations 
 
 ### Consent
 
-Recommendation requests remain available without consent and can use the current product SKU from block configuration or ACDL for contextual recommendations. The placeholder gate grants consent for query values `accept`, `true`, `1`, and `yes` (case-insensitive) and dispatches a `consent.update` notification. Until an accepted notification, requests omit viewing history, purchase history, cart SKUs, and shopper-derived pricing. Explicitly authored `currentsku`/`currentprice` remain available without consent.
+Recommendation requests remain available without consent and can use the current product SKU from block configuration or ACDL for contextual recommendations. The placeholder gate grants consent for query values `accept`, `true`, `1`, and `yes` (case-insensitive) and dispatches a `consent.update` notification. Until an accepted notification, requests omit viewing history, purchase history, and shopper-derived pricing. Explicitly authored `currentsku`/`currentprice` remain available without consent.
 
 The block updates its existing ProductList after acceptance rather than awaiting the event during decoration. Late-added blocks read the latest decision captured in Commerce memory. No consent preference is persisted and no complete CMP/revocation framework is supplied. Requesting recommendations is separate from analytics event collection: the analytics SDK and collector are not loaded until consent is granted, and only if analytics is configured.
 
@@ -41,13 +41,9 @@ Merchants and implementation partners must connect the CMP decision to Boilerpla
 
 #### Event Listeners
 
-- Adobe Data Layer (`adobeDataLayer:change`) for `pageContext`, `productContext`, `categoryContext`, and `shoppingCartContext` — triggers recommendation reload on significant changes
+- Adobe Data Layer (`adobeDataLayer:change`) for `pageContext`, `productContext`, and `categoryContext` — triggers recommendation reload on significant changes
 - `productContext` changes also extract pricing (`specialPrice ?? regularPrice`); shopper-derived prices are passed in `currentProduct` only with consent
 - `consent.update` — refreshes personal request inputs only when the decision changes; repeated denial does not reload the list
-
-#### Event Emitters
-
-- `publishRecsItemAddToCartClick()` — emits recommendation analytics events when items are added to cart
 
 ## Behavior Patterns
 
@@ -56,16 +52,14 @@ Merchants and implementation partners must connect the CMP decision to Boilerpla
 - **Mobile Devices**: Uses intersection observer to load recommendations when section becomes visible
 - **Desktop Devices**: Loads recommendations immediately on page load
 - **Context Changes**: Reloads recommendations when significant context changes occur (product, category, page type)
-- **Cart Changes**: Updates recommendation context when cart contents change
 
 ### User Interaction Flows
 
 1. **Initialization**: Block sets up recommendation context and loads initial recommendations
 2. **Lazy Loading**: On mobile, recommendations load when section becomes visible
-3. **Context Tracking**: Monitors page, product, category, and cart changes to update recommendations
-4. **Product Actions**: Users can add products to cart or navigate to product details
-5. **Wishlist Integration**: Users can add/remove products from wishlist
-6. **Dynamic Reloading**: Recommendations reload when significant context changes occur
+3. **Context Tracking**: Monitors page, product, and category changes to update recommendations
+4. **Product Actions**: Users navigate to product details (no add-to-cart or wishlist; buying happens on frescopa.coffee)
+5. **Dynamic Reloading**: Recommendations reload when significant context changes occur
 
 ### Error Handling
 

@@ -1,32 +1,21 @@
 // Dropin Tools
-import { events } from '@dropins/tools/event-bus.js';
 import { getConfigValue } from '@dropins/tools/lib/aem/configs.js';
 
 // Dropin Components
-import { Button, Icon, provider as UI } from '@dropins/tools/components.js';
 import { tryRenderAemAssetsImage } from '@dropins/tools/lib/aem/assets.js';
-
-// Cart Dropin
-import * as cartApi from '@dropins/storefront-cart/api.js';
 
 // Recommendations Dropin
 import ProductList from '@dropins/storefront-recommendations/containers/ProductList.js';
 import { render as provider } from '@dropins/storefront-recommendations/render.js';
-import { publishRecsItemAddToCartClick } from '@dropins/storefront-recommendations/api.js';
-
-// Wishlist Dropin
-import { WishlistToggle } from '@dropins/storefront-wishlist/containers/WishlistToggle.js';
-import { render as wishlistRender } from '@dropins/storefront-wishlist/render.js';
 
 // Block-level
 import { readBlockConfig } from '../../scripts/aem.js';
 import {
-  fetchPlaceholders, getProductLink, getStoreIdentifier, isConsentGranted,
+  getProductLink, getStoreIdentifier, isConsentGranted,
 } from '../../scripts/commerce.js';
 
 // Initializers
 import '../../scripts/initializers/recommendations.js';
-import '../../scripts/initializers/wishlist.js';
 
 const isMobile = window.matchMedia('only screen and (max-width: 900px)').matches;
 
@@ -119,8 +108,6 @@ export function getPurchaseHistory() {
 }
 
 export default async function decorate(block) {
-  const labels = await fetchPlaceholders();
-
   // Hide configuration rows if they exist
   const children = [...block.children];
   children.forEach((child) => {
@@ -173,20 +160,6 @@ export default async function decorate(block) {
 
     const createProductLink = (item) => getProductLink(item.urlKey, item.sku);
 
-    let recommendationsData = null;
-
-    // Get data from the event bus to set publish events
-    events.on(
-      'recommendations/data',
-      (data) => {
-        recommendationsData = data;
-        if (data?.items?.length) {
-          recommendationsData = data;
-        }
-      },
-      { eager: true },
-    );
-
     try {
       const skuFromConfig = !!currentsku;
       const resolvedSku = currentsku || context.currentSku;
@@ -208,7 +181,6 @@ export default async function decorate(block) {
 
       const requestContext = {
         currentProduct,
-        cartSkus: consented ? context.cartSkus : undefined,
         userViewHistory: getProductViewHistory(),
         userPurchaseHistory: getPurchaseHistory(),
       };
@@ -223,71 +195,6 @@ export default async function decorate(block) {
           recId: recid,
           ...requestContext,
           slots: {
-            Footer: (ctx) => {
-              const wrapper = document.createElement('div');
-              wrapper.className = 'footer__wrapper';
-
-              const addToCart = document.createElement('div');
-              addToCart.className = 'footer__button--add-to-cart';
-              wrapper.appendChild(addToCart);
-
-              if (ctx.item.itemType === 'SimpleProductView') {
-                // Add to Cart Button
-                UI.render(Button, {
-                  children: labels.Global?.AddProductToCart,
-                  icon: Icon({ source: 'Cart' }),
-                  onClick: ctx.item.inStock
-                    ? (event) => {
-                      cartApi.addProductsToCart([
-                        { sku: ctx.item.sku, quantity: 1 },
-                      ]);
-                      // Prevent the click event from bubbling up to the parent span
-                      // to avoid triggering the recs-item-click event
-                      event.stopPropagation();
-                      // Publish ACDL event for add to cart click
-                      const recommendationUnit = recommendationsData?.find(
-                        (unit) => unit.items?.some(
-                          (unitItem) => unitItem.sku === ctx.item.sku,
-                        ),
-                      );
-                      publishRecsItemAddToCartClick({
-                        recommendationUnit,
-                        pagePlacement: 'product-list',
-                        yOffsetTop: addToCart.getBoundingClientRect().top ?? 0,
-                        yOffsetBottom:
-                          addToCart.getBoundingClientRect().bottom ?? 0,
-                        productId: ctx.index,
-                      });
-                    }
-                    : undefined,
-                  variant: 'primary',
-                  disabled: !ctx.item.inStock,
-                })(addToCart);
-              } else {
-                // Select Options Button
-                UI.render(Button, {
-                  children:
-                    labels.Global?.SelectProductOptions,
-                  href: createProductLink(ctx.item),
-                  variant: 'tertiary',
-                })(addToCart);
-              }
-
-              // Wishlist Button
-              const $wishlistToggle = document.createElement('div');
-              $wishlistToggle.classList.add('footer__button--wishlist-toggle');
-
-              // Render Icon
-              wishlistRender.render(WishlistToggle, {
-                product: ctx.item,
-              })($wishlistToggle);
-
-              // Append to Cart Item
-              wrapper.appendChild($wishlistToggle);
-
-              ctx.replaceWith(wrapper);
-            },
-
             Thumbnail: (ctx) => {
               const { item, defaultImageProps } = ctx;
               const wrapper = document.createElement('a');
@@ -350,12 +257,7 @@ export default async function decorate(block) {
       (key) => newContext[key] !== previousContext[key] && newContext[key] !== undefined,
     );
 
-    // cartSkus is a new array reference on every update, so compare by content
-    const cartSkusChanged = newContext.cartSkus !== undefined
-      && (newContext.cartSkus.length !== previousContext.cartSkus?.length
-        || newContext.cartSkus.some((sku, index) => sku !== previousContext.cartSkus?.[index]));
-
-    return hasSignificantChanges || cartSkusChanged;
+    return hasSignificantChanges;
   }
 
   function updateContext(updates) {
@@ -383,7 +285,7 @@ export default async function decorate(block) {
   function handleProductChanges({ productContext }) {
     const incomingSku = productContext?.sku;
     // Ignore productContext pushes for a different SKU once currentSku is set
-    // (e.g. the cart dropin's own add-to-cart tracking push for another product).
+    // (e.g. a tracking push for another product).
     if (context.currentSku !== undefined && incomingSku !== context.currentSku) {
       return;
     }
@@ -404,15 +306,6 @@ export default async function decorate(block) {
   function handlePageTypeChanges({ pageContext }) {
     updateContext({ pageType: pageContext?.pageType });
   }
-
-  function handleCartChanges(cartData) {
-    const cartSkus = !cartData || cartData.totalQuantity === 0
-      ? []
-      : cartData.items?.map((item) => item.sku) ?? [];
-    updateContext({ cartSkus });
-  }
-
-  events.on('cart/data', handleCartChanges, { eager: true });
 
   window.adobeDataLayer.push((dl) => {
     dl.addEventListener('adobeDataLayer:change', handlePageTypeChanges, { path: 'pageContext' });
