@@ -13,6 +13,7 @@
     "verify": "node bin/verify.mjs",
     "reset": "node bin/reset.mjs",
     "seed:push": "node bin/seed-push.mjs",
+    "catalog:source": "node bin/build-catalog-source.mjs",
     "seed:from-live": "node bin/seed-from-live.mjs",
     "test": "node --test test/*.test.mjs",
     "lint": "cd .. && npx eslint --ext .mjs,.cjs demo"

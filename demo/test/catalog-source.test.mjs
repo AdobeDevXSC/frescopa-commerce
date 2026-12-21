@@ -1,0 +1,45 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import {
+  buildRows, findParent, parseCsv, parseSuffix, slugify, toCsv,
+} from '../bin/build-catalog-source.mjs';
+
+const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '../seed/catalog');
+
+test('parseSuffix: size x grind, pack, weight and colour', () => {
+  assert.deepEqual(parseSuffix('2LB-ES'), { size: '2 lb', grind: 'Espresso', label: '2 lb / Espresso' });
+  assert.equal(parseSuffix('10-WB').size, '10 oz');
+  assert.deepEqual(parseSuffix('50'), { pack: '50 ct', label: '50 ct' });
+  assert.deepEqual(parseSuffix('4OZ'), { size: '4 oz', label: '4 oz' });
+  const c = parseSuffix('MBK');
+  assert.equal(c.color, 'Matte Black');
+  assert.match(c.color_hex, /^#[0-9A-F]{6}$/);
+  assert.throws(() => parseSuffix('XX'), /Unrecognised/);
+});
+
+test('findParent: nests by longest SKU prefix', () => {
+  const set = new Set(['FRE-COF-CD', 'FRE-COF-CD-12-WB', 'FRE-COF-PD', 'FRE-COF-CBC', 'FRE-COF-CB']);
+  assert.equal(findParent('FRE-COF-CD-12-WB', set), 'FRE-COF-CD');
+  assert.equal(findParent('FRE-COF-CD', set), null);
+  assert.equal(findParent('FRE-COF-CBC', set), null);
+});
+
+test('slugify and csv round trip', () => {
+  assert.equal(slugify('Medio Día Half-Caff & Co'), 'medio-dia-half-caff-and-co');
+  const rows = parseCsv(toCsv([{ sku: 'A', name: 'x, "y"' }], ['sku', 'name']));
+  assert.deepEqual(rows, [{ sku: 'A', name: 'x, "y"' }]);
+});
+
+test('buildRows: manifest yields 150 rows, 23/90/37, no B2B, parents exist', () => {
+  const rows = buildRows(parseCsv(fs.readFileSync(path.join(dir, 'sku_image_manifest.csv'), 'utf8')));
+  const count = (t) => rows.filter((r) => r.type === t).length;
+  assert.equal(rows.length, 150);
+  assert.deepEqual([count('configurable'), count('variant'), count('simple')], [23, 90, 37]);
+  assert.equal(rows.filter((r) => r.sku.startsWith('FRE-B2B')).length, 0);
+  const skus = new Set(rows.map((r) => r.sku));
+  rows.filter((r) => r.type === 'variant').forEach((r) => assert.ok(skus.has(r.parent_sku), r.sku));
+  assert.equal(rows.find((r) => r.sku === 'FRE-RSV-EG').collection, 'Reserve');
+});
