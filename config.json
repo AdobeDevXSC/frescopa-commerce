@@ -4,6 +4,7 @@
       "commerce-endpoint": "https://na1-sandbox.api.commerce.adobe.com/3LDiXsPVdCxnS1spVKtGo3/graphql",
       "adobe-commerce-optimizer": true,
       "shopper-api": "https://1394629-956scarletgorilla-stage.adobeio-static.net/api/v1/web",
+      "demo-id": "6d16357b-04b4-4cb3-8d44-c7b47f28966e",
       "commerce-assets-enabled": true,
       "headers": {
         "cs": {
