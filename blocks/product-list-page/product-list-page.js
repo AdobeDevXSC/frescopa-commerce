@@ -6,11 +6,6 @@ import Pagination from '@dropins/storefront-product-discovery/containers/Paginat
 import { render as provider } from '@dropins/storefront-product-discovery/render.js';
 import { Button, Icon, provider as UI } from '@dropins/tools/components.js';
 import { search } from '@dropins/storefront-product-discovery/api.js';
-// Wishlist Dropin
-import { WishlistToggle } from '@dropins/storefront-wishlist/containers/WishlistToggle.js';
-import { render as wishlistRender } from '@dropins/storefront-wishlist/render.js';
-// Cart Dropin
-import * as cartApi from '@dropins/storefront-cart/api.js';
 import { tryRenderAemAssetsImage } from '@dropins/tools/lib/aem/assets.js';
 // Event Bus
 import { events } from '@dropins/tools/event-bus.js';
@@ -21,7 +16,6 @@ import { getSearchStateFromUrl, applySearchStateToUrl } from './search-url.js';
 
 // Initializers
 import '../../scripts/initializers/search.js';
-import '../../scripts/initializers/wishlist.js';
 
 export default async function decorate(block) {
   const labels = await fetchPlaceholders();
@@ -98,9 +92,6 @@ export default async function decorate(block) {
     });
   }
 
-  const requiresPdpConfiguration = (product) => product.typename === 'ComplexProductView'
-    || product.attributes?.some((attr) => attr.name === 'ac_giftcard');
-
   // Badge: a catalog "badge" attribute wins, then Sale (price drop), then Sold out
   const getBadge = (product) => {
     const custom = product.attributes?.find((a) => a.name === 'badge')?.value;
@@ -111,33 +102,6 @@ export default async function decorate(block) {
     if (regular && final && final < regular) return { type: 'sale', label: 'Sale' };
     if (product.inStock === false) return { type: 'out', label: 'Sold out' };
     return null;
-  };
-
-  const getAddToCartButton = (product) => {
-    const productName = product.name || product.sku;
-    const addToCartLabel = `${labels.Global?.AddProductToCart} ${productName}`;
-
-    if (requiresPdpConfiguration(product)) {
-      const button = document.createElement('div');
-      UI.render(Button, {
-        'aria-label': addToCartLabel,
-        children: labels.Global?.AddProductToCart,
-        icon: Icon({ source: 'Cart' }),
-        href: getProductLink(product.urlKey, product.sku),
-        variant: 'primary',
-      })(button);
-      return button;
-    }
-    const button = document.createElement('div');
-    UI.render(Button, {
-      'aria-label': addToCartLabel,
-      children: labels.Global?.AddProductToCart,
-      icon: Icon({ source: 'Cart' }),
-      onClick: () => cartApi.addProductsToCart([{ sku: product.sku, quantity: 1 }]),
-      variant: 'primary',
-      disabled: !product.inStock,
-    })(button);
-    return button;
   };
 
   await Promise.all([
@@ -199,23 +163,8 @@ export default async function decorate(block) {
             ctx.replaceWith(frame);
           }
         },
-        ProductActions: (ctx) => {
-          const actionsWrapper = document.createElement('div');
-          actionsWrapper.className = 'product-discovery-product-actions';
-          // Add to Cart Button
-          const addToCartBtn = getAddToCartButton(ctx.product);
-          addToCartBtn.className = 'product-discovery-product-actions__add-to-cart';
-          // Wishlist Button
-          const $wishlistToggle = document.createElement('div');
-          $wishlistToggle.classList.add('product-discovery-product-actions__wishlist-toggle');
-          wishlistRender.render(WishlistToggle, {
-            product: ctx.product,
-            variant: 'tertiary',
-          })($wishlistToggle);
-          actionsWrapper.appendChild(addToCartBtn);
-          actionsWrapper.appendChild($wishlistToggle);
-          ctx.replaceWith(actionsWrapper);
-        },
+        // Browse-only: no cart or wishlist (buy flow stays on frescopa.coffee)
+        ProductActions: (ctx) => ctx.replaceWith(document.createElement('div')),
       },
     })($productList),
   ]);
