@@ -62,15 +62,19 @@ export default async function decorate(block) {
   window.history.replaceState({}, '', normalizedUrl.toString());
 
   // Request search based on the page type on block load
-  if (config.urlpath) {
-    // If it's a category page...
+  if (config.urlpath || config.category) {
+    // Category page: `urlpath` filters on the ACO category path, `category` on the
+    // catalog "category" attribute (the demo catalog is categorised by attribute)
+    const categoryFilter = config.category
+      ? { attribute: 'category', eq: config.category }
+      : { attribute: 'categoryPath', eq: config.urlpath };
     await search({
       phrase: '', // search all products in the category
       currentPage: searchState.currentPage,
       pageSize,
       sort: searchState?.sort?.length ? searchState.sort : [{ attribute: 'position', direction: 'DESC' }],
       filter: [
-        { attribute: 'categoryPath', eq: config.urlpath }, // Add category filter
+        categoryFilter,
         // Always add visibility filter to the request
         visibilityFilter,
         ...userFilters,
