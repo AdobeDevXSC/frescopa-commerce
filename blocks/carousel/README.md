@@ -18,8 +18,8 @@ support. No autoplay; no shuffle. Honours `prefers-reduced-motion`.
 
 ## Accessibility
 
-- Region with `aria-roledescription="carousel"`; slides are `group`/`slide`
-  with "n of N" labels. Inactive slides are `inert` and `aria-hidden`.
+- Region with `aria-roledescription="carousel"`; slides are list items
+  with `aria-roledescription="slide"` and "n of N" labels. Inactive slides are `inert` and `aria-hidden`.
 - Left/Right arrow, Home and End move between slides while focus is inside the
   block; the slide indicator buttons expose the active slide via
   `aria-current`. All controls are 44px targets with the global focus ring.

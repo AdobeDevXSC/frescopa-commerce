@@ -85,7 +85,6 @@ export default function decorate(block) {
     slide.className = 'carousel-slide';
     slide.id = `${id}-slide-${idx}`;
     slide.dataset.slideIndex = idx;
-    slide.setAttribute('role', 'group');
     slide.setAttribute('aria-roledescription', 'slide');
     slide.setAttribute('aria-label', `${idx + 1} of ${rows.length}`);
     [...row.children].forEach((cell, col) => {
