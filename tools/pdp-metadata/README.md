@@ -23,8 +23,8 @@ node pdp-metadata.js [--config=<path-or-url>] [--origin=<site origin>] [--out=me
 - Queries ACO read-only for each SKU (`meta_title`, `meta_description`, `meta_keyword`, price, images, variants).
   If a SKU is missing from ACO, it falls back to the seed sheet name and short description and warns.
 - Default `og:url` origin is the `main` `.aem.live` site; pass `--origin` for the production domain.
-- Prices: ACO currently returns no guest prices, so offers fall back to `guest_price` from the seed sheet (per variant for configurables).
-- `og:image` values are whatever ACO currently returns for the product. Re-run after the catalog and
+- Prices: used from ACO when it returns them; otherwise offers fall back to `guest_price` from the seed sheet (per variant for configurables).
+- Images: used from ACO unless missing or still a frescopa-v2 URL, in which case the AEM Assets URL from `demo/seed/catalog/image-urls.json` is used.
   image sync so they point at this site's images.
 
 `npm test` at the repo root checks that `metadata.json` covers every PDP URL.
