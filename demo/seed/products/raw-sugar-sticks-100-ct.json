@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Pantry & Treats",
     "brand": "Frescopa",
+    "shortDescription": "One hundred individual sticks of raw cane sugar.",
+    "description": "These sticks hold unrefined raw cane sugar with light golden crystals and a hint of molasses. They sweeten coffee and tea without dissolving into a cloying sweetness. Each package is 100 ct. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nEach box holds one hundred paper sticks, which are individually sealed and compostable. They are handy at the office, at events, and in a travel bag. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-PAN-SS.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:4a0da0d7-40da-4918-9a85-0b4fa32fdfc4",
         "label": "Raw Sugar Sticks 100 ct, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 8
       }
     ]
   }

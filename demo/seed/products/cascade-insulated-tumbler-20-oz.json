@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Drinkware",
     "brand": "Frescopa",
+    "shortDescription": "A 20 oz vacuum-insulated tumbler in three matte colors.",
+    "description": "The Cascade tumbler is double-wall stainless steel with a vacuum seal that keeps drinks hot for six hours and cold for twelve. A powder-coat finish gives a grippy, matte feel in three colors. Specifications at a glance: stainless steel construction, 20 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nThe press-in lid seals against splashes and fits most car cup holders. It is dishwasher safe, and the stainless interior never picks up the taste of your last drink. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 24-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:418fd36b-f489-4de7-96fe-7fd117c0fde8",
         "label": "Cascade Insulated Tumbler 20 oz, product alone",
         "role": "BASE"
       }
@@ -52,17 +54,17 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 28
           }
         ],
         "images": [
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-BLK.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ed661734-bd07-4a8e-bd8d-9a3b215305cc",
             "label": "Cascade Insulated Tumbler 20 oz in Black, product alone",
             "role": "BASE"
           },
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-BLK.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ed661734-bd07-4a8e-bd8d-9a3b215305cc",
             "label": "Cascade Insulated Tumbler 20 oz in Black, product alone",
             "role": "SWATCH"
           }
@@ -79,17 +81,17 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 28
           }
         ],
         "images": [
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-FOR.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ca2629df-3b0f-4aa9-a48b-e48c91f33907",
             "label": "Cascade Insulated Tumbler 20 oz in Forest, product alone",
             "role": "BASE"
           },
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-FOR.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ca2629df-3b0f-4aa9-a48b-e48c91f33907",
             "label": "Cascade Insulated Tumbler 20 oz in Forest, product alone",
             "role": "SWATCH"
           }
@@ -106,17 +108,17 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 28
           }
         ],
         "images": [
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-SND.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:9846d627-f5c0-4e51-a561-dc2be3db8ade",
             "label": "Cascade Insulated Tumbler 20 oz in Sand, product alone",
             "role": "BASE"
           },
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-SND.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:9846d627-f5c0-4e51-a561-dc2be3db8ade",
             "label": "Cascade Insulated Tumbler 20 oz in Sand, product alone",
             "role": "SWATCH"
           }

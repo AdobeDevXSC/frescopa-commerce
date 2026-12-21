@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Pantry & Treats",
     "brand": "Frescopa",
+    "shortDescription": "A bittersweet dark hot chocolate mix in a resealable tin.",
+    "description": "This hot chocolate mix is made from dark cocoa, cane sugar, and a pinch of sea salt, with no powdered creamer or artificial flavor. It makes a rich, bittersweet cup. Each package is 16 oz. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nStir two heaping tablespoons into eight ounces of hot milk. The sixteen ounce tin makes about sixteen cups, and it makes a thoughtful gift alongside a mug. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-PAN-HC.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:fc962ed6-5222-4baf-a454-6a090181bb2f",
         "label": "Dark Hot Chocolate Mix 16 oz, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 15
       }
     ]
   }

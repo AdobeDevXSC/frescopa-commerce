@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Tea",
     "brand": "Frescopa",
+    "shortDescription": "A delicate green tea scented with jasmine blossoms.",
+    "description": "Jasmine Cloud pairs a delicate green tea with real jasmine blossoms, scented slowly in small batches. The cup is light and floral, with a fresh, grassy sweetness and no bitterness. Tasting notes include floral, fresh, and light.\n\nWe pack each pyramid sachet by hand so the whole leaf has room to open. Steep it gently and enjoy it hot in the afternoon, or let it cool and pour it over ice for a fragrant summer drink. Steep at 175 degrees for 3 minutes. Keep it sealed in a cool, dry place away from light and strong odors, and every box ships in recyclable packaging.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-TEA-JC.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8e71dc60-e66e-41e8-acfe-cde3231b3acb",
         "label": "Tea sachet box with a few pyramid sachets in front, muted sage packaging with a white label, label reads Jasmine Cloud Green Tea",
         "role": "BASE"
       }
@@ -49,7 +51,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 11
           }
         ]
       },
@@ -64,7 +66,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 24
           }
         ]
       },
@@ -79,7 +81,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 42
           }
         ]
       }

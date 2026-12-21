@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Frescopa",
+    "shortDescription": "A precision electric gooseneck kettle with variable temperature.",
+    "description": "The Orbit kettle gives you exact control over the pour with a slim gooseneck spout and a temperature dial from 140 to 212 degrees. A built-in hold function keeps the water at your set temperature for an hour. Specifications at a glance: stainless steel construction, 34 ounce capacity, electric powered. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nIt heats a full thirty-four ounces in under five minutes and shuts off automatically when it boils dry. Use it for pour-over coffee, tea, or anything that needs hot water at a specific temperature. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 24-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:09c4d87e-673b-461b-8eb4-ac3a29a61c44",
         "label": "Orbit Electric Gooseneck Kettle, product alone",
         "role": "BASE"
       }
@@ -52,17 +54,17 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 79
           }
         ],
         "images": [
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-MBK.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:05a1d2b4-0414-4ae6-a3b3-1bad7ad35823",
             "label": "Orbit Electric Gooseneck Kettle in Matte Black, product alone",
             "role": "BASE"
           },
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-MBK.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:05a1d2b4-0414-4ae6-a3b3-1bad7ad35823",
             "label": "Orbit Electric Gooseneck Kettle in Matte Black, product alone",
             "role": "SWATCH"
           }
@@ -79,17 +81,17 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 79
           }
         ],
         "images": [
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-BST.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:14b7a9ce-d2e6-4470-b40f-688729ca0ad3",
             "label": "Orbit Electric Gooseneck Kettle in Brushed Steel, product alone",
             "role": "BASE"
           },
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-BST.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:14b7a9ce-d2e6-4470-b40f-688729ca0ad3",
             "label": "Orbit Electric Gooseneck Kettle in Brushed Steel, product alone",
             "role": "SWATCH"
           }
@@ -106,17 +108,17 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 79
           }
         ],
         "images": [
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-CRM.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:55b0ac76-ed7c-4a9c-a853-457bcdac769a",
             "label": "Orbit Electric Gooseneck Kettle in Cream, product alone",
             "role": "BASE"
           },
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-CRM.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:55b0ac76-ed7c-4a9c-a853-457bcdac769a",
             "label": "Orbit Electric Gooseneck Kettle in Cream, product alone",
             "role": "SWATCH"
           }

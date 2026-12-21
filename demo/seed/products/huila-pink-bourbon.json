@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Coffee",
     "brand": "Frescopa",
+    "shortDescription": "A rare variety with red apple, rose, and caramel.",
+    "description": "Pink Bourbon is a rare variety grown in the mountains of Huila, Colombia, and processed by drying the cherries with some of their fruit still on the bean. The honey process gives red apple sweetness, a rose aroma, and a caramel finish. The flavor leads with red apple, followed by rose and a finish of caramel. It has a light body and medium acidity.\n\nLimited lots mean it changes with each harvest, so each bag carries the roast date and the farm. We recommend a slow pour-over, which shows off the delicate floral top notes. It shines as a pour-over or drip brew with water just off the boil, and the lighter roast keeps the delicate notes clear. Store it airtight at room temperature and avoid the fridge, since moisture dulls the flavor.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-RSV-HP.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:6446f31d-5f2f-4770-b9f4-ba0c454059e5",
         "label": "10 oz stand-up pouch, matte black pouch with gold foil lettering, label reads Frescopa and Huila Pink Bourbon, gold roast band",
         "role": "BASE"
       }
@@ -67,7 +69,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 27
           }
         ],
         "attributes": [
@@ -89,7 +91,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 27
           }
         ],
         "attributes": [
@@ -111,7 +113,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 64
           }
         ],
         "attributes": [
@@ -133,7 +135,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 64
           }
         ],
         "attributes": [

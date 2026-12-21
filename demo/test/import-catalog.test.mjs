@@ -7,7 +7,7 @@ import { parseCsv } from '../bin/build-catalog-source.mjs';
 import { buildProducts, parsePrice, loadImageUrls } from '../bin/import-catalog.mjs';
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '../seed/catalog');
-const rows = parseCsv(fs.readFileSync(path.join(dir, 'catalog-source.csv'), 'utf8'));
+const rows = parseCsv(fs.readFileSync(path.join(dir, 'catalog-source.csv'), 'utf8')).map((r) => ({ ...r, guest_price: '' }));
 const opts = { placeholderImages: true, allowMissingPrices: true };
 
 test('parsePrice: blank is missing, numbers and $ prefix parse, junk throws', () => {
@@ -60,4 +60,10 @@ test('missing images fail without --placeholder-images; image-urls.json entries 
 
 test('loadImageUrls accepts strings or { url } and tolerates a missing file', () => {
   assert.deepEqual(loadImageUrls(path.join(dir, 'nope.json')), {});
+});
+
+test('committed catalog-source.csv only lacks prices for the known unpriced SKUs', () => {
+  const real = parseCsv(fs.readFileSync(path.join(dir, 'catalog-source.csv'), 'utf8'));
+  const { missingPrices } = buildProducts(real, { placeholderImages: true, allowMissingPrices: true });
+  assert.ok(missingPrices.length <= 2, `unexpected unpriced SKUs: ${missingPrices}`);
 });

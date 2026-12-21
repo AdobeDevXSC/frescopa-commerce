@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Tamperline",
+    "shortDescription": "A conical burr grinder with 45 settings and a dose timer.",
+    "description": "The Burr Grinder Pro uses hardened conical steel burrs and forty-five grind settings, from fine espresso to coarse French press. A quiet, low-speed motor keeps the beans cool and the grounds uniform. Specifications at a glance: stainless steel and plastic construction, 8 ounce capacity, electric powered. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nThe hopper holds eight ounces of beans, and the timer dial lets you grind exactly the dose you need. Remove the burrs for cleaning every few weeks, and use the included brush between uses. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 24-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/TMP-GRD-BP.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a10751f8-e1fc-41d2-9a4d-53921d6ed802",
         "label": "Tamperline Burr Grinder Pro, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 129
       }
     ]
   }

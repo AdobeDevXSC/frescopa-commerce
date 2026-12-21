@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Frescopa",
+    "shortDescription": "A 10-cup programmable drip coffee maker with a thermal carafe.",
+    "description": "The Harbor brews ten cups with a showerhead that wets the grounds evenly and a thermal carafe that keeps coffee hot without a burner. A programmable timer lets you wake up to a fresh pot. Specifications at a glance: stainless steel and plastic construction, 50 ounce capacity, electric powered. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nThe basket takes a standard cone paper filter, and the removable water tank makes filling simple. Rinse the carafe and basket after each use, and run a descaling cycle every few months. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 24-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5734f439-4c8f-42a4-b596-b9799962f335",
         "label": "Harbor 10-Cup Drip Coffee Maker, product alone",
         "role": "BASE"
       }
@@ -52,17 +54,17 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 99
           }
         ],
         "images": [
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-BLK.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b2cb5792-e947-44a1-a1a2-a03589acb2ca",
             "label": "Harbor 10-Cup Drip Coffee Maker in Black, product alone",
             "role": "BASE"
           },
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-BLK.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b2cb5792-e947-44a1-a1a2-a03589acb2ca",
             "label": "Harbor 10-Cup Drip Coffee Maker in Black, product alone",
             "role": "SWATCH"
           }
@@ -79,17 +81,17 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 99
           }
         ],
         "images": [
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-WHT.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:4bec8d73-8921-43b1-a52d-6bbfe8672cdd",
             "label": "Harbor 10-Cup Drip Coffee Maker in White, product alone",
             "role": "BASE"
           },
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-WHT.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:4bec8d73-8921-43b1-a52d-6bbfe8672cdd",
             "label": "Harbor 10-Cup Drip Coffee Maker in White, product alone",
             "role": "SWATCH"
           }
@@ -106,17 +108,17 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 99
           }
         ],
         "images": [
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-SLV.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:04c7cb87-92fb-454b-ab97-a306614ae4ce",
             "label": "Harbor 10-Cup Drip Coffee Maker in Silver, product alone",
             "role": "BASE"
           },
           {
-            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-SLV.png",
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:04c7cb87-92fb-454b-ab97-a306614ae4ce",
             "label": "Harbor 10-Cup Drip Coffee Maker in Silver, product alone",
             "role": "SWATCH"
           }

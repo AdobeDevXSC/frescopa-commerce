@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Brewlane",
+    "shortDescription": "A glass server, stainless dripper, and wood stand for pour-over.",
+    "description": "This set pairs a glass server with a wood-and-steel stand and a stainless dripper, so you can brew a pour-over at the counter without hunting for a mug. The server has measurement marks in ounces and cups. Specifications at a glance: glass, stainless steel, and wood construction, 24 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nIt brews up to twenty-four ounces in one pour and doubles as a serving carafe on the table. Hand wash the wood stand and dripper, and put the glass server on the top rack of the dishwasher. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 12-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/BRW-EQP-PS.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a2b4d94e-8e7b-45e1-ae70-85842a0b6510",
         "label": "Brewlane Pour-Over Stand and Server Set, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 45
       }
     ]
   }

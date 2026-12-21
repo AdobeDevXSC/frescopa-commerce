@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Brewlane",
+    "shortDescription": "A durable double-wall stainless French press.",
+    "description": "This double-wall stainless French press keeps coffee hot long after it is brewed and survives drops that would break a glass beaker. The matte finish resists fingerprints and stays easy to clean. Specifications at a glance: stainless steel construction, 34 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nIt brews thirty-four ounces and uses the same fine mesh plunger as our glass press. It is a good choice for camping, travel, and busy kitchens where durability matters. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 24-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/BRW-EQP-FS.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:322854a0-4c61-40a3-b044-9bdd44b02cca",
         "label": "Brewlane Stainless French Press 34 oz, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 52
       }
     ]
   }

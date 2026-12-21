@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Pantry & Treats",
     "brand": "Frescopa",
+    "shortDescription": "A tin of buttery shortbread cookies.",
+    "description": "These shortbread cookies are made with real butter, a little salt, and a touch of vanilla, and baked until they are pale gold. They melt at the edges and stay crisp at the center. Each package is 16 oz. Contains: wheat, milk. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nThe sixteen ounce tin holds about twenty-four cookies and works well as a gift. Store it in a cool place and the cookies will keep fresh for several weeks. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-PAN-SH.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:01fd7429-5335-4aa9-ac66-532cb3d0c44a",
         "label": "Shortbread Cookie Tin 16 oz, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 18
       }
     ]
   }

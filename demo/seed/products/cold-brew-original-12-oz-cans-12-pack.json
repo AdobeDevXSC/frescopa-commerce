@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Coffee",
     "brand": "Frescopa",
+    "shortDescription": "A twelve-pack of unsweetened canned cold brew.",
+    "description": "This ready-to-drink cold brew is brewed slowly and canned fresh, with no added sugar and no cream. It tastes smooth and chocolatey, and it keeps its flavor even when it warms up. Each package is 12 oz x 12. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nEach can holds twelve ounces, and a twelve-pack fills a refrigerator shelf. Drink it straight from the can, pour it over ice, or add a splash of milk or oat drink. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-COF-CBR.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5b844c48-685f-41d5-96cb-a1d617d68f37",
         "label": "Cold Brew Original 12 oz Cans, 12-Pack, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 24
       }
     ]
   }

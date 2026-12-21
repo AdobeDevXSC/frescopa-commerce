@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Coffee",
     "brand": "Frescopa",
+    "shortDescription": "A festive blend with cranberry, baking spice, and milk chocolate.",
+    "description": "Celebración is our holiday blend, layered with the fruit and spice of the season. Colombian beans give milk chocolate sweetness, Ethiopian beans bring a cranberry brightness, and Guatemalan beans add a baking spice finish. Tasting notes include cranberry, baking spice, and milk chocolate, carried by a medium body and medium acidity.\n\nWe roast it in limited batches from November through December. It is made for gatherings, so it brews well in bulk, and it is sweet enough to drink black after a long dinner. It brews well in a drip machine, a pour-over, or a French press, and it holds up with milk. For the freshest cup, keep the bag closed tightly and use it within three weeks of opening.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-COF-CB.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5331f33f-bfca-441c-ac72-9f15e42fc970",
         "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Celebración Holiday Blend, amber roast band",
         "role": "BASE"
       }
@@ -61,7 +63,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 18.5
           }
         ]
       },
@@ -77,7 +79,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 18.5
           }
         ]
       },
@@ -93,7 +95,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 42
           }
         ]
       },
@@ -109,7 +111,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 42
           }
         ]
       }

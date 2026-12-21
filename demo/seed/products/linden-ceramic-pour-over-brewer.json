@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Frescopa",
+    "shortDescription": "A hand-glazed ceramic dripper for one clean cup at a time.",
+    "description": "The Linden dripper is a hand-glazed ceramic cone with spiral ridges that guide water evenly through the grounds. It brews one clean, balanced cup at a time and sits on most mugs and servers. Specifications at a glance: ceramic construction, 20 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nIt fits a standard cone paper filter and holds enough grounds for up to sixteen ounces. Rinse the filter first to warm the ceramic, and wash the dripper by hand or on the top rack of a dishwasher. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 12-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-EQP-LPO.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:aa7e1918-9723-4bd6-a0c0-ce9acd72d5cb",
         "label": "Linden Ceramic Pour-Over Brewer, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 38
       }
     ]
   }

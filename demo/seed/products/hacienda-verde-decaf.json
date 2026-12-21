@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Coffee",
     "brand": "Frescopa",
+    "shortDescription": "A smooth decaf with milk chocolate, caramel, and red apple.",
+    "description": "Hacienda Verde is a decaffeinated coffee from a single region of Colombia, decaffeinated with a gentle water process that protects the flavor. The result is a smooth cup with milk chocolate, caramel, and a hint of red apple. In the cup, expect milk chocolate, caramel, and red apple, with a medium body and medium acidity.\n\nMedium roasting keeps the sweetness intact so the decaf never tastes flat or papery. Enjoy it after dinner or any time of day, brewed exactly the way you would brew a full-caffeine coffee. It brews like any full-caffeine coffee, so use your usual drip, pour-over, or French press method. Keep the bag sealed at room temperature, away from light, and use it within a few weeks of opening.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-COF-HV.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1d77ef65-0d27-4c21-be87-a2edcbfa6aa6",
         "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Hacienda Verde Decaf, amber roast band",
         "role": "BASE"
       }
@@ -61,7 +63,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 16.5
           }
         ]
       },
@@ -77,7 +79,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 16.5
           }
         ]
       },
@@ -93,7 +95,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 38
           }
         ]
       },
@@ -109,7 +111,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 38
           }
         ]
       }

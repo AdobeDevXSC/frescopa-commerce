@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Tea",
     "brand": "Frescopa",
+    "shortDescription": "A caffeine-free herbal tea with chamomile, apple, and honey.",
+    "description": "Chamomile Honey is a caffeine-free herbal blend of whole chamomile flowers and a little lemongrass, with a gentle honey sweetness. It tastes of apple and soft flowers, and it is calming without being bland. Tasting notes include honey, apple, and soft floral.\n\nWe keep the flowers whole and dry them slowly to hold the aroma. Steep it covered so the oils stay in the cup, and drink it in the evening when you want something warm and quiet. Steep at 208 degrees for 5 minutes. Keep it sealed in a cool, dry place away from light and strong odors, and every box ships in recyclable packaging.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-TEA-CH.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:4bf62850-32f9-45ea-823b-519a7a604b5f",
         "label": "Tea sachet box with a few pyramid sachets in front, muted sage packaging with a white label, label reads Chamomile Honey Herbal Tea",
         "role": "BASE"
       }
@@ -49,7 +51,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 10
           }
         ]
       },
@@ -64,7 +66,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 22
           }
         ]
       },
@@ -79,7 +81,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 38
           }
         ]
       }

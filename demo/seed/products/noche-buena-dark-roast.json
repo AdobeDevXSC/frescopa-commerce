@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Coffee",
     "brand": "Frescopa",
+    "shortDescription": "A bold dark roast with dark chocolate, molasses, and toasted oak.",
+    "description": "Noche Buena is our boldest everyday roast, a blend of Indonesian and Brazilian beans taken deep into a dark roast. It tastes of dark chocolate and molasses, with a gentle toasted oak finish and none of the harsh bitterness people expect from a dark coffee. Tasting notes include dark chocolate, molasses, and toasted oak, carried by a full body and low acidity.\n\nThe long, slow roast develops body and a syrupy sweetness while keeping the oils sealed inside the bean. It is the one to choose when you want a coffee that still tastes like coffee after a splash of cream. It stands up to a French press or a moka pot and keeps its character with milk or over ice. For the freshest cup, keep the bag closed tightly and use it within three weeks of opening.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-COF-NB.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a61e3c88-d311-4d68-8922-d916fe317a82",
         "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Noche Buena Dark Roast, deep brown roast band",
         "role": "BASE"
       }
@@ -65,7 +67,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 15.5
           }
         ]
       },
@@ -81,7 +83,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 15.5
           }
         ]
       },
@@ -97,7 +99,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 36
           }
         ]
       },
@@ -113,7 +115,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 36
           }
         ]
       },
@@ -129,7 +131,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 80
           }
         ]
       },
@@ -145,7 +147,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 80
           }
         ]
       }

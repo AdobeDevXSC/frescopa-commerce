@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Kettlewright",
+    "shortDescription": "A 32 oz stovetop gooseneck kettle for induction and gas.",
+    "description": "This stovetop kettle has a slim gooseneck spout for a slow, steady pour and a stay-cool handle that angles away from the heat. The stainless steel body works on gas, electric, and induction ranges. Specifications at a glance: stainless steel construction, 32 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nIt holds thirty-two ounces and has a flat spout lid that keeps heat in until you pour. Hand wash it and dry it well to keep the finish bright. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 24-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/KTL-STV-GN.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1b0c9dc7-2e55-4bc0-8e47-74400348c787",
         "label": "Kettlewright Stovetop Gooseneck Kettle, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 48
       }
     ]
   }

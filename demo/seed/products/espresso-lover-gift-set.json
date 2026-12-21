@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Gifts",
     "brand": "Frescopa",
+    "shortDescription": "Espresso blend, four porcelain cups, and biscotti in one set.",
+    "description": "The Espresso Lover set includes a twelve-ounce bag of Fuego Espresso Blend, four porcelain espresso cups with saucers, and a box of almond biscotti. It has everything for a proper espresso moment at home. This set is sized to fit a standard mailer, so it ships quickly and arrives in good shape.\n\nThe coffee is roasted to order, and the cups arrive in a protective box with the other items. Add your own note at checkout. Everything is packed by hand and shipped in recyclable materials, and gift messages are free at checkout.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-GFT-EL.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1cc9ba1e-a5ae-4ca2-adb2-686dac12f4e5",
         "label": "Espresso Lover Gift Set, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 72
       }
     ]
   }

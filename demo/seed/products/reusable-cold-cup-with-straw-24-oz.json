@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Drinkware",
     "brand": "Frescopa",
+    "shortDescription": "A reusable 24 oz cold cup with a lid and straw.",
+    "description": "This reusable cold cup is made from durable, BPA-free plastic with a clear body and a matching lid and straw. It is made for iced coffee, cold brew, and tea over ice. Specifications at a glance: bpa-free plastic construction, 24 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nIt holds twenty-four ounces and has a screw lid that seals against splashes. The straw is reusable, and the whole set is top-rack dishwasher safe. Every Frescopa piece is tested in our own kitchen before it joins the catalog.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CC.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0dc615a1-fcb5-43dc-a09a-90aa46384cf6",
         "label": "Reusable Cold Cup with Straw 24 oz, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 18
       }
     ]
   }

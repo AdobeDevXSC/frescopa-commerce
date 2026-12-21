@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Gifts",
     "brand": "Frescopa",
+    "shortDescription": "Holiday blend coffee, a ceramic mug, and shortbread in one gift box.",
+    "description": "The Holiday Host set has everything for a morning after a party: a twelve-ounce bag of Celebración Holiday Blend, a Linden ceramic mug, and a tin of shortbread cookies. It arrives wrapped in a ribbon. This set is sized to fit a standard mailer, so it ships quickly and arrives in good shape.\n\nThe coffee is roasted to order and the mug is hand-glazed, so each set feels personal. Every set ships in a sturdy gift box with a card for your note. Everything is packed by hand and shipped in recyclable materials, and gift messages are free at checkout.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-GFT-HH.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:36251e27-62c3-4640-8d22-8e3bed1a696e",
         "label": "Holiday Host Gift Set, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 58
       }
     ]
   }

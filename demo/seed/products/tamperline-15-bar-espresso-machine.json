@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Tamperline",
+    "shortDescription": "A semi-automatic espresso machine with a steam wand.",
+    "description": "This semi-automatic espresso machine has a fifteen-bar pump, a stainless steel boiler, and a steam wand that produces silky microfoam. A pressure gauge on the front shows you exactly what is happening in the portafilter. Specifications at a glance: stainless steel construction, 60 ounce capacity, electric powered. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nThe removable water tank holds sixty ounces, and the drip tray lifts out for cleaning. Pair it with a burr grinder and a tamper, and descale the boiler every two to three months. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 24-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/TMP-ESP-15.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:494fd476-2907-4d21-9a52-a512bfff6c61",
         "label": "Tamperline 15-Bar Espresso Machine, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 349
       }
     ]
   }

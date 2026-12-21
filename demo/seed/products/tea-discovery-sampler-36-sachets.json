@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Gifts",
     "brand": "Frescopa",
+    "shortDescription": "Thirty-six sachets of six different teas.",
+    "description": "The Tea Discovery Sampler holds thirty-six sachets across six teas: green, black, chai, herbal, oolong, and a second green. It is a calm way to explore what you like. This set is sized to fit a standard mailer, so it ships quickly and arrives in good shape.\n\nEach sachet is sealed for freshness, and the box includes a steeping guide with times and temperatures. It makes a thoughtful gift for tea lovers and curious beginners. Everything is packed by hand and shipped in recyclable materials, and gift messages are free at checkout.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-GFT-TS.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:79a7de74-04d8-47e2-a95e-fd6188abb93b",
         "label": "Tea Discovery Sampler, 36 Sachets, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 24
       }
     ]
   }

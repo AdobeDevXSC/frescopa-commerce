@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Drinkware",
     "brand": "Frescopa",
+    "shortDescription": "Four porcelain espresso cups with matching saucers.",
+    "description": "This set of four porcelain espresso cups comes with matching saucers in a classic white with a thin green rim. The thick walls hold heat so every shot stays warm while you sip. Specifications at a glance: porcelain construction, 3 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nEach cup holds three ounces, the right size for a straight espresso or a macchiato. They are dishwasher and microwave safe and arrive in a protective gift box. Every Frescopa piece is tested in our own kitchen before it joins the catalog.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-DRK-ES.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:06086164-64d3-4040-a3ec-67a568790171",
         "label": "Espresso Cup and Saucer, Set of 4, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 36
       }
     ]
   }

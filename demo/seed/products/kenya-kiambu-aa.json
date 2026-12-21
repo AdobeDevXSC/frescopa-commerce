@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Coffee",
     "brand": "Frescopa",
+    "shortDescription": "A juicy Kenyan with blackcurrant, grapefruit, and brown sugar.",
+    "description": "Kiambu AA is a washed Kenyan coffee grown on red volcanic soil near Nairobi and graded by bean size. Expect juicy blackcurrant and grapefruit, softened by a brown sugar sweetness that lingers on the finish. In the cup, expect blackcurrant, grapefruit, and brown sugar, with a medium body and high acidity.\n\nWe roast it to a medium to balance the sparkling acidity with body. It is vivid in a pour-over or drip brew, and the fruit stays clear as the cup cools. It brews well in a drip machine, a pour-over, or a French press, and it holds up with milk. Keep the bag sealed at room temperature, away from light, and use it within a few weeks of opening.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-RSV-KK.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d15ca8cb-d0e4-4935-9db5-3bf971c62535",
         "label": "10 oz stand-up pouch, matte black pouch with gold foil lettering, label reads Frescopa and Kenya Kiambu AA, amber roast band",
         "role": "BASE"
       }
@@ -67,7 +69,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 25
           }
         ],
         "attributes": [
@@ -89,7 +91,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 25
           }
         ],
         "attributes": [
@@ -111,7 +113,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 60
           }
         ],
         "attributes": [
@@ -133,7 +135,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 60
           }
         ],
         "attributes": [

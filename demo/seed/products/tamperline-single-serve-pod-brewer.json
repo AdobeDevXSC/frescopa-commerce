@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Tamperline",
+    "shortDescription": "A compact single-serve brewer with three cup sizes.",
+    "description": "The Pod Brewer makes a single cup in under a minute, using pods that fit the standard single-serve pod shape. A simple dial lets you choose between a small, medium, or large cup. Specifications at a glance: plastic and stainless steel construction, 40 ounce capacity, electric powered. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nThe water tank holds forty ounces and removes for filling at the sink. The pod holder lifts out for rinsing, and an auto-off switch turns the machine off two hours after the last brew. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 12-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/TMP-SSB-01.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:bc68ca47-2728-4f36-ac46-2f2ca7a8e025",
         "label": "Tamperline Single-Serve Pod Brewer, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 89
       }
     ]
   }

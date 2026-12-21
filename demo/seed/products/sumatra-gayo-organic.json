@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Coffee",
     "brand": "Frescopa",
+    "shortDescription": "An organic Sumatran with cedar, dark chocolate, and a syrupy body.",
+    "description": "Gayo is grown in the highlands of Aceh, Sumatra, by smallholders who process the beans with the wet-hulled method unique to the island. That method creates a deep, earthy cup with cedar, dark chocolate, and a syrupy body. In the cup, expect cedar, dark chocolate, and earthy sweetness, with a full body and low acidity.\n\nWe roast it dark but stop short of burning it, which keeps the sweetness and the low acidity. It makes a rich French press and holds up well to milk, ice, or a splash of cream. It stands up to a French press or a moka pot and keeps its character with milk or over ice. Keep the bag sealed at room temperature, away from light, and use it within a few weeks of opening.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-ORG-SG.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:77bc5d69-0b69-4773-9aa2-6e65024bb4de",
         "label": "12 oz stand-up pouch, kraft paper pouch with a green label and a small leaf mark, label reads Frescopa and Sumatra Gayo Organic, deep brown roast band",
         "role": "BASE"
       }
@@ -71,7 +73,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 17.5
           }
         ],
         "attributes": [
@@ -93,7 +95,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 17.5
           }
         ],
         "attributes": [
@@ -115,7 +117,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 40
           }
         ],
         "attributes": [
@@ -137,7 +139,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 40
           }
         ],
         "attributes": [
@@ -159,7 +161,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 88
           }
         ],
         "attributes": [
@@ -181,7 +183,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 88
           }
         ],
         "attributes": [

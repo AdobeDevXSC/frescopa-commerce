@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Tamperline",
+    "shortDescription": "A compact stainless burr grinder for travel and camping.",
+    "description": "The Hand Grinder is a compact manual burr grinder with a stainless steel burr set and a smooth crank. It fits in a travel bag and grinds enough for two cups in about a minute. Specifications at a glance: stainless steel construction, 1 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nA dial under the burrs sets the grind size from espresso to coarse, and the removable catch cup holds about an ounce of grounds. It needs no power, so it is ideal for travel and camping. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 24-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/TMP-GRD-HG.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b8f20d0e-65f1-4096-9a71-debd553094da",
         "label": "Tamperline Hand Grinder, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 59
       }
     ]
   }

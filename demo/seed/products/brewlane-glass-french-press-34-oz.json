@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Brewlane",
+    "shortDescription": "A 34 oz glass French press with a fine mesh plunger.",
+    "description": "This French press pairs a borosilicate glass beaker with a stainless steel frame and a fine mesh plunger. It brews a full-bodied cup that keeps the oils a paper filter would remove. Specifications at a glance: glass and stainless steel construction, 34 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nThe beaker holds thirty-four ounces, enough for four generous cups. Use a coarse grind, steep for four minutes, and press slowly. The glass is dishwasher safe once the plunger is disassembled. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 12-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/BRW-EQP-FP.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:fd1398cf-b5e3-498c-aaac-18e962f5b572",
         "label": "Brewlane Glass French Press 34 oz, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 34
       }
     ]
   }

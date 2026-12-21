@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Coffee",
     "brand": "Frescopa",
+    "shortDescription": "Smooth and balanced, with caramel, toasted almond, and a cocoa finish.",
+    "description": "Casa Dorada is our everyday coffee, built from washed Colombian and Brazilian beans roasted to a medium. The Colombian lots bring caramel sweetness and a clean, bright finish, while the Brazilian lots add toasted almond and a soft cocoa body. In the cup, expect caramel, toasted almond, and cocoa, with a medium body and medium acidity.\n\nWe roast Casa Dorada in small batches and pack it the same week, so what you open is fresh. It stays balanced hot, as it cools, and with milk, which makes it the coffee we reach for every morning. It brews well in a drip machine, a pour-over, or a French press, and it holds up with milk. Keep the bag sealed at room temperature, away from light, and use it within a few weeks of opening.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-COF-CD.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ca884780-bbdd-4406-9231-c78a7065cd8c",
         "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Casa Dorada Blend, amber roast band",
         "role": "BASE"
       }
@@ -65,7 +67,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 16.5
           }
         ]
       },
@@ -81,7 +83,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 16.5
           }
         ]
       },
@@ -97,7 +99,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 38
           }
         ]
       },
@@ -113,7 +115,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 38
           }
         ]
       },
@@ -129,7 +131,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 84
           }
         ]
       },
@@ -145,7 +147,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 84
           }
         ]
       }

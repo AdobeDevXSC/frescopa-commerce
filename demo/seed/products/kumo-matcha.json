@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Tea",
     "brand": "Frescopa",
+    "shortDescription": "A stone-ground matcha with a creamy, sweet finish.",
+    "description": "Kumo is a stone-ground matcha made from shade-grown leaves, with a vivid green color and a smooth, creamy sweetness. It has the savory depth of fresh greens and none of the harshness of lower grades. Tasting notes include umami, sweet greens, and creamy.\n\nWhisk one teaspoon with two ounces of water at 175 degrees until frothy, or blend it into a latte with steamed milk. The airtight tin keeps the color and flavor fresh after opening. Keep it sealed in a cool, dry place away from light and strong odors, and every box ships in recyclable packaging.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-TEA-KM.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5b41084e-9e81-444a-a6b5-501b010d70a7",
         "label": "1 oz tin tin, muted sage packaging with a white label, label reads Kumo Matcha",
         "role": "BASE"
       }
@@ -49,7 +51,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 22
           }
         ]
       },
@@ -64,7 +66,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 40
           }
         ]
       },
@@ -79,7 +81,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 74
           }
         ]
       }

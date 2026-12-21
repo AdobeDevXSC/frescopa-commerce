@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Equipment",
     "brand": "Stowaway",
+    "shortDescription": "An airtight, light-blocking canister for whole beans.",
+    "description": "The Stowaway canister keeps beans fresh with a silicone gasket, a locking steel lid, and an opaque body that blocks light. A one-way valve lets gas escape without letting air in. Specifications at a glance: stainless steel construction, 24 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nIt holds a full twenty-four ounces, roughly two standard bags, and it stacks neatly on a shelf or counter. Wipe it clean with a damp cloth and let it dry fully before refilling. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 12-month warranty covers manufacturing defects.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/STW-STG-24.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:748f41cf-d06c-4ef5-be9c-908a71b38624",
         "label": "Stowaway Airtight Bean Canister 24 oz, product alone",
         "role": "BASE"
       }
@@ -19,7 +21,7 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 0
+        "regular": 26
       }
     ]
   }

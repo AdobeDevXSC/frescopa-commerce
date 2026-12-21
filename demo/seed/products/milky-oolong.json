@@ -9,9 +9,11 @@
     "status": "ENABLED",
     "category": "Tea",
     "brand": "Frescopa",
+    "shortDescription": "A creamy oolong with orchid and toasted nut notes.",
+    "description": "Milky Oolong is a lightly roasted oolong with a natural creamy texture and an orchid aroma. The cup is round and buttery, with toasted nut sweetness and a clean finish. Tasting notes include cream, orchid, and toasted nut.\n\nOolong rewards patience, so steep it at a lower temperature and enjoy several infusions from the same sachet. It is a good tea to sip slowly after a meal. Steep at 195 degrees for 4 minutes. Keep it sealed in a cool, dry place away from light and strong odors, and every box ships in recyclable packaging.",
     "images": [
       {
-        "url": "https://assets.frescopa.example/frescopa/FRE-TEA-MO.png",
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8d41e9eb-6d45-4169-ad65-f82a4cefff71",
         "label": "Tea sachet box with a few pyramid sachets in front, muted sage packaging with a white label, label reads Milky Oolong",
         "role": "BASE"
       }
@@ -49,7 +51,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 12
           }
         ]
       },
@@ -64,7 +66,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 26
           }
         ]
       },
@@ -79,7 +81,7 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 0
+            "regular": 45
           }
         ]
       }
