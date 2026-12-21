@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-EQP-HD",
+    "name": "Harbor 10-Cup Drip Coffee Maker",
+    "urlKey": "harbor-10-cup-drip-coffee-maker",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD.png",
+        "label": "Harbor 10-Cup Drip Coffee Maker, product alone",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "color",
+        "label": "Color",
+        "type": "SWATCH",
+        "values": [
+          {
+            "id": "black",
+            "label": "Black",
+            "colorHex": "#1A1A1A"
+          },
+          {
+            "id": "white",
+            "label": "White",
+            "colorHex": "#FFFFFF"
+          },
+          {
+            "id": "silver",
+            "label": "Silver",
+            "colorHex": "#C0C0C0"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-EQP-HD-BLK",
+        "name": "Harbor 10-Cup Drip Coffee Maker, Black",
+        "urlKey": "harbor-10-cup-drip-coffee-maker-black",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "black"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-BLK.png",
+            "label": "Harbor 10-Cup Drip Coffee Maker in Black, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-BLK.png",
+            "label": "Harbor 10-Cup Drip Coffee Maker in Black, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-EQP-HD-WHT",
+        "name": "Harbor 10-Cup Drip Coffee Maker, White",
+        "urlKey": "harbor-10-cup-drip-coffee-maker-white",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "white"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-WHT.png",
+            "label": "Harbor 10-Cup Drip Coffee Maker in White, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-WHT.png",
+            "label": "Harbor 10-Cup Drip Coffee Maker in White, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-EQP-HD-SLV",
+        "name": "Harbor 10-Cup Drip Coffee Maker, Silver",
+        "urlKey": "harbor-10-cup-drip-coffee-maker-silver",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "silver"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-SLV.png",
+            "label": "Harbor 10-Cup Drip Coffee Maker in Silver, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-HD-SLV.png",
+            "label": "Harbor 10-Cup Drip Coffee Maker in Silver, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      }
+    ]
+  }
+}

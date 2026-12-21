@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-PAN-VS",
+    "name": "Vanilla Bean Syrup 750 ml",
+    "urlKey": "vanilla-bean-syrup-750-ml",
+    "status": "ENABLED",
+    "category": "Pantry & Treats",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-PAN-VS.png",
+        "label": "Vanilla Bean Syrup 750 ml, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

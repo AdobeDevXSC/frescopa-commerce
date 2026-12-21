@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-GFT-TS",
+    "name": "Tea Discovery Sampler, 36 Sachets",
+    "urlKey": "tea-discovery-sampler-36-sachets",
+    "status": "ENABLED",
+    "category": "Gifts",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-GFT-TS.png",
+        "label": "Tea Discovery Sampler, 36 Sachets, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

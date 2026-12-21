@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-DRK-CT",
+    "name": "Cascade Insulated Tumbler 20 oz",
+    "urlKey": "cascade-insulated-tumbler-20-oz",
+    "status": "ENABLED",
+    "category": "Drinkware",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT.png",
+        "label": "Cascade Insulated Tumbler 20 oz, product alone",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "color",
+        "label": "Color",
+        "type": "SWATCH",
+        "values": [
+          {
+            "id": "black",
+            "label": "Black",
+            "colorHex": "#1A1A1A"
+          },
+          {
+            "id": "forest",
+            "label": "Forest",
+            "colorHex": "#2F5D3A"
+          },
+          {
+            "id": "sand",
+            "label": "Sand",
+            "colorHex": "#D2B48C"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-DRK-CT-BLK",
+        "name": "Cascade Insulated Tumbler 20 oz, Black",
+        "urlKey": "cascade-insulated-tumbler-20-oz-black",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "black"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-BLK.png",
+            "label": "Cascade Insulated Tumbler 20 oz in Black, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-BLK.png",
+            "label": "Cascade Insulated Tumbler 20 oz in Black, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-DRK-CT-FOR",
+        "name": "Cascade Insulated Tumbler 20 oz, Forest",
+        "urlKey": "cascade-insulated-tumbler-20-oz-forest",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "forest"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-FOR.png",
+            "label": "Cascade Insulated Tumbler 20 oz in Forest, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-FOR.png",
+            "label": "Cascade Insulated Tumbler 20 oz in Forest, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-DRK-CT-SND",
+        "name": "Cascade Insulated Tumbler 20 oz, Sand",
+        "urlKey": "cascade-insulated-tumbler-20-oz-sand",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "sand"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-SND.png",
+            "label": "Cascade Insulated Tumbler 20 oz in Sand, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CT-SND.png",
+            "label": "Cascade Insulated Tumbler 20 oz in Sand, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      }
+    ]
+  }
+}

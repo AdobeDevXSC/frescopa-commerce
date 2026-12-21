@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-DRK-CC",
+    "name": "Reusable Cold Cup with Straw 24 oz",
+    "urlKey": "reusable-cold-cup-with-straw-24-oz",
+    "status": "ENABLED",
+    "category": "Drinkware",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-DRK-CC.png",
+        "label": "Reusable Cold Cup with Straw 24 oz, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

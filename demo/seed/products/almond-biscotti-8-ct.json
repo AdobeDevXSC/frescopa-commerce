@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-PAN-BI",
+    "name": "Almond Biscotti 8 ct",
+    "urlKey": "almond-biscotti-8-ct",
+    "status": "ENABLED",
+    "category": "Pantry & Treats",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-PAN-BI.png",
+        "label": "Almond Biscotti 8 ct, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

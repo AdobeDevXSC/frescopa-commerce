@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "BRW-SCL-01",
+    "name": "Brewlane Digital Coffee Scale with Timer",
+    "urlKey": "brewlane-digital-coffee-scale-with-timer",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Brewlane",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/BRW-SCL-01.png",
+        "label": "Brewlane Digital Coffee Scale with Timer, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

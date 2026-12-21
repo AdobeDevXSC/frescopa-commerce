@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-PAN-OM",
+    "name": "Oat Barista Drink 32 oz, 6-Pack",
+    "urlKey": "oat-barista-drink-32-oz-6-pack",
+    "status": "ENABLED",
+    "category": "Pantry & Treats",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-PAN-OM.png",
+        "label": "Oat Barista Drink 32 oz, 6-Pack, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

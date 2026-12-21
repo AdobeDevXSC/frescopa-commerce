@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-GFT-GC",
+    "name": "Frescopa e-Gift Card",
+    "urlKey": "frescopa-e-gift-card",
+    "status": "ENABLED",
+    "category": "Gifts",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-GFT-GC.png",
+        "label": "Frescopa e-Gift Card, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-DRK-GL",
+    "name": "Double-Wall Glass Cup 8 oz, Set of 2",
+    "urlKey": "double-wall-glass-cup-8-oz-set-of-2",
+    "status": "ENABLED",
+    "category": "Drinkware",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-DRK-GL.png",
+        "label": "Double-Wall Glass Cup 8 oz, Set of 2, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

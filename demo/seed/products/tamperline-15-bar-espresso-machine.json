@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "TMP-ESP-15",
+    "name": "Tamperline 15-Bar Espresso Machine",
+    "urlKey": "tamperline-15-bar-espresso-machine",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Tamperline",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/TMP-ESP-15.png",
+        "label": "Tamperline 15-Bar Espresso Machine, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

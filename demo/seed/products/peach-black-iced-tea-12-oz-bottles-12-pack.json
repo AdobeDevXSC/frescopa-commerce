@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-TEA-IC",
+    "name": "Peach Black Iced Tea 12 oz Bottles, 12-Pack",
+    "urlKey": "peach-black-iced-tea-12-oz-bottles-12-pack",
+    "status": "ENABLED",
+    "category": "Tea",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-TEA-IC.png",
+        "label": "Peach Black Iced Tea 12 oz Bottles, 12-Pack, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

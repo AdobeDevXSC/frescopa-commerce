@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-IN",
+    "name": "Frescopa Instant Coffee Stick Packs 20 ct",
+    "urlKey": "frescopa-instant-coffee-stick-packs-20-ct",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-COF-IN.png",
+        "label": "Frescopa Instant Coffee Stick Packs 20 ct, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

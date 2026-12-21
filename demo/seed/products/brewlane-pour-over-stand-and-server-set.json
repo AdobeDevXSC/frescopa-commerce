@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "BRW-EQP-PS",
+    "name": "Brewlane Pour-Over Stand and Server Set",
+    "urlKey": "brewlane-pour-over-stand-and-server-set",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Brewlane",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/BRW-EQP-PS.png",
+        "label": "Brewlane Pour-Over Stand and Server Set, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

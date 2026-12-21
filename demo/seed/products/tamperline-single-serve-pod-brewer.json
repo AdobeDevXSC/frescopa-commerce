@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "TMP-SSB-01",
+    "name": "Tamperline Single-Serve Pod Brewer",
+    "urlKey": "tamperline-single-serve-pod-brewer",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Tamperline",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/TMP-SSB-01.png",
+        "label": "Tamperline Single-Serve Pod Brewer, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

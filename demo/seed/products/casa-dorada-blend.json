@@ -1,0 +1,154 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-CD",
+    "name": "Casa Dorada Blend",
+    "urlKey": "casa-dorada-blend",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-COF-CD.png",
+        "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Casa Dorada Blend, amber roast band",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "12-oz",
+            "label": "12 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          },
+          {
+            "id": "5-lb",
+            "label": "5 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "drip",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-COF-CD-12-WB",
+        "name": "Casa Dorada Blend, 12 oz, Whole bean",
+        "urlKey": "casa-dorada-blend-12-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-CD-12-DR",
+        "name": "Casa Dorada Blend, 12 oz, Drip",
+        "urlKey": "casa-dorada-blend-12-oz-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-CD-2LB-WB",
+        "name": "Casa Dorada Blend, 2 lb, Whole bean",
+        "urlKey": "casa-dorada-blend-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-CD-2LB-DR",
+        "name": "Casa Dorada Blend, 2 lb, Drip",
+        "urlKey": "casa-dorada-blend-2-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-CD-5LB-WB",
+        "name": "Casa Dorada Blend, 5 lb, Whole bean",
+        "urlKey": "casa-dorada-blend-5-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "5-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-CD-5LB-DR",
+        "name": "Casa Dorada Blend, 5 lb, Drip",
+        "urlKey": "casa-dorada-blend-5-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "5-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "STW-STG-24",
+    "name": "Stowaway Airtight Bean Canister 24 oz",
+    "urlKey": "stowaway-airtight-bean-canister-24-oz",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Stowaway",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/STW-STG-24.png",
+        "label": "Stowaway Airtight Bean Canister 24 oz, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

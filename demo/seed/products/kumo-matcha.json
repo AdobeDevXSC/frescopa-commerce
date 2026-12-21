@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-TEA-KM",
+    "name": "Kumo Matcha",
+    "urlKey": "kumo-matcha",
+    "status": "ENABLED",
+    "category": "Tea",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-TEA-KM.png",
+        "label": "1 oz tin tin, muted sage packaging with a white label, label reads Kumo Matcha",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "1-oz",
+            "label": "1 oz"
+          },
+          {
+            "id": "2-oz",
+            "label": "2 oz"
+          },
+          {
+            "id": "4-oz",
+            "label": "4 oz"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-TEA-KM-1OZ",
+        "name": "Kumo Matcha, 1 oz tin",
+        "urlKey": "kumo-matcha-1-oz-tin",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "1-oz"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-KM-2OZ",
+        "name": "Kumo Matcha, 2 oz tin",
+        "urlKey": "kumo-matcha-2-oz-tin",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-oz"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-KM-4OZ",
+        "name": "Kumo Matcha, 4 oz tin",
+        "urlKey": "kumo-matcha-4-oz-tin",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "4-oz"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      }
+    ]
+  }
+}

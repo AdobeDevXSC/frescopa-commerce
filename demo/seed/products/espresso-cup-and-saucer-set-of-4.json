@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-DRK-ES",
+    "name": "Espresso Cup and Saucer, Set of 4",
+    "urlKey": "espresso-cup-and-saucer-set-of-4",
+    "status": "ENABLED",
+    "category": "Drinkware",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-DRK-ES.png",
+        "label": "Espresso Cup and Saucer, Set of 4, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

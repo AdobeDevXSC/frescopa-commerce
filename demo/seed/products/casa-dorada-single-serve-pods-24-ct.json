@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-PD",
+    "name": "Casa Dorada Single-Serve Pods 24 ct",
+    "urlKey": "casa-dorada-single-serve-pods-24-ct",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-COF-PD.png",
+        "label": "Casa Dorada Single-Serve Pods 24 ct, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

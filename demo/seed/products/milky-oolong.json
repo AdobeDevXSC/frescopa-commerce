@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-TEA-MO",
+    "name": "Milky Oolong",
+    "urlKey": "milky-oolong",
+    "status": "ENABLED",
+    "category": "Tea",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-TEA-MO.png",
+        "label": "Tea sachet box with a few pyramid sachets in front, muted sage packaging with a white label, label reads Milky Oolong",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "pack",
+        "label": "Pack",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "20-ct",
+            "label": "20 ct"
+          },
+          {
+            "id": "50-ct",
+            "label": "50 ct"
+          },
+          {
+            "id": "100-ct",
+            "label": "100 ct"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-TEA-MO-20",
+        "name": "Milky Oolong, 20 count",
+        "urlKey": "milky-oolong-20-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "20-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-MO-50",
+        "name": "Milky Oolong, 50 count",
+        "urlKey": "milky-oolong-50-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "50-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-MO-100",
+        "name": "Milky Oolong, 100 count",
+        "urlKey": "milky-oolong-100-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "100-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      }
+    ]
+  }
+}

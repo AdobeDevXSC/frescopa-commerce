@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-CBC",
+    "name": "Cold Brew Concentrate 32 oz",
+    "urlKey": "cold-brew-concentrate-32-oz",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-COF-CBC.png",
+        "label": "Cold Brew Concentrate 32 oz, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

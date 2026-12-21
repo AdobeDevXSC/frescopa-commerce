@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "TMP-GRD-CB",
+    "name": "Tamperline Commercial Burr Grinder",
+    "urlKey": "tamperline-commercial-burr-grinder",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Tamperline",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/TMP-GRD-CB.png",
+        "label": "Tamperline Commercial Burr Grinder, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

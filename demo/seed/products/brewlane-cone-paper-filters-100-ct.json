@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "BRW-ACC-CF",
+    "name": "Brewlane Cone Paper Filters 100 ct",
+    "urlKey": "brewlane-cone-paper-filters-100-ct",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Brewlane",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/BRW-ACC-CF.png",
+        "label": "Brewlane Cone Paper Filters 100 ct, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

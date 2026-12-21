@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-TEA-JC",
+    "name": "Jasmine Cloud Green Tea",
+    "urlKey": "jasmine-cloud-green-tea",
+    "status": "ENABLED",
+    "category": "Tea",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-TEA-JC.png",
+        "label": "Tea sachet box with a few pyramid sachets in front, muted sage packaging with a white label, label reads Jasmine Cloud Green Tea",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "pack",
+        "label": "Pack",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "20-ct",
+            "label": "20 ct"
+          },
+          {
+            "id": "50-ct",
+            "label": "50 ct"
+          },
+          {
+            "id": "100-ct",
+            "label": "100 ct"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-TEA-JC-20",
+        "name": "Jasmine Cloud Green Tea, 20 count",
+        "urlKey": "jasmine-cloud-green-tea-20-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "20-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-JC-50",
+        "name": "Jasmine Cloud Green Tea, 50 count",
+        "urlKey": "jasmine-cloud-green-tea-50-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "50-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-JC-100",
+        "name": "Jasmine Cloud Green Tea, 100 count",
+        "urlKey": "jasmine-cloud-green-tea-100-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "100-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      }
+    ]
+  }
+}

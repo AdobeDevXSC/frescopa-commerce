@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-GFT-CS",
+    "name": "Coffee Discovery Sampler, 3 x 4 oz",
+    "urlKey": "coffee-discovery-sampler-3-x-4-oz",
+    "status": "ENABLED",
+    "category": "Gifts",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-GFT-CS.png",
+        "label": "Coffee Discovery Sampler, 3 x 4 oz, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

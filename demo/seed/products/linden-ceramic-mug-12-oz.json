@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-DRK-LM",
+    "name": "Linden Ceramic Mug 12 oz",
+    "urlKey": "linden-ceramic-mug-12-oz",
+    "status": "ENABLED",
+    "category": "Drinkware",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-DRK-LM.png",
+        "label": "Linden Ceramic Mug 12 oz, product alone",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "color",
+        "label": "Color",
+        "type": "SWATCH",
+        "values": [
+          {
+            "id": "cream",
+            "label": "Cream",
+            "colorHex": "#F3EBDD"
+          },
+          {
+            "id": "slate",
+            "label": "Slate",
+            "colorHex": "#5B6770"
+          },
+          {
+            "id": "sage",
+            "label": "Sage",
+            "colorHex": "#9CAF88"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-DRK-LM-CRM",
+        "name": "Linden Ceramic Mug 12 oz, Cream",
+        "urlKey": "linden-ceramic-mug-12-oz-cream",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "cream"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-LM-CRM.png",
+            "label": "Linden Ceramic Mug 12 oz in Cream, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-LM-CRM.png",
+            "label": "Linden Ceramic Mug 12 oz in Cream, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-DRK-LM-SLT",
+        "name": "Linden Ceramic Mug 12 oz, Slate",
+        "urlKey": "linden-ceramic-mug-12-oz-slate",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "slate"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-LM-SLT.png",
+            "label": "Linden Ceramic Mug 12 oz in Slate, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-LM-SLT.png",
+            "label": "Linden Ceramic Mug 12 oz in Slate, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-DRK-LM-SGE",
+        "name": "Linden Ceramic Mug 12 oz, Sage",
+        "urlKey": "linden-ceramic-mug-12-oz-sage",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "sage"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-LM-SGE.png",
+            "label": "Linden Ceramic Mug 12 oz in Sage, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-DRK-LM-SGE.png",
+            "label": "Linden Ceramic Mug 12 oz in Sage, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      }
+    ]
+  }
+}

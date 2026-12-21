@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-GFT-CK",
+    "name": "Holiday Cocoa and Cookie Set",
+    "urlKey": "holiday-cocoa-and-cookie-set",
+    "status": "ENABLED",
+    "category": "Gifts",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-GFT-CK.png",
+        "label": "Holiday Cocoa and Cookie Set, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

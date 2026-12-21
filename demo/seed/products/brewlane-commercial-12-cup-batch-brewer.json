@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "BRW-BAT-12",
+    "name": "Brewlane Commercial 12-Cup Batch Brewer",
+    "urlKey": "brewlane-commercial-12-cup-batch-brewer",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Brewlane",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/BRW-BAT-12.png",
+        "label": "Brewlane Commercial 12-Cup Batch Brewer, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "BRW-EQP-FS",
+    "name": "Brewlane Stainless French Press 34 oz",
+    "urlKey": "brewlane-stainless-french-press-34-oz",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Brewlane",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/BRW-EQP-FS.png",
+        "label": "Brewlane Stainless French Press 34 oz, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

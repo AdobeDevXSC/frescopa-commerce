@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-TEA-EB",
+    "name": "Estate Breakfast Black Tea",
+    "urlKey": "estate-breakfast-black-tea",
+    "status": "ENABLED",
+    "category": "Tea",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-TEA-EB.png",
+        "label": "Tea sachet box with a few pyramid sachets in front, muted sage packaging with a white label, label reads Estate Breakfast Black Tea",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "pack",
+        "label": "Pack",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "20-ct",
+            "label": "20 ct"
+          },
+          {
+            "id": "50-ct",
+            "label": "50 ct"
+          },
+          {
+            "id": "100-ct",
+            "label": "100 ct"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-TEA-EB-20",
+        "name": "Estate Breakfast Black Tea, 20 count",
+        "urlKey": "estate-breakfast-black-tea-20-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "20-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-EB-50",
+        "name": "Estate Breakfast Black Tea, 50 count",
+        "urlKey": "estate-breakfast-black-tea-50-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "50-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-EB-100",
+        "name": "Estate Breakfast Black Tea, 100 count",
+        "urlKey": "estate-breakfast-black-tea-100-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "100-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      }
+    ]
+  }
+}

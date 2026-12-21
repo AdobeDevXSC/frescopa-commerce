@@ -1,0 +1,154 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-NB",
+    "name": "Noche Buena Dark Roast",
+    "urlKey": "noche-buena-dark-roast",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-COF-NB.png",
+        "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Noche Buena Dark Roast, deep brown roast band",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "12-oz",
+            "label": "12 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          },
+          {
+            "id": "5-lb",
+            "label": "5 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "drip",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-COF-NB-12-WB",
+        "name": "Noche Buena Dark Roast, 12 oz, Whole bean",
+        "urlKey": "noche-buena-dark-roast-12-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-NB-12-DR",
+        "name": "Noche Buena Dark Roast, 12 oz, Drip",
+        "urlKey": "noche-buena-dark-roast-12-oz-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-NB-2LB-WB",
+        "name": "Noche Buena Dark Roast, 2 lb, Whole bean",
+        "urlKey": "noche-buena-dark-roast-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-NB-2LB-DR",
+        "name": "Noche Buena Dark Roast, 2 lb, Drip",
+        "urlKey": "noche-buena-dark-roast-2-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-NB-5LB-WB",
+        "name": "Noche Buena Dark Roast, 5 lb, Whole bean",
+        "urlKey": "noche-buena-dark-roast-5-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "5-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-NB-5LB-DR",
+        "name": "Noche Buena Dark Roast, 5 lb, Drip",
+        "urlKey": "noche-buena-dark-roast-5-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "5-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ]
+      }
+    ]
+  }
+}

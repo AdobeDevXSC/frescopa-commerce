@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-CBR",
+    "name": "Cold Brew Original 12 oz Cans, 12-Pack",
+    "urlKey": "cold-brew-original-12-oz-cans-12-pack",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-COF-CBR.png",
+        "label": "Cold Brew Original 12 oz Cans, 12-Pack, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

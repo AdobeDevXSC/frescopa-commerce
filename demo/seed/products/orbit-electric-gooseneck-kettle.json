@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-EQP-OK",
+    "name": "Orbit Electric Gooseneck Kettle",
+    "urlKey": "orbit-electric-gooseneck-kettle",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK.png",
+        "label": "Orbit Electric Gooseneck Kettle, product alone",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "color",
+        "label": "Color",
+        "type": "SWATCH",
+        "values": [
+          {
+            "id": "matte-black",
+            "label": "Matte Black",
+            "colorHex": "#2B2B2B"
+          },
+          {
+            "id": "brushed-steel",
+            "label": "Brushed Steel",
+            "colorHex": "#B4B8BC"
+          },
+          {
+            "id": "cream",
+            "label": "Cream",
+            "colorHex": "#F3EBDD"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-EQP-OK-MBK",
+        "name": "Orbit Electric Gooseneck Kettle, Matte Black",
+        "urlKey": "orbit-electric-gooseneck-kettle-matte-black",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "matte-black"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-MBK.png",
+            "label": "Orbit Electric Gooseneck Kettle in Matte Black, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-MBK.png",
+            "label": "Orbit Electric Gooseneck Kettle in Matte Black, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-EQP-OK-BST",
+        "name": "Orbit Electric Gooseneck Kettle, Brushed Steel",
+        "urlKey": "orbit-electric-gooseneck-kettle-brushed-steel",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "brushed-steel"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-BST.png",
+            "label": "Orbit Electric Gooseneck Kettle in Brushed Steel, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-BST.png",
+            "label": "Orbit Electric Gooseneck Kettle in Brushed Steel, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-EQP-OK-CRM",
+        "name": "Orbit Electric Gooseneck Kettle, Cream",
+        "urlKey": "orbit-electric-gooseneck-kettle-cream",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "cream"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "images": [
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-CRM.png",
+            "label": "Orbit Electric Gooseneck Kettle in Cream, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://assets.frescopa.example/frescopa/FRE-EQP-OK-CRM.png",
+            "label": "Orbit Electric Gooseneck Kettle in Cream, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      }
+    ]
+  }
+}

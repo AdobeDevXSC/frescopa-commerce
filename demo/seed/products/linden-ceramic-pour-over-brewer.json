@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-EQP-LPO",
+    "name": "Linden Ceramic Pour-Over Brewer",
+    "urlKey": "linden-ceramic-pour-over-brewer",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-EQP-LPO.png",
+        "label": "Linden Ceramic Pour-Over Brewer, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

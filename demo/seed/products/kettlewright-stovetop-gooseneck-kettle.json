@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "KTL-STV-GN",
+    "name": "Kettlewright Stovetop Gooseneck Kettle",
+    "urlKey": "kettlewright-stovetop-gooseneck-kettle",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Kettlewright",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/KTL-STV-GN.png",
+        "label": "Kettlewright Stovetop Gooseneck Kettle, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

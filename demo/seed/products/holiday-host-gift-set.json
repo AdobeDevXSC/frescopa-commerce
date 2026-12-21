@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-GFT-HH",
+    "name": "Holiday Host Gift Set",
+    "urlKey": "holiday-host-gift-set",
+    "status": "ENABLED",
+    "category": "Gifts",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-GFT-HH.png",
+        "label": "Holiday Host Gift Set, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 0
+      }
+    ]
+  }
+}

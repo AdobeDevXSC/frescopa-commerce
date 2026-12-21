@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-RSV-KK",
+    "name": "Kenya Kiambu AA",
+    "urlKey": "kenya-kiambu-aa",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "images": [
+      {
+        "url": "https://assets.frescopa.example/frescopa/FRE-RSV-KK.png",
+        "label": "10 oz stand-up pouch, matte black pouch with gold foil lettering, label reads Frescopa and Kenya Kiambu AA, amber roast band",
+        "role": "BASE"
+      }
+    ],
+    "attributes": [
+      {
+        "code": "collection",
+        "value": "Reserve"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "10-oz",
+            "label": "10 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "drip",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-RSV-KK-10-WB",
+        "name": "Kenya Kiambu AA, 10 oz, Whole bean",
+        "urlKey": "kenya-kiambu-aa-10-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "10-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-RSV-KK-10-DR",
+        "name": "Kenya Kiambu AA, 10 oz, Drip",
+        "urlKey": "kenya-kiambu-aa-10-oz-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "10-oz",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-RSV-KK-2LB-WB",
+        "name": "Kenya Kiambu AA, 2 lb, Whole bean",
+        "urlKey": "kenya-kiambu-aa-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-RSV-KK-2LB-DR",
+        "name": "Kenya Kiambu AA, 2 lb, Drip",
+        "urlKey": "kenya-kiambu-aa-2-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 0
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      }
+    ]
+  }
+}
