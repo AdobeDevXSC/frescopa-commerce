@@ -11,7 +11,6 @@
     "brand": "Frescopa",
     "shortDescription": "A robust black tea with malt, honey, and dried fruit.",
     "description": "Estate Breakfast is a robust black tea blended from Assam and Ceylon estates. It brews a deep copper cup with malt, honey, and dried fruit, and it stands up well to milk and sugar. Tasting notes include malt, honey, and dried fruit.\n\nThe leaves are rolled and dried for strength, so the tea tastes full even when steeped quickly. It is the tea we put on the table at breakfast and keep in the office kitchen. Steep at 208 degrees for 4 minutes. Keep it sealed in a cool, dry place away from light and strong odors, and every box ships in recyclable packaging.",
-    "featured": true,
     "images": [
       {
         "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f956c044-2578-471a-8e6a-da1671752af9",
@@ -42,7 +41,7 @@
       },
       {
         "code": "is_featured",
-        "value": "true"
+        "value": "false"
       },
       {
         "code": "is_new",
@@ -83,7 +82,7 @@
           },
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
@@ -167,7 +166,7 @@
           },
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
@@ -208,7 +207,7 @@
               },
               {
                 "code": "is_featured",
-                "value": "true"
+                "value": "false"
               },
               {
                 "code": "is_new",
@@ -277,7 +276,7 @@
           },
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
@@ -318,7 +317,7 @@
               },
               {
                 "code": "is_featured",
-                "value": "true"
+                "value": "false"
               },
               {
                 "code": "is_new",
@@ -387,7 +386,7 @@
           },
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
@@ -428,7 +427,7 @@
               },
               {
                 "code": "is_featured",
-                "value": "true"
+                "value": "false"
               },
               {
                 "code": "is_new",

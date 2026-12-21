@@ -159,7 +159,7 @@ Repos: **SVC** = `/Users/lamont/Workspace/frescopa-demo-services` (branch `featu
 - Consumes: `applySessionPriceBook()` from `scripts/account.js` (dynamic import: `(await import('./account.js')).applySessionPriceBook()`).
 
 - [ ] **Step 1: Add the call** immediately after `await initializeCommerce();` so the price-book event fires after the auth drop-in's own empty emit (which otherwise clears the header) and before the product block loads.
-- [ ] **Step 2: Browser check on a PDP (`/products/fresco-original/csm5125`, `aem up`):** with no session the price is `$299.00`; after `sessionStorage.setItem('frescopa-account', JSON.stringify({ token: 'x', expiresAt: Date.now() + 3.6e6, shopper: { shopperId: 'x', email: 'a@b.c', name: 'A', group: 'member' } }))` and a reload the price is `$254.15`; with an expired `expiresAt` it is `$299.00` again. Expected: matches, and no new console errors.
+- [ ] **Step 2: Browser check on a PDP (`/products/tamperline-15-bar-espresso-machine/TMP-ESP-15`, `aem up`):** with no session the price is `$349.00`; after `sessionStorage.setItem('frescopa-account', JSON.stringify({ token: 'x', expiresAt: Date.now() + 3.6e6, shopper: { shopperId: 'x', email: 'a@b.c', name: 'A', group: 'member' } }))` and a reload the price is `$296.65`; with an expired `expiresAt` it is `$299.00` again. Expected: matches, and no new console errors.
 - [ ] **Step 3: `npm run lint`; commit** `feat: apply session price book on commerce pages`.
 
 ### Task 8: `create-account` and `sign-in` blocks
