@@ -1,0 +1,12 @@
+{
+  "name": "pdp-metadata",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Generates bulk-metadata JSON for Frescopa PDPs from Adobe Commerce Optimizer",
+  "scripts": {
+    "start": "node pdp-metadata.js",
+    "test": "node --test"
+  },
+  "license": "Apache-2.0"
+}
