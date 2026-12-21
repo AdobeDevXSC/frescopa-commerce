@@ -1,0 +1,84 @@
+.accordion {
+  max-width: 60rem;
+  margin: 0 auto;
+}
+
+.accordion details {
+  border-bottom: 1px solid var(--crema-2);
+}
+
+.accordion details:first-child {
+  border-top: 1px solid var(--crema-2);
+}
+
+.accordion details summary {
+  position: relative;
+  box-sizing: border-box;
+  min-height: 56px;
+  padding: 16px 56px 16px 8px;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-xs);
+  line-height: 1.3;
+  color: var(--text-color);
+  display: flex;
+  align-items: center;
+}
+
+.accordion details summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion details summary:hover {
+  color: var(--ember);
+}
+
+.accordion details summary::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  width: 8px;
+  height: 8px;
+  border: solid currentcolor;
+  border-width: 2px 2px 0 0;
+  transform: translateY(-70%) rotate(135deg);
+  transition: transform 0.3s var(--ease);
+}
+
+.accordion details[open] summary::after {
+  transform: translateY(-30%) rotate(-45deg);
+}
+
+.accordion details .accordion-item-body {
+  padding: 0 56px 24px 8px;
+  font-size: var(--body-font-size-m);
+  line-height: 1.6;
+}
+
+.accordion details .accordion-item-body > :first-child {
+  margin-top: 0;
+}
+
+.accordion details .accordion-item-body > :last-child {
+  margin-bottom: 0;
+}
+
+.section.roast .accordion details,
+.section.teal .accordion details,
+.section.roast .accordion details:first-child,
+.section.teal .accordion details:first-child {
+  border-color: oklch(94% 0.025 78deg / 25%);
+}
+
+.section.roast .accordion details summary:hover,
+.section.teal .accordion details summary:hover {
+  color: var(--amber);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .accordion details summary::after {
+    transition: none;
+  }
+}
