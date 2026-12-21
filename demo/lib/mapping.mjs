@@ -149,7 +149,7 @@ const activeSale = (p, regular, asOf) => (
 export const SALE_CODE = 'seasonal_sale';
 
 // Explicit prices win; books with derivedFrom + adjustPercent are computed from their parent book.
-// A sale lowers the final price through a fixed-amount discount. A derived book (members) never stacks
+// A sale lowers the final price through a discount whose price is the final sale price. A derived book (members) never stacks
 // the sale on its own discount: it gets whichever final price is lower.
 // Configurable parents carry no price (ACO rule): each variant is priced instead.
 export function toFeedPrices(data, ctx) {
@@ -174,7 +174,7 @@ export function toFeedPrices(data, ctx) {
     }
     if (regular !== undefined && !Number.isNaN(regular)) {
       const price = { sku, priceBookId: book.priceBookId, regular };
-      if (sale !== undefined) price.discounts = [{ code: SALE_CODE, price: round2(regular - sale) }];
+      if (sale !== undefined) price.discounts = [{ code: SALE_CODE, price: sale }];
       out.push(price);
     }
   }
