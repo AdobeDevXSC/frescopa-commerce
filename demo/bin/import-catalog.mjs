@@ -118,8 +118,8 @@ export function buildProducts(rows, { imageUrls = {}, placeholderImages = false,
           optionValues: Object.fromEntries(OPTIONS.filter((o) => c[o.code]).map((o) => [o.code, optionId(c[o.code])])),
           prices: price(c),
         };
-        const attrs = attributesOf({ collection: c.collection || row.collection, badge: c.badge });
-        if (attrs.length) variant.attributes = attrs;
+        const vAttrs = attributesOf({ collection: c.collection || row.collection, badge: c.badge });
+        if (vAttrs.length) variant.attributes = vAttrs;
         // Colour variants have their own picture; size and grind variants inherit the parent's.
         if (c.color && c.image_file !== row.image_file) {
           const own = image(c);
