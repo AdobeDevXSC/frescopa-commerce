@@ -11,26 +11,39 @@ Needs ACO_TENANT_ID, ACO_REGION, ACO_ENVIRONMENT and a catalog view id (settings
 const QUERY = `query($page: Int!) { productSearch(phrase: "", page_size: 100, current_page: $page) {
   total_count page_info { total_pages }
   items { productView { sku name
-    ... on SimpleProductView { price { final { amount { value currency } } } }
-    ... on ComplexProductView { variants { variants { product { sku price { final { amount { value currency } } } } } } } } } } }`;
+    __typename
+    ... on SimpleProductView { price { final { amount { value currency } } } } } } } }`;
+
+const VARIANTS = `query($sku: String!, $cursor: String) { variants(sku: $sku, pageSize: 100, cursor: $cursor) {
+  variants { product { sku ... on SimpleProductView { price { final { amount { value currency } } } } } } cursor } }`;
+
+async function gql(endpoint, headers, query, variables) {
+  const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify({ query, variables }) });
+  const body = await res.json();
+  if (!res.ok || !body.data) throw new Error(`GraphQL ${res.status}: ${JSON.stringify(body.errors || body).slice(0, 400)}`);
+  return body.data;
+}
 
 async function search(endpoint, headers) {
   const found = new Map();
+  const complex = [];
   for (let page = 1; page < 100; page += 1) {
-    const res = await fetch(endpoint, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', ...headers },
-      body: JSON.stringify({ query: QUERY, variables: { page } }),
-    });
-    const body = await res.json();
-    if (!res.ok || !body.data) throw new Error(`GraphQL ${res.status}: ${JSON.stringify(body.errors || body).slice(0, 400)}`);
-    const { items, page_info: info } = body.data.productSearch;
+    const data = await gql(endpoint, headers, QUERY, { page });
+    const { items, page_info: info } = data.productSearch;
     items.forEach(({ productView: v }) => {
       found.set(v.sku, v.price?.final?.amount?.value);
-      // Configurable parents have no price; each variant is checked instead.
-      (v.variants?.variants || []).forEach(({ product: p }) => found.set(p.sku, p.price?.final?.amount?.value));
+      if (v.__typename === 'ComplexProductView') complex.push(v.sku);
     });
     if (page >= (info?.total_pages || 1)) break;
+  }
+  // Configurable parents have no price; each variant is checked instead.
+  for (const sku of complex) {
+    let cursor;
+    do {
+      const { variants } = await gql(endpoint, headers, VARIANTS, { sku, cursor });
+      (variants?.variants || []).forEach(({ product: p }) => found.set(p.sku, p.price?.final?.amount?.value));
+      cursor = variants?.cursor;
+    } while (cursor);
   }
   return found;
 }
