@@ -6,7 +6,7 @@ import { acoConfig, loadSchema, parseArgs } from '../lib/config.mjs';
 import { loadCatalog } from '../lib/catalog.mjs';
 import { validateCatalog } from '../lib/validate.mjs';
 import {
-  toFeedProduct, toFeedPrices, toFeedPriceBooks, toFeedMetadata, hashOf,
+  toFeedProducts, toFeedPrices, toFeedPriceBooks, toFeedMetadata, hashOf,
 } from '../lib/mapping.mjs';
 import { readState, writeState, diff } from '../lib/state.mjs';
 import { sendInBatches } from '../lib/batch.mjs';
@@ -19,7 +19,7 @@ const HELP = `Usage: npm run sync -- [--source=da|local] [--dry-run] [--prune] [
 
 export function buildFeeds(catalog) {
   const ctx = { settings: catalog.settings, priceBooks: catalog.priceBooks };
-  const products = catalog.products.map(({ data }) => toFeedProduct(data, ctx));
+  const products = catalog.products.flatMap(({ data }) => toFeedProducts(data, ctx));
   const prices = catalog.products.flatMap(({ data }) => toFeedPrices(data, ctx));
   return {
     metadata: toFeedMetadata(catalog.metadata, ctx).map((m) => ({ key: m.code, hash: hashOf(m), value: m })),
@@ -36,7 +36,7 @@ async function main() {
   if (args.help) { console.log(HELP); return; }
   const dryRun = Boolean(args['dry-run']);
 
-  const catalog = await loadCatalog({ source: args.source });
+  const catalog = await loadCatalog({ source: args.source, dir: args['seed-dir'] });
   const check = validateCatalog({ schema: loadSchema(), ...catalog });
   printReport(check, catalog);
   if (!check.ok) { process.exitCode = 1; return; }
@@ -53,7 +53,11 @@ async function main() {
     console.log(`  ${k.padEnd(10)} ${d.changed.length} to send, ${d.unchanged} unchanged${args.prune ? `, ${d.removedKeys.length} to delete` : ''}`);
   }
   if (dryRun) {
-    plan.products.changed.forEach((p) => console.log(`    ~ ${p.sku}  ${p.name}`));
+    plan.products.changed.forEach((p) => {
+      const v = p.configurations ? `  [configurable: ${p.configurations.map((c) => `${c.attributeCode}×${c.values.length}`).join(', ')}]` : '';
+      const link = p.links?.find((l) => l.type === 'VARIANT_OF');
+      console.log(`    ~ ${p.sku}  ${p.name}${v}${link ? `  [VARIANT_OF ${link.sku}]` : ''}`);
+    });
     if (args.prune) plan.products.removedKeys.forEach((sku) => console.log(`    - ${sku}`));
     return;
   }

@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "COF-TEST",
+    "name": "Test Coffee",
+    "urlKey": "test-coffee",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Test Brand",
+    "description": "Fixture product.",
+    "images": [
+      {
+        "url": "https://example.com/coffee.jpg",
+        "label": "Test Coffee"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "12",
+            "label": "12 oz"
+          },
+          {
+            "id": "2lb",
+            "label": "2 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "wb",
+            "label": "Whole bean"
+          },
+          {
+            "id": "dr",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "COF-TEST-12-WB",
+        "name": "Test Coffee 12 oz Whole bean",
+        "urlKey": "test-coffee-12-wb",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12",
+          "grind": "wb"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 10
+          }
+        ]
+      },
+      {
+        "sku": "COF-TEST-12-DR",
+        "name": "Test Coffee 12 oz Drip",
+        "urlKey": "test-coffee-12-dr",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12",
+          "grind": "dr"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 10
+          }
+        ]
+      },
+      {
+        "sku": "COF-TEST-2LB-WB",
+        "name": "Test Coffee 2 lb Whole bean",
+        "urlKey": "test-coffee-2lb-wb",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2lb",
+          "grind": "wb"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 30
+          }
+        ]
+      }
+    ]
+  }
+}

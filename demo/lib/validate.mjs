@@ -1,8 +1,69 @@
 // Validates the whole catalog: each product against the schema (da-sc-sdk), plus cross-document rules
 // the form editor cannot check (duplicate SKUs/URL keys, unknown price books or attribute codes, settings).
 import { validateData, validateSchema } from '@adobe/da-sc-sdk';
+import { isConfigurable } from './mapping.mjs';
 
 const RESERVED_ATTRS = new Set(['brand', 'category']);
+
+// Configurable-product rules the JSON schema cannot express.
+function validateVariants({
+  path, data, add, errors, warnings, bookIds, metaCodes, seenSku, seenUrlKey,
+}) {
+  const options = data.options || [];
+  const variants = data.variants || [];
+  if (!variants.length) { add(errors, path, 'options are defined but there are no variants'); return; }
+  if (!options.length) { add(errors, path, 'variants are defined but there are no options'); return; }
+  if ((data.prices || []).length) add(errors, path, 'a configurable product cannot have prices; price its variants instead');
+
+  const valueIds = new Map();
+  for (const o of options) {
+    if (!metaCodes.has(o.code)) add(errors, path, `option "${o.code}" has no row in settings › metadata`);
+    if (valueIds.has(o.code)) add(errors, path, `duplicate option code "${o.code}"`);
+    const ids = new Set();
+    for (const v of o.values || []) {
+      if (ids.has(String(v.id))) add(errors, path, `option "${o.code}": duplicate value id "${v.id}"`);
+      ids.add(String(v.id));
+      if (o.type === 'SWATCH' && !v.colorHex) add(errors, path, `option "${o.code}" (SWATCH): value "${v.id}" needs a colorHex`);
+    }
+    valueIds.set(o.code, ids);
+  }
+
+  const combos = new Map();
+  variants.forEach((v, i) => {
+    const where = `${path}/variants/${i}`;
+    if (seenSku.has(v.sku)) add(errors, where, `duplicate sku "${v.sku}" (also in ${seenSku.get(v.sku)})`);
+    seenSku.set(v.sku, where);
+    if (v.urlKey) {
+      if (seenUrlKey.has(v.urlKey)) add(errors, where, `duplicate urlKey "${v.urlKey}" (also in ${seenUrlKey.get(v.urlKey)})`);
+      seenUrlKey.set(v.urlKey, where);
+    }
+    const chosen = v.optionValues || {};
+    for (const code of Object.keys(chosen)) {
+      if (!valueIds.has(code)) add(errors, where, `optionValues key "${code}" is not in options`);
+      else if (!valueIds.get(code).has(String(chosen[code]))) add(errors, where, `option "${code}" has no value "${chosen[code]}"`);
+    }
+    for (const code of valueIds.keys()) {
+      if (!(code in chosen)) add(errors, where, `optionValues is missing option "${code}"`);
+    }
+    const key = [...valueIds.keys()].map((c) => `${c}=${chosen[c]}`).join('|');
+    if (combos.has(key)) add(errors, where, `option combination ${key} is already used by variant ${combos.get(key)}`);
+    combos.set(key, v.sku);
+    if (!(v.prices || []).length) add(errors, where, 'at least one price is required');
+    for (const p of v.prices || []) {
+      if (!bookIds.has(p.priceBookId)) add(errors, where, `price book "${p.priceBookId}" is not in settings › price-books`);
+    }
+    for (const a of v.attributes || []) {
+      if (a?.code && !metaCodes.has(a.code)) add(errors, where, `attribute "${a.code}" has no row in settings › metadata`);
+    }
+  });
+  for (const o of options) {
+    for (const v of o.values || []) {
+      if (!variants.some((x) => String(x.optionValues?.[o.code]) === String(v.id))) {
+        add(warnings, path, `option "${o.code}" value "${v.id}" is not used by any variant`);
+      }
+    }
+  }
+}
 
 export function validateCatalog({
   schema, products, settings, priceBooks, metadata,
@@ -45,9 +106,14 @@ export function validateCatalog({
     for (const p of data.prices || []) {
       if (!bookIds.has(p.priceBookId)) add(errors, path, `price book "${p.priceBookId}" is not in settings › price-books`);
     }
-    if (!(data.prices || []).length) add(errors, path, 'at least one price is required');
+    if (!isConfigurable(data) && !(data.prices || []).length) add(errors, path, 'at least one price is required');
     for (const a of data.attributes || []) {
       if (a?.code && !metaCodes.has(a.code)) add(errors, path, `attribute "${a.code}" has no row in settings › metadata`);
+    }
+    if (isConfigurable(data) || (data.options || []).length) {
+      validateVariants({
+        path, data, add, errors, warnings, bookIds, metaCodes, seenSku, seenUrlKey,
+      });
     }
   }
   return { ok: errors.length === 0, errors, warnings };
