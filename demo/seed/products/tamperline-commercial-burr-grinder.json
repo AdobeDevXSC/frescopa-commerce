@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "TMP-GRD-CB",
+    "name": "Tamperline Commercial Burr Grinder",
+    "urlKey": "tamperline-commercial-burr-grinder",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Tamperline",
+    "shortDescription": "Tamperline Commercial Burr Grinder from Tamperline.",
+    "description": "Tamperline Commercial Burr Grinder is a Tamperline equipment product.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:82e1ee40-18ee-43e3-a22e-7d7c1a462a43",
+        "label": "Tamperline Commercial Burr Grinder, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 399
+      }
+    ]
+  }
+}

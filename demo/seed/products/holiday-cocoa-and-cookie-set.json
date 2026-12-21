@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-GFT-CK",
+    "name": "Holiday Cocoa and Cookie Set",
+    "urlKey": "holiday-cocoa-and-cookie-set",
+    "status": "ENABLED",
+    "category": "Gifts",
+    "brand": "Frescopa",
+    "shortDescription": "Dark hot chocolate, almond biscotti, and sugar sticks in a gift box.",
+    "description": "This set pairs our dark hot chocolate mix with a box of almond biscotti and a package of raw sugar sticks. It is made for cold afternoons and a warm kitchen. This set is sized to fit a standard mailer, so it ships quickly and arrives in good shape.\n\nEverything arrives in a reusable gift box with a ribbon, ready to hand over. The cocoa mix makes about sixteen cups, and the biscotti and cocoa are both made without artificial flavors. Everything is packed by hand and shipped in recyclable materials, and gift messages are free at checkout.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d21e7287-8678-42b0-9b5b-a78c671a04fe",
+        "label": "Holiday Cocoa and Cookie Set, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 36
+      }
+    ]
+  }
+}

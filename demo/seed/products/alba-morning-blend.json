@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-AM",
+    "name": "Alba Morning Blend",
+    "urlKey": "alba-morning-blend",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "A bright light roast with lemon zest, honey, and jasmine.",
+    "description": "Alba is a light roast blend that pairs washed Ethiopian coffees with Guatemalan lots from high-altitude farms. The Ethiopian beans lift the cup with jasmine and lemon zest, and the Guatemalan beans add honeyed sweetness underneath. The flavor leads with lemon zest, followed by honey and a finish of jasmine. It has a light body and high acidity.\n\nWe roast Alba just far enough to bring out sweetness without covering the delicate floral notes. It is built for a slow morning and a clean, bright cup that never tastes sharp or sour. It shines as a pour-over or drip brew with water just off the boil, and the lighter roast keeps the delicate notes clear. Store it airtight at room temperature and avoid the fridge, since moisture dulls the flavor.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8dea942a-63fd-4fd7-ae25-336e6df1ba1c",
+        "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Alba Morning Blend, gold roast band",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "12-oz",
+            "label": "12 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "drip",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-COF-AM-12-WB",
+        "name": "Alba Morning Blend, 12 oz, Whole bean",
+        "urlKey": "alba-morning-blend-12-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 15.5
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-AM-12-DR",
+        "name": "Alba Morning Blend, 12 oz, Drip",
+        "urlKey": "alba-morning-blend-12-oz-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 15.5
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-AM-2LB-WB",
+        "name": "Alba Morning Blend, 2 lb, Whole bean",
+        "urlKey": "alba-morning-blend-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 36
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-AM-2LB-DR",
+        "name": "Alba Morning Blend, 2 lb, Drip",
+        "urlKey": "alba-morning-blend-2-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 36
+          }
+        ]
+      }
+    ]
+  }
+}

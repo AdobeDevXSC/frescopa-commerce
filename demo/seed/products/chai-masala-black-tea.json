@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-TEA-CM",
+    "name": "Chai Masala Black Tea",
+    "urlKey": "chai-masala-black-tea",
+    "status": "ENABLED",
+    "category": "Tea",
+    "brand": "Frescopa",
+    "shortDescription": "A spiced chai with cardamom, ginger, and cinnamon.",
+    "description": "Chai Masala combines a strong black tea with whole cardamom, cinnamon, ginger, clove, and black pepper. The spices come forward first, then settle into a malty, warming finish. Tasting notes include cardamom, ginger, and cinnamon.\n\nSteep it a little longer than regular tea to draw out the spices. Add steamed milk and a spoonful of honey for a chai latte, or drink it plain on a cold day. Steep at 208 degrees for 5 minutes. Keep it sealed in a cool, dry place away from light and strong odors, and every box ships in recyclable packaging.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:766b7ba8-3df2-490f-bd4a-38cc56029164",
+        "label": "Tea sachet box with a few pyramid sachets in front, muted sage packaging with a white label, label reads Chai Masala Black Tea",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "pack",
+        "label": "Pack",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "20-ct",
+            "label": "20 ct"
+          },
+          {
+            "id": "50-ct",
+            "label": "50 ct"
+          },
+          {
+            "id": "100-ct",
+            "label": "100 ct"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-TEA-CM-20",
+        "name": "Chai Masala Black Tea, 20 count",
+        "urlKey": "chai-masala-black-tea-20-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "20-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 12
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-CM-50",
+        "name": "Chai Masala Black Tea, 50 count",
+        "urlKey": "chai-masala-black-tea-50-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "50-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 26
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-CM-100",
+        "name": "Chai Masala Black Tea, 100 count",
+        "urlKey": "chai-masala-black-tea-100-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "100-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 44
+          }
+        ]
+      }
+    ]
+  }
+}

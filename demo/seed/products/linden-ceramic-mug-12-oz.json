@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-DRK-LM",
+    "name": "Linden Ceramic Mug 12 oz",
+    "urlKey": "linden-ceramic-mug-12-oz",
+    "status": "ENABLED",
+    "category": "Drinkware",
+    "brand": "Frescopa",
+    "shortDescription": "A hand-glazed 12 oz stoneware mug in three matte colors.",
+    "description": "The Linden mug is hand-glazed stoneware with a thick wall that keeps coffee hot and a wide handle that fits two fingers comfortably. Each color has a soft, matte glaze with a small pooling of tone at the rim. Specifications at a glance: ceramic construction, 12 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nIt holds twelve ounces, enough for a generous cup of coffee or tea. It is dishwasher and microwave safe, and the glaze is finished to resist stains and scratches. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 12-month warranty covers manufacturing defects.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:3de34a8d-5929-4df9-aa32-8f0e141951f5",
+        "label": "Linden Ceramic Mug 12 oz, product alone",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "color",
+        "label": "Color",
+        "type": "SWATCH",
+        "values": [
+          {
+            "id": "cream",
+            "label": "Cream",
+            "colorHex": "#F3EBDD"
+          },
+          {
+            "id": "slate",
+            "label": "Slate",
+            "colorHex": "#5B6770"
+          },
+          {
+            "id": "sage",
+            "label": "Sage",
+            "colorHex": "#9CAF88"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-DRK-LM-CRM",
+        "name": "Linden Ceramic Mug 12 oz, Cream",
+        "urlKey": "linden-ceramic-mug-12-oz-cream",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "cream"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 16
+          }
+        ],
+        "images": [
+          {
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:98291e77-9147-4dbb-835d-b1399d7ac0e4",
+            "label": "Linden Ceramic Mug 12 oz in Cream, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:98291e77-9147-4dbb-835d-b1399d7ac0e4",
+            "label": "Linden Ceramic Mug 12 oz in Cream, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-DRK-LM-SLT",
+        "name": "Linden Ceramic Mug 12 oz, Slate",
+        "urlKey": "linden-ceramic-mug-12-oz-slate",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "slate"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 16
+          }
+        ],
+        "images": [
+          {
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:9418b751-7fd6-49aa-8fe9-a68ff8eb8dfe",
+            "label": "Linden Ceramic Mug 12 oz in Slate, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:9418b751-7fd6-49aa-8fe9-a68ff8eb8dfe",
+            "label": "Linden Ceramic Mug 12 oz in Slate, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-DRK-LM-SGE",
+        "name": "Linden Ceramic Mug 12 oz, Sage",
+        "urlKey": "linden-ceramic-mug-12-oz-sage",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "sage"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 16
+          }
+        ],
+        "images": [
+          {
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7bc1591d-6986-4e44-a741-12dbfe55bcac",
+            "label": "Linden Ceramic Mug 12 oz in Sage, product alone",
+            "role": "BASE"
+          },
+          {
+            "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7bc1591d-6986-4e44-a741-12dbfe55bcac",
+            "label": "Linden Ceramic Mug 12 oz in Sage, product alone",
+            "role": "SWATCH"
+          }
+        ]
+      }
+    ]
+  }
+}

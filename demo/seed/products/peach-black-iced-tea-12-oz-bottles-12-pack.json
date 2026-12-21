@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-TEA-IC",
+    "name": "Peach Black Iced Tea 12 oz Bottles, 12-Pack",
+    "urlKey": "peach-black-iced-tea-12-oz-bottles-12-pack",
+    "status": "ENABLED",
+    "category": "Tea",
+    "brand": "Frescopa",
+    "shortDescription": "A twelve-pack of lightly sweetened peach black iced tea.",
+    "description": "This ready-to-drink iced tea is brewed from black tea and finished with ripe peach, with just enough sugar to taste sweet without being syrupy. It is refreshing straight from the bottle. Each package is 12 oz x 12. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nEach bottle holds twelve ounces, and a twelve-pack comes in a recyclable carton. Serve it cold, and shake before opening because the peach can settle. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0afeadbf-9eeb-4f4c-baba-7e161b838029",
+        "label": "Peach Black Iced Tea 12 oz Bottles, 12-Pack, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 26
+      }
+    ]
+  }
+}

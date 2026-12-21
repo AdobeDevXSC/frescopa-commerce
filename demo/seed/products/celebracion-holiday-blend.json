@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-CB",
+    "name": "Celebración Holiday Blend",
+    "urlKey": "celebracion-holiday-blend",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "A festive blend with cranberry, baking spice, and milk chocolate.",
+    "description": "Celebración is our holiday blend, layered with the fruit and spice of the season. Colombian beans give milk chocolate sweetness, Ethiopian beans bring a cranberry brightness, and Guatemalan beans add a baking spice finish. Tasting notes include cranberry, baking spice, and milk chocolate, carried by a medium body and medium acidity.\n\nWe roast it in limited batches from November through December. It is made for gatherings, so it brews well in bulk, and it is sweet enough to drink black after a long dinner. It brews well in a drip machine, a pour-over, or a French press, and it holds up with milk. For the freshest cup, keep the bag closed tightly and use it within three weeks of opening.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5331f33f-bfca-441c-ac72-9f15e42fc970",
+        "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Celebración Holiday Blend, amber roast band",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "12-oz",
+            "label": "12 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "drip",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-COF-CB-12-WB",
+        "name": "Celebración Holiday Blend, 12 oz, Whole bean",
+        "urlKey": "celebracion-holiday-blend-12-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 18.5
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-CB-12-DR",
+        "name": "Celebración Holiday Blend, 12 oz, Drip",
+        "urlKey": "celebracion-holiday-blend-12-oz-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 18.5
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-CB-2LB-WB",
+        "name": "Celebración Holiday Blend, 2 lb, Whole bean",
+        "urlKey": "celebracion-holiday-blend-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 42
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-CB-2LB-DR",
+        "name": "Celebración Holiday Blend, 2 lb, Drip",
+        "urlKey": "celebracion-holiday-blend-2-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 42
+          }
+        ]
+      }
+    ]
+  }
+}

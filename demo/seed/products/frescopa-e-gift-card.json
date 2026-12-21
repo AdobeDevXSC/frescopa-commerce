@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-GFT-GC",
+    "name": "Frescopa e-Gift Card",
+    "urlKey": "frescopa-e-gift-card",
+    "status": "ENABLED",
+    "category": "Gifts",
+    "brand": "Frescopa",
+    "shortDescription": "An emailed gift card for any Frescopa product.",
+    "description": "The Frescopa e-Gift Card is delivered by email in minutes and can be used on coffee, tea, equipment, and gifts. It is the simplest gift for someone who already knows what they like. This set is sized to fit a standard mailer, so it ships quickly and arrives in good shape.\n\nAdd a personal message, choose a delivery date, and send it to any email address. The card has no fees and does not expire. Everything is packed by hand and shipped in recyclable materials, and gift messages are free at checkout.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:fcf07b1d-03d5-4556-b058-1dea944a1133",
+        "label": "Frescopa e-Gift Card, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 50
+      }
+    ]
+  }
+}

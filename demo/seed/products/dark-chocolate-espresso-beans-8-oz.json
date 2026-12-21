@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-PAN-EB",
+    "name": "Dark Chocolate Espresso Beans 8 oz",
+    "urlKey": "dark-chocolate-espresso-beans-8-oz",
+    "status": "ENABLED",
+    "category": "Pantry & Treats",
+    "brand": "Frescopa",
+    "shortDescription": "Espresso beans coated in dark chocolate.",
+    "description": "Whole roasted espresso beans coated in dark chocolate, with a crisp snap and a deep coffee flavor in every bite. They are slightly bitter and not too sweet. Each package is 8 oz. Contains: soy. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nEach eight ounce bag is resealable. Because they are real coffee beans, a serving has roughly the caffeine of half a cup of coffee, so enjoy them in moderation. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:eec6ee59-0cb2-4535-bbdb-ea74e3b717ff",
+        "label": "Dark Chocolate Espresso Beans 8 oz, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 12
+      }
+    ]
+  }
+}

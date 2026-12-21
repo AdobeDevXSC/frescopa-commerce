@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-EC",
+    "name": "Fuego Espresso Capsules 20 ct",
+    "urlKey": "fuego-espresso-capsules-20-ct",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "Twenty espresso capsules of our Fuego blend.",
+    "description": "Fuego capsules bring our espresso blend to a capsule machine, with a dense, ground coffee dose and a thick crema. The cup is rich and sweet, with dark cocoa and orange peel. Each package is 20 ct. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nEach box holds twenty aluminum capsules that fit most capsule machines, and each is sealed to lock in aroma. Brew a short shot for espresso, or a long shot for a larger Americano-style cup. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5153cd10-f9d7-458d-b193-fc6b70f9d6cc",
+        "label": "Fuego Espresso Capsules 20 ct, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 14.5
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-PAN-VS",
+    "name": "Vanilla Bean Syrup 750 ml",
+    "urlKey": "vanilla-bean-syrup-750-ml",
+    "status": "ENABLED",
+    "category": "Pantry & Treats",
+    "brand": "Frescopa",
+    "shortDescription": "A real vanilla bean syrup for coffee and tea.",
+    "description": "This syrup is made with real vanilla bean and cane sugar, with a warm, rounded sweetness that does not taste artificial. It turns a plain coffee into a vanilla latte in seconds. Each package is 750 ml. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nEach bottle holds seven hundred fifty milliliters and comes with a pump. Use half an ounce to an ounce per cup, and store the bottle in a cool, dry place. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b0e0cfaa-671a-47be-b17f-eb303dccc060",
+        "label": "Vanilla Bean Syrup 750 ml, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 14
+      }
+    ]
+  }
+}

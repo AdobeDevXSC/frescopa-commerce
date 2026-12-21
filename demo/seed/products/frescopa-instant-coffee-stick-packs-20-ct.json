@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-IN",
+    "name": "Frescopa Instant Coffee Stick Packs 20 ct",
+    "urlKey": "frescopa-instant-coffee-stick-packs-20-ct",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "Twenty single-cup instant coffee stick packs.",
+    "description": "These stick packs hold a freeze-dried, medium roast instant coffee that dissolves in seconds. The flavor is smooth, with a roasted sweetness that tastes like real coffee and not like a shortcut. Each package is 20 ct. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nEach pack makes one cup with hot or cold water, so they travel well in a bag or a desk drawer. Twenty sticks come in a recyclable carton. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a4e02da5-3b5b-4ca4-ad81-ea0aa5af8e61",
+        "label": "Frescopa Instant Coffee Stick Packs 20 ct, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 12
+      }
+    ]
+  }
+}

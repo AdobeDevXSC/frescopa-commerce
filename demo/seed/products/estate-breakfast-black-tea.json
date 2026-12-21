@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-TEA-EB",
+    "name": "Estate Breakfast Black Tea",
+    "urlKey": "estate-breakfast-black-tea",
+    "status": "ENABLED",
+    "category": "Tea",
+    "brand": "Frescopa",
+    "shortDescription": "A robust black tea with malt, honey, and dried fruit.",
+    "description": "Estate Breakfast is a robust black tea blended from Assam and Ceylon estates. It brews a deep copper cup with malt, honey, and dried fruit, and it stands up well to milk and sugar. Tasting notes include malt, honey, and dried fruit.\n\nThe leaves are rolled and dried for strength, so the tea tastes full even when steeped quickly. It is the tea we put on the table at breakfast and keep in the office kitchen. Steep at 208 degrees for 4 minutes. Keep it sealed in a cool, dry place away from light and strong odors, and every box ships in recyclable packaging.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f956c044-2578-471a-8e6a-da1671752af9",
+        "label": "Tea sachet box with a few pyramid sachets in front, muted sage packaging with a white label, label reads Estate Breakfast Black Tea",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "pack",
+        "label": "Pack",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "20-ct",
+            "label": "20 ct"
+          },
+          {
+            "id": "50-ct",
+            "label": "50 ct"
+          },
+          {
+            "id": "100-ct",
+            "label": "100 ct"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-TEA-EB-20",
+        "name": "Estate Breakfast Black Tea, 20 count",
+        "urlKey": "estate-breakfast-black-tea-20-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "20-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 11
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-EB-50",
+        "name": "Estate Breakfast Black Tea, 50 count",
+        "urlKey": "estate-breakfast-black-tea-50-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "50-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 23
+          }
+        ]
+      },
+      {
+        "sku": "FRE-TEA-EB-100",
+        "name": "Estate Breakfast Black Tea, 100 count",
+        "urlKey": "estate-breakfast-black-tea-100-count",
+        "status": "ENABLED",
+        "optionValues": {
+          "pack": "100-ct"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 40
+          }
+        ]
+      }
+    ]
+  }
+}

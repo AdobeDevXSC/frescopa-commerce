@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-MD",
+    "name": "Medio Día Half-Caff",
+    "urlKey": "medio-dia-half-caff",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "Half the caffeine, with hazelnut, brown sugar, and cocoa.",
+    "description": "Medio Día blends full-caffeine and decaffeinated Brazilian and Colombian coffees in equal parts. It tastes of hazelnut and brown sugar with a cocoa finish, giving you the comfort of a classic cup with half the buzz. The flavor leads with hazelnut, followed by brown sugar and a finish of cocoa. It has a medium body and low acidity.\n\nWe made it for the second and third cup of the day, when you want the ritual without the jitters. It brews smooth and low in acidity, and it stays sweet as it cools. It brews well in a drip machine, a pour-over, or a French press, and it holds up with milk. Store it airtight at room temperature and avoid the fridge, since moisture dulls the flavor.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ab20d06b-f534-4c3e-bc17-8883955ada90",
+        "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Medio Día Half-Caff, amber roast band",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "12-oz",
+            "label": "12 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "drip",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-COF-MD-12-WB",
+        "name": "Medio Día Half-Caff, 12 oz, Whole bean",
+        "urlKey": "medio-dia-half-caff-12-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 16
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-MD-12-DR",
+        "name": "Medio Día Half-Caff, 12 oz, Drip",
+        "urlKey": "medio-dia-half-caff-12-oz-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 16
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-MD-2LB-WB",
+        "name": "Medio Día Half-Caff, 2 lb, Whole bean",
+        "urlKey": "medio-dia-half-caff-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 37
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-MD-2LB-DR",
+        "name": "Medio Día Half-Caff, 2 lb, Drip",
+        "urlKey": "medio-dia-half-caff-2-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 37
+          }
+        ]
+      }
+    ]
+  }
+}

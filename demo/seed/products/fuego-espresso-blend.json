@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-FE",
+    "name": "Fuego Espresso Blend",
+    "urlKey": "fuego-espresso-blend",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "A rich espresso blend with dark cocoa, toasted sugar, and orange peel.",
+    "description": "Fuego is our espresso blend, built around Brazilian sweetness, Colombian balance, and a measure of Indonesian body. It pulls a thick, golden crema with dark cocoa and toasted sugar and finishes with a bright orange peel note. The flavor leads with dark cocoa, followed by toasted sugar and a finish of orange peel. It has a full body and medium acidity.\n\nWe roast it to a dark medium so it works in a machine, a moka pot, or an AeroPress. It cuts through milk in a latte and still tastes sweet on its own as a straight shot. Dial it in as a double shot for a rich, syrupy extraction, or brew it in a moka pot. Store it airtight at room temperature and avoid the fridge, since moisture dulls the flavor.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:02203937-8719-4062-b17c-b9d9da56527d",
+        "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Fuego Espresso Blend, deep brown roast band",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "12-oz",
+            "label": "12 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "espresso",
+            "label": "Espresso"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-COF-FE-12-WB",
+        "name": "Fuego Espresso Blend, 12 oz, Whole bean",
+        "urlKey": "fuego-espresso-blend-12-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 16.5
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-FE-12-ES",
+        "name": "Fuego Espresso Blend, 12 oz, Espresso",
+        "urlKey": "fuego-espresso-blend-12-oz-espresso",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "espresso"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 16.5
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-FE-2LB-WB",
+        "name": "Fuego Espresso Blend, 2 lb, Whole bean",
+        "urlKey": "fuego-espresso-blend-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 38
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-FE-2LB-ES",
+        "name": "Fuego Espresso Blend, 2 lb, Espresso",
+        "urlKey": "fuego-espresso-blend-2-lb-espresso",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "espresso"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 38
+          }
+        ]
+      }
+    ]
+  }
+}

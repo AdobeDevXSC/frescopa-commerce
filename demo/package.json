@@ -15,7 +15,7 @@
     "seed:push": "node bin/seed-push.mjs",
     "catalog:source": "node bin/build-catalog-source.mjs",
     "catalog:overrides": "node bin/build-catalog-overrides.mjs",
-    "seed:from-live": "node bin/seed-from-live.mjs",
+    "catalog:import": "node bin/import-catalog.mjs",
     "test": "node --test test/*.test.mjs",
     "lint": "cd .. && npx eslint --ext .mjs,.cjs demo"
   },

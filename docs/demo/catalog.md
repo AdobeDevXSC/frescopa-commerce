@@ -71,7 +71,7 @@ Run from `demo/`.
 | `npm run verify` | Query the storefront GraphQL per price book and check every searchable demo SKU and its price | `--source=local\|da`, `--view=<catalogViewId>` (default: settings) |
 | `npm run reset` | Delete this demo's prices and products (only SKUs starting with `skuPrefix`) | `--yes` (required), `--all` (also price books and attributes), `--dry-run`, `--source=local\|da` |
 | `npm run seed:push` | Write `demo/seed` into DA (skips documents that already exist) | `--dry-run`, `--overwrite` (replace existing docs), `--only=slug1,slug2` |
-| `npm run seed:from-live` | Rebuild `demo/seed/products` from the live Fréscopa catalog | none |
+| `npm run catalog:import` | Regenerate `demo/seed/products` from `seed/catalog/catalog-source.csv` + `image-urls.json` (replaces the removed `seed:from-live`) | `--placeholder-images`, `--allow-missing-prices`, `--dry-run`, `--out=<dir>` |
 | `npm test` / `npm run lint` | Unit tests (node:test) / ESLint for the demo tooling | |
 
 `--source=local` reads `demo/seed` (or `--seed-dir=<dir>`); the default reads DA. Last-synced hashes are kept in `demo/.state/<tenant>.json` (gitignored); delete it or use `--force` to resend everything.

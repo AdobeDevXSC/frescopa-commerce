@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-CBC",
+    "name": "Cold Brew Concentrate 32 oz",
+    "urlKey": "cold-brew-concentrate-32-oz",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "A smooth cold brew concentrate that makes eight cups.",
+    "description": "Our cold brew concentrate is steeped for eighteen hours in cold water, which gives a smooth, low-acid flavor with chocolate and cherry notes. A single bottle makes about eight cups. Each package is 32 oz. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nMix one part concentrate with one to two parts water or milk and pour over ice. Keep the bottle refrigerated and use it within two weeks of opening. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:17411f3a-4332-444e-b177-2cbe08d97f31",
+        "label": "Cold Brew Concentrate 32 oz, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 14
+      }
+    ]
+  }
+}

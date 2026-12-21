@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "BRW-SCL-01",
+    "name": "Brewlane Digital Coffee Scale with Timer",
+    "urlKey": "brewlane-digital-coffee-scale-with-timer",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Brewlane",
+    "shortDescription": "A precise digital scale with a brew timer.",
+    "description": "This digital scale reads to a tenth of a gram and has a built-in timer, so you can follow a recipe exactly. The silicone mat protects the glass surface and keeps your server from sliding. Specifications at a glance: glass and silicone construction, battery powered. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nIt runs on a rechargeable battery that lasts about twenty hours and charges over USB. A water-resistant surface wipes clean in seconds after a messy brew. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 12-month warranty covers manufacturing defects.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b3126d47-b8b8-45f5-9187-47e6ed30bfb5",
+        "label": "Brewlane Digital Coffee Scale with Timer, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 32
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-HV",
+    "name": "Hacienda Verde Decaf",
+    "urlKey": "hacienda-verde-decaf",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "A smooth decaf with milk chocolate, caramel, and red apple.",
+    "description": "Hacienda Verde is a decaffeinated coffee from a single region of Colombia, decaffeinated with a gentle water process that protects the flavor. The result is a smooth cup with milk chocolate, caramel, and a hint of red apple. In the cup, expect milk chocolate, caramel, and red apple, with a medium body and medium acidity.\n\nMedium roasting keeps the sweetness intact so the decaf never tastes flat or papery. Enjoy it after dinner or any time of day, brewed exactly the way you would brew a full-caffeine coffee. It brews like any full-caffeine coffee, so use your usual drip, pour-over, or French press method. Keep the bag sealed at room temperature, away from light, and use it within a few weeks of opening.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1d77ef65-0d27-4c21-be87-a2edcbfa6aa6",
+        "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Hacienda Verde Decaf, amber roast band",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "12-oz",
+            "label": "12 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "drip",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-COF-HV-12-WB",
+        "name": "Hacienda Verde Decaf, 12 oz, Whole bean",
+        "urlKey": "hacienda-verde-decaf-12-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 16.5
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-HV-12-DR",
+        "name": "Hacienda Verde Decaf, 12 oz, Drip",
+        "urlKey": "hacienda-verde-decaf-12-oz-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 16.5
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-HV-2LB-WB",
+        "name": "Hacienda Verde Decaf, 2 lb, Whole bean",
+        "urlKey": "hacienda-verde-decaf-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 38
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-HV-2LB-DR",
+        "name": "Hacienda Verde Decaf, 2 lb, Drip",
+        "urlKey": "hacienda-verde-decaf-2-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 38
+          }
+        ]
+      }
+    ]
+  }
+}

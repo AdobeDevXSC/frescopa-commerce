@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-PAN-OM",
+    "name": "Oat Barista Drink 32 oz, 6-Pack",
+    "urlKey": "oat-barista-drink-32-oz-6-pack",
+    "status": "ENABLED",
+    "category": "Pantry & Treats",
+    "brand": "Frescopa",
+    "shortDescription": "A creamy oat drink for lattes, in a six-pack.",
+    "description": "This oat drink is made for coffee, with a creamy texture that steams into microfoam and a neutral flavor that lets the coffee come through. It is dairy free and contains no added sugar. Each package is 32 oz x 6. Contains: oats. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nEach carton holds thirty-two ounces, and a six-pack fills a shelf. Shake before opening, keep it refrigerated after opening, and use within a week. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a28f9dc9-0f0b-4a0d-af44-ce6a1fad0506",
+        "label": "Oat Barista Drink 32 oz, 6-Pack, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 22
+      }
+    ]
+  }
+}

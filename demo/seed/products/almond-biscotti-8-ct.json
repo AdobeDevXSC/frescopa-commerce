@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-PAN-BI",
+    "name": "Almond Biscotti 8 ct",
+    "urlKey": "almond-biscotti-8-ct",
+    "status": "ENABLED",
+    "category": "Pantry & Treats",
+    "brand": "Frescopa",
+    "shortDescription": "Eight crunchy almond and orange biscotti, individually wrapped.",
+    "description": "These twice-baked biscotti are crunchy and made with whole almonds, orange zest, and a little anise. They are firm enough to dunk in coffee without falling apart. Each package is 8 ct. Contains: wheat, almonds, eggs. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nEach box holds eight individually wrapped biscotti. They keep for weeks in a sealed tin and make an easy snack alongside an afternoon cup. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:262b5536-879c-4f48-b8f7-570904d5bdae",
+        "label": "Almond Biscotti 8 ct, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 12
+      }
+    ]
+  }
+}

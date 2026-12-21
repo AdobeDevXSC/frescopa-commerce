@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-DRK-GL",
+    "name": "Double-Wall Glass Cup 8 oz, Set of 2",
+    "urlKey": "double-wall-glass-cup-8-oz-set-of-2",
+    "status": "ENABLED",
+    "category": "Drinkware",
+    "brand": "Frescopa",
+    "shortDescription": "A set of two 8 oz double-wall glass cups.",
+    "description": "These double-wall borosilicate glasses keep hot drinks hot and cold drinks cold, and the cup stays cool to the touch. The clear walls let you admire the layers of an espresso or a latte. Specifications at a glance: borosilicate glass construction, 8 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nEach glass holds eight ounces and sits on a flat base that is stable on any table. They are dishwasher and microwave safe and come as a set of two in a gift box. Every Frescopa piece is tested in our own kitchen before it joins the catalog.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1e513603-2c23-411e-9636-8553578d15e8",
+        "label": "Double-Wall Glass Cup 8 oz, Set of 2, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 24
+      }
+    ]
+  }
+}

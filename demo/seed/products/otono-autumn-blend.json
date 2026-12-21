@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-OT",
+    "name": "Otoño Autumn Blend",
+    "urlKey": "otono-autumn-blend",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "A cozy fall blend with maple, roasted hazelnut, and dried fig.",
+    "description": "Otoño is a fall blend that tastes the way the season feels, with maple sweetness, roasted hazelnut, and a dried fig finish. Brazilian and Guatemalan beans build the body, and a touch of Kenyan coffee adds a gentle lift. In the cup, expect maple, roasted hazelnut, and dried fig, with a medium body and medium acidity.\n\nWe roast it to a medium with a slightly longer development time to round off the edges. It is a comfortable coffee for cool mornings and pairs well with baked goods. It brews well in a drip machine, a pour-over, or a French press, and it holds up with milk. Keep the bag sealed at room temperature, away from light, and use it within a few weeks of opening.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:506d426e-efa5-4428-a0f5-0ddc5d1a2b81",
+        "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Otoño Autumn Blend, amber roast band",
+        "role": "BASE"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "12-oz",
+            "label": "12 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "drip",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-COF-OT-12-WB",
+        "name": "Otoño Autumn Blend, 12 oz, Whole bean",
+        "urlKey": "otono-autumn-blend-12-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 17.5
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-OT-12-DR",
+        "name": "Otoño Autumn Blend, 12 oz, Drip",
+        "urlKey": "otono-autumn-blend-12-oz-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 17.5
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-OT-2LB-WB",
+        "name": "Otoño Autumn Blend, 2 lb, Whole bean",
+        "urlKey": "otono-autumn-blend-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 40
+          }
+        ]
+      },
+      {
+        "sku": "FRE-COF-OT-2LB-DR",
+        "name": "Otoño Autumn Blend, 2 lb, Drip",
+        "urlKey": "otono-autumn-blend-2-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 40
+          }
+        ]
+      }
+    ]
+  }
+}

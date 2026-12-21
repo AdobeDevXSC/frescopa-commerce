@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "BRW-ACC-CF",
+    "name": "Brewlane Cone Paper Filters 100 ct",
+    "urlKey": "brewlane-cone-paper-filters-100-ct",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Brewlane",
+    "shortDescription": "Unbleached cone filters for pour-over and drip brewers.",
+    "description": "These unbleached cone filters fit most pour-over drippers and drip coffee makers. The paper is thin enough to let the oils through and tight enough to keep the cup free of sediment. Specifications at a glance: paper construction. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nEach box holds one hundred filters in a resealable sleeve. Rinse a filter with hot water before brewing to remove any paper taste and to preheat your server. Every Frescopa piece is tested in our own kitchen before it joins the catalog.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:fb526fd0-4354-4308-bd21-142ca6a2702c",
+        "label": "Brewlane Cone Paper Filters 100 ct, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 7.5
+      }
+    ]
+  }
+}

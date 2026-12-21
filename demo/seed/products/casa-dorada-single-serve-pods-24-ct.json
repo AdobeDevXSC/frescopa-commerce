@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-COF-PD",
+    "name": "Casa Dorada Single-Serve Pods 24 ct",
+    "urlKey": "casa-dorada-single-serve-pods-24-ct",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "Twenty-four Casa Dorada pods for single-serve brewers.",
+    "description": "These single-serve pods hold the same Casa Dorada blend as our whole bean bag, ground and sealed for a quick cup. They fit most single-serve brewers and brew a balanced cup with caramel and cocoa. Each package is 24 ct. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nEach box holds twenty-four pods, and each pod is nitrogen flushed to protect the flavor. The pods are made from recyclable plastic, and the coffee is roasted and packed on the same day. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:2e8ba173-be2c-40d3-9d83-2d1e545266e0",
+        "label": "Casa Dorada Single-Serve Pods 24 ct, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 17.5
+      }
+    ]
+  }
+}

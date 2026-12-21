@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-RSV-HP",
+    "name": "Huila Pink Bourbon",
+    "urlKey": "huila-pink-bourbon",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "A rare variety with red apple, rose, and caramel.",
+    "description": "Pink Bourbon is a rare variety grown in the mountains of Huila, Colombia, and processed by drying the cherries with some of their fruit still on the bean. The honey process gives red apple sweetness, a rose aroma, and a caramel finish. The flavor leads with red apple, followed by rose and a finish of caramel. It has a light body and medium acidity.\n\nLimited lots mean it changes with each harvest, so each bag carries the roast date and the farm. We recommend a slow pour-over, which shows off the delicate floral top notes. It shines as a pour-over or drip brew with water just off the boil, and the lighter roast keeps the delicate notes clear. Store it airtight at room temperature and avoid the fridge, since moisture dulls the flavor.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:6446f31d-5f2f-4770-b9f4-ba0c454059e5",
+        "label": "10 oz stand-up pouch, matte black pouch with gold foil lettering, label reads Frescopa and Huila Pink Bourbon, gold roast band",
+        "role": "BASE"
+      }
+    ],
+    "attributes": [
+      {
+        "code": "collection",
+        "value": "Reserve"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "10-oz",
+            "label": "10 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "drip",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-RSV-HP-10-WB",
+        "name": "Huila Pink Bourbon, 10 oz, Whole bean",
+        "urlKey": "huila-pink-bourbon-10-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "10-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 27
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-RSV-HP-10-DR",
+        "name": "Huila Pink Bourbon, 10 oz, Drip",
+        "urlKey": "huila-pink-bourbon-10-oz-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "10-oz",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 27
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-RSV-HP-2LB-WB",
+        "name": "Huila Pink Bourbon, 2 lb, Whole bean",
+        "urlKey": "huila-pink-bourbon-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 64
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-RSV-HP-2LB-DR",
+        "name": "Huila Pink Bourbon, 2 lb, Drip",
+        "urlKey": "huila-pink-bourbon-2-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 64
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      }
+    ]
+  }
+}

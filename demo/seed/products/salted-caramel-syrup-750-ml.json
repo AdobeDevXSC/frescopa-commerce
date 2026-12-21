@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-PAN-SC",
+    "name": "Salted Caramel Syrup 750 ml",
+    "urlKey": "salted-caramel-syrup-750-ml",
+    "status": "ENABLED",
+    "category": "Pantry & Treats",
+    "brand": "Frescopa",
+    "shortDescription": "A slow-cooked salted caramel syrup with sea salt.",
+    "description": "This salted caramel syrup is cooked slowly from cane sugar until it turns deep amber, then finished with a pinch of sea salt. It has a buttery sweetness without being heavy. Each package is 750 ml. Contains: milk. We keep the ingredient list short and the recipes simple, so you can taste what is in the package.\n\nEach seven hundred fifty milliliter bottle comes with a pump. Add it to lattes, drizzle it over ice cream, or stir a spoonful into oatmeal. Store it at room temperature. Made in small batches for Frescopa and packed to stay fresh on the shelf. Store it in a cool, dry place and use it by the date printed on the package.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ed550a66-8a59-4cc4-87e2-7c0292603d2b",
+        "label": "Salted Caramel Syrup 750 ml, product alone",
+        "role": "BASE"
+      }
+    ],
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 14
+      }
+    ]
+  }
+}

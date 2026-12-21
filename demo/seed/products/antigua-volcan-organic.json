@@ -1,0 +1,198 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-ORG-AV",
+    "name": "Antigua Volcán Organic",
+    "urlKey": "antigua-volcan-organic",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "An organic Guatemalan with cocoa, orange zest, and warm spice.",
+    "description": "Grown in the shadow of three volcanoes in Antigua, Guatemala, this organic and fair trade coffee carries the mineral richness of the soil. The cup has cocoa and orange zest up front and a warm spice finish. Tasting notes include cocoa, orange zest, and warm spice, carried by a medium body and medium acidity.\n\nWe buy from a cooperative that pays above the fair trade minimum and shares its harvest data with us. The medium roast keeps the volcanic sweetness and gives a clean, rounded body. It brews well in a drip machine, a pour-over, or a French press, and it holds up with milk. For the freshest cup, keep the bag closed tightly and use it within three weeks of opening.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:572ecb48-4bea-42de-86d8-37b645533112",
+        "label": "12 oz stand-up pouch, kraft paper pouch with a green label and a small leaf mark, label reads Frescopa and Antigua Volcán Organic, amber roast band",
+        "role": "BASE"
+      }
+    ],
+    "attributes": [
+      {
+        "code": "collection",
+        "value": "Organic"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "12-oz",
+            "label": "12 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          },
+          {
+            "id": "5-lb",
+            "label": "5 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "drip",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-ORG-AV-12-WB",
+        "name": "Antigua Volcán Organic, 12 oz, Whole bean",
+        "urlKey": "antigua-volcan-organic-12-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 17.5
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Organic"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-ORG-AV-12-DR",
+        "name": "Antigua Volcán Organic, 12 oz, Drip",
+        "urlKey": "antigua-volcan-organic-12-oz-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "12-oz",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 17.5
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Organic"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-ORG-AV-2LB-WB",
+        "name": "Antigua Volcán Organic, 2 lb, Whole bean",
+        "urlKey": "antigua-volcan-organic-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 40
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Organic"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-ORG-AV-2LB-DR",
+        "name": "Antigua Volcán Organic, 2 lb, Drip",
+        "urlKey": "antigua-volcan-organic-2-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 40
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Organic"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-ORG-AV-5LB-WB",
+        "name": "Antigua Volcán Organic, 5 lb, Whole bean",
+        "urlKey": "antigua-volcan-organic-5-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "5-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 88
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Organic"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-ORG-AV-5LB-DR",
+        "name": "Antigua Volcán Organic, 5 lb, Drip",
+        "urlKey": "antigua-volcan-organic-5-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "5-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 88
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Organic"
+          }
+        ]
+      }
+    ]
+  }
+}

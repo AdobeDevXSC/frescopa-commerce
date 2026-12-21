@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "FRE-RSV-EG",
+    "name": "Ethiopia Guji Natural",
+    "urlKey": "ethiopia-guji-natural",
+    "status": "ENABLED",
+    "category": "Coffee",
+    "brand": "Frescopa",
+    "shortDescription": "A jammy natural with blueberry, jasmine, and wild honey.",
+    "description": "This lot comes from smallholder farms in the Guji zone of southern Ethiopia, where cherries are dried whole on raised beds. That natural process builds a jammy sweetness, with blueberry, jasmine, and wild honey leading the cup. Tasting notes include blueberry, jasmine, and wild honey, carried by a light body and high acidity.\n\nWe roast it light to protect the fruit and floral character, and we cup every batch before it ships. It is a coffee to brew slowly and taste carefully, best as a pour-over with water just off the boil. It shines as a pour-over or drip brew with water just off the boil, and the lighter roast keeps the delicate notes clear. For the freshest cup, keep the bag closed tightly and use it within three weeks of opening.",
+    "images": [
+      {
+        "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ef347668-f722-4aa3-ac99-d798748b85f5",
+        "label": "10 oz stand-up pouch, matte black pouch with gold foil lettering, label reads Frescopa and Ethiopia Guji Natural, gold roast band",
+        "role": "BASE"
+      }
+    ],
+    "attributes": [
+      {
+        "code": "collection",
+        "value": "Reserve"
+      }
+    ],
+    "options": [
+      {
+        "code": "size",
+        "label": "Size",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "10-oz",
+            "label": "10 oz"
+          },
+          {
+            "id": "2-lb",
+            "label": "2 lb"
+          }
+        ]
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "type": "CONFIGURABLE",
+        "values": [
+          {
+            "id": "whole-bean",
+            "label": "Whole bean"
+          },
+          {
+            "id": "drip",
+            "label": "Drip"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "FRE-RSV-EG-10-WB",
+        "name": "Ethiopia Guji Natural, 10 oz, Whole bean",
+        "urlKey": "ethiopia-guji-natural-10-oz-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "10-oz",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 24
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-RSV-EG-10-DR",
+        "name": "Ethiopia Guji Natural, 10 oz, Drip",
+        "urlKey": "ethiopia-guji-natural-10-oz-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "10-oz",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 24
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-RSV-EG-2LB-WB",
+        "name": "Ethiopia Guji Natural, 2 lb, Whole bean",
+        "urlKey": "ethiopia-guji-natural-2-lb-whole-bean",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "whole-bean"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 58
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      },
+      {
+        "sku": "FRE-RSV-EG-2LB-DR",
+        "name": "Ethiopia Guji Natural, 2 lb, Drip",
+        "urlKey": "ethiopia-guji-natural-2-lb-drip",
+        "status": "ENABLED",
+        "optionValues": {
+          "size": "2-lb",
+          "grind": "drip"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 58
+          }
+        ],
+        "attributes": [
+          {
+            "code": "collection",
+            "value": "Reserve"
+          }
+        ]
+      }
+    ]
+  }
+}
