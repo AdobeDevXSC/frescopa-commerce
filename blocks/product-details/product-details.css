@@ -85,10 +85,16 @@
 
 .product-details__gallery img {
   mix-blend-mode: multiply;
+  object-fit: cover;
 }
 
 .product-details__gallery .pdp-carousel {
-  max-height: 60vh;
+  max-height: none;
+  width: fit-content;
+}
+
+.product-details__gallery .pdp-carousel__wrapper {
+  width: auto;
 }
 
 .product-details__gallery .pdp-carousel--thumbnailsRow {
@@ -195,51 +201,13 @@
   display: none;
 }
 
-.product-details__quantity .dropin-incrementer {
-  width: fit-content;
-  padding: 2px;
-  border: 2px solid var(--pdp-fg);
-  border-radius: 999px;
-  background: transparent;
-  color: var(--pdp-fg);
+.product-details__price-range:empty {
+  display: none;
 }
 
-.product-details__quantity .dropin-incrementer .dropin-incrementer__content {
+.product-details__buy.button {
+  display: inline-flex;
   align-items: center;
-  min-height: 48px;
-  border: 0;
-  border-radius: 999px;
-  background: transparent;
-}
-
-.product-details__quantity .dropin-incrementer .dropin-incrementer__button-container {
-  border-radius: 999px;
-  background: transparent;
-}
-
-.product-details__quantity .dropin-incrementer .dropin-incrementer__input {
-  width: 3.5ch;
-  min-width: 44px;
-  min-height: 44px;
-  text-align: center;
-  font-size: 1.0625rem;
-  font-weight: 600;
-  background: transparent;
-  color: var(--pdp-fg);
-  font-variant-numeric: tabular-nums;
-}
-
-.product-details__buttons {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.product-details__buttons > div {
-  display: block;
-}
-
-.product-details__buttons__add-to-cart button {
   min-height: 48px;
   padding: 14px 30px;
   border: 0;
@@ -250,75 +218,13 @@
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
+  text-decoration: none;
   transition: background-color 0.25s var(--pdp-ease), transform 0.25s var(--pdp-ease);
 }
 
-.product-details__buttons__add-to-wishlist button {
-  min-width: 48px;
-  min-height: 48px;
-  border: 2px solid var(--pdp-fg);
-  border-radius: 999px;
-  background: transparent;
-  color: var(--pdp-fg);
-}
-
-.product-details__buttons__add-to-cart button:hover {
+.product-details__buy.button:hover {
   background: var(--pdp-cta-hover);
   transform: translateY(-1px);
-}
-
-.product-details__buttons__add-to-wishlist button:hover {
-  background: var(--pdp-wash);
-}
-
-.product-details__quantity .dropin-incrementer .dropin-incrementer__button-container button {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: transparent;
-  color: var(--pdp-fg);
-  cursor: pointer;
-  transition: background-color 0.2s var(--pdp-ease), transform 0.2s var(--pdp-ease);
-}
-
-.product-details__quantity .dropin-incrementer .dropin-incrementer__button-container button:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
-}
-
-.product-details__quantity .dropin-incrementer .dropin-incrementer__button-container button:hover:not(:disabled) {
-  background: var(--pdp-wash);
-}
-
-.product-details__quantity .dropin-incrementer .dropin-incrementer__button-container button:active:not(:disabled) {
-  transform: scale(0.92);
-}
-
-.product-details__quantity .dropin-incrementer .dropin-incrementer__button-container svg {
-  width: 20px;
-  height: 20px;
-}
-
-.product-details__quantity .dropin-incrementer .dropin-incrementer__button-container svg path,
-.product-details__quantity .dropin-incrementer .dropin-incrementer__button-container svg line {
-  stroke: currentcolor;
-  stroke-width: 2;
-}
-
-.product-details__add-to-cart-status {
-  position: absolute;
-  clip-path: inset(50%);
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  border: 0;
-  overflow: hidden;
-  white-space: nowrap;
 }
 
 /* description and details */
