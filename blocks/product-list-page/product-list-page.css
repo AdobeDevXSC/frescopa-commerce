@@ -81,6 +81,125 @@
     gap: var(--spacing-xxsmall);
 }
 
+/* Filter panel */
+.block.product-list-page .product-discovery-facet-list__facet-options:has(.product-discovery-facet) {
+    padding: 4px 20px 12px;
+    border: 1px solid var(--crema-2);
+    border-radius: 8px;
+    background-color: var(--crema);
+}
+
+/* stylelint-disable no-descending-specificity */
+.block.product-list-page .product-discovery-facet__header {
+    position: relative;
+    min-height: 44px;
+    padding-right: 32px;
+    color: var(--ink);
+    font-family: var(--heading-font-family);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.block.product-list-page .product-discovery-facet__header:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px var(--focus-halo);
+}
+
+.block.product-list-page .product-discovery-facet__header::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 8px;
+    width: 9px;
+    height: 9px;
+    border-right: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    transform: translateY(-70%) rotate(45deg);
+    transition: transform 0.2s;
+}
+
+.block.product-list-page .product-discovery-facet.is-collapsed .product-discovery-facet__header::after {
+    transform: translateY(-30%) rotate(-135deg);
+}
+
+.block.product-list-page .product-discovery-facet.is-collapsed > :not(.product-discovery-facet__header) {
+    display: none;
+}
+
+.block.product-list-page .search__facets :is(label, .product-discovery-facet__bucket) {
+    color: var(--ink);
+}
+
+/* Cream cards, teal prices */
+.block.product-list-page .dropin-product-item-card {
+    overflow: hidden;
+    border: 1px solid var(--crema-2);
+    border-radius: 8px;
+    background-color: var(--crema);
+    color: var(--ink);
+}
+
+.block.product-list-page .dropin-product-item-card a:any-link:not(.dropin-button) {
+    color: var(--ink);
+    font-family: var(--heading-font-family);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.block.product-list-page .dropin-product-item-card a:any-link:not(.dropin-button):hover {
+    color: var(--teal);
+    text-decoration: none;
+}
+
+.block.product-list-page .dropin-product-item-card .dropin-price {
+    color: var(--teal);
+    font-weight: 600;
+}
+
+/* Badges, outside the image link */
+.block.product-list-page .plp-image-link {
+    position: relative;
+    display: block;
+}
+
+.block.product-list-page .plp-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 1;
+    padding: 6px 14px;
+    border-radius: var(--radius-pill);
+    background: var(--amber);
+    color: var(--roast);
+    font-size: var(--body-font-size-xs);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.block.product-list-page .plp-badge--sale {
+    background: var(--ember);
+    color: var(--crema);
+}
+
+.block.product-list-page .plp-badge--out {
+    background: var(--crema-2);
+    color: var(--ink);
+}
+/* stylelint-enable no-descending-specificity */
+
+/* Grid: 2-up on mobile, 4-up on desktop */
+.block.product-list-page .product-discovery-product-list__grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+@media only screen and (width >= 1100px) {
+    .block.product-list-page .product-discovery-product-list__grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
 /* Empty State */
 
 .block.product-list-page.product-list-page--empty .search__wrapper {
