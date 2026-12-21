@@ -1,0 +1,125 @@
+.plp-ad-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  box-sizing: border-box;
+  min-height: 320px;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--crema-2);
+  color: var(--plp-ad-fg, var(--roast));
+  text-decoration: none;
+}
+
+.plp-ad-card:any-link,
+.plp-ad-card:hover {
+  color: var(--plp-ad-fg, var(--roast));
+  text-decoration: none;
+}
+
+.plp-ad-card--amber {
+  background: var(--amber);
+
+  --plp-ad-fg: var(--roast);
+}
+
+.plp-ad-card--coral {
+  background: var(--coral);
+
+  --plp-ad-fg: var(--roast);
+}
+
+.plp-ad-card--roast {
+  background: var(--roast-2);
+
+  --plp-ad-fg: var(--crema);
+}
+
+.plp-ad-card--teal {
+  background: var(--teal);
+
+  --plp-ad-fg: var(--crema);
+}
+
+.plp-ad-card > img {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s var(--ease);
+}
+
+/* text sits on a dark fade when there is a photo behind it */
+.plp-ad-card--image {
+  --plp-ad-fg: var(--crema);
+}
+
+.plp-ad-card--image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to top, oklch(20% 0.03 55deg / 85%) 0%, oklch(20% 0.03 55deg / 45%) 45%, oklch(20% 0.03 55deg / 0%) 75%);
+}
+
+.plp-ad-body {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-md);
+}
+
+.plp-ad-headline {
+  margin: 0;
+  color: inherit;
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-m);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.plp-ad-text {
+  margin: 0;
+  color: inherit;
+  font-size: var(--body-font-size-m);
+  line-height: 1.4;
+}
+
+a.plp-ad-card {
+  cursor: pointer;
+}
+
+a.plp-ad-card:hover > img {
+  transform: scale(1.04);
+}
+
+a.plp-ad-card:hover .plp-ad-headline {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+a.plp-ad-card:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--focus-halo);
+}
+
+.plp-ad-card--roast:focus-visible,
+.plp-ad-card--teal:focus-visible,
+.plp-ad-card--image:focus-visible {
+  outline-color: var(--crema);
+  box-shadow: 0 0 0 6px var(--roast);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plp-ad-card > img { transition: none; }
+
+  a.plp-ad-card:hover > img { transform: none; }
+}
