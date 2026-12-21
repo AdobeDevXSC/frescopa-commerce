@@ -13,6 +13,15 @@ function defaultStorage() {
   }
 }
 
+export const SESSION_EVENT = 'frescopa:session-change';
+
+function notifySessionChange() {
+  if (typeof window !== 'undefined' && typeof window.dispatchEvent === 'function'
+    && typeof CustomEvent === 'function') {
+    window.dispatchEvent(new CustomEvent(SESSION_EVENT));
+  }
+}
+
 export function getSession(storage = defaultStorage(), now = Date.now()) {
   if (!storage) return null;
   try {
@@ -39,6 +48,7 @@ export function setSession(
   } catch (e) {
     // storage unavailable: the visitor simply stays signed out
   }
+  notifySessionChange();
 }
 
 export function clearSession(storage = defaultStorage()) {
@@ -48,6 +58,7 @@ export function clearSession(storage = defaultStorage()) {
   } catch (e) {
     // ignore
   }
+  notifySessionChange();
 }
 
 export function priceBookFor(group) {
