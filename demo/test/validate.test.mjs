@@ -93,3 +93,77 @@ test('missing brand/category metadata rows are warnings', () => {
   assert.equal(r.ok, true);
   assert.ok(r.warnings.some((w) => /"brand" has no metadata row/.test(w.message)));
 });
+
+const configurable = () => ({
+  path: '/products/coffee',
+  data: {
+    sku: 'COF',
+    name: 'Coffee',
+    urlKey: 'coffee',
+    status: 'ENABLED',
+    category: 'Coffee',
+    options: [
+      {
+        code: 'size', label: 'Size', type: 'CONFIGURABLE', values: [{ id: '12', label: '12 oz' }, { id: '2lb', label: '2 lb' }],
+      },
+      {
+        code: 'roast', label: 'Roast', type: 'CONFIGURABLE', values: [{ id: 'dk', label: 'Dark' }],
+      },
+    ],
+    variants: [
+      {
+        sku: 'COF-12', name: 'Coffee 12', urlKey: 'coffee-12', status: 'ENABLED', optionValues: { size: '12', roast: 'dk' }, prices: [{ priceBookId: 'base', regular: 10 }],
+      },
+      {
+        sku: 'COF-2LB', name: 'Coffee 2lb', urlKey: 'coffee-2lb', status: 'ENABLED', optionValues: { size: '2lb', roast: 'dk' }, prices: [{ priceBookId: 'base', regular: 30 }],
+      },
+    ],
+  },
+});
+const withConfigurable = (fn = () => {}) => mutate((c) => {
+  c.priceBooks = c.priceBooks.length ? c.priceBooks : [];
+  const p = configurable();
+  p.data.variants.forEach((v) => v.prices.forEach((x) => { x.priceBookId = c.priceBooks[0].priceBookId; }));
+  c.metadata.push({
+    code: 'size', label: 'Size', dataType: 'TEXT', filterable: true, searchable: true, sortable: false, visibleIn: [],
+  });
+  c.metadata.push({
+    code: 'roast', label: 'Roast', dataType: 'TEXT', filterable: true, searchable: true, sortable: false, visibleIn: [],
+  });
+  c.products.push(p);
+  fn(p.data, c);
+});
+
+test('configurable product: valid without parent prices', () => {
+  const r = withConfigurable();
+  assert.deepEqual(r.errors, []);
+});
+
+test('configurable product: duplicate variant sku across the catalog', () => {
+  const r = withConfigurable((d, c) => { d.variants[0].sku = c.products[0].data.sku; });
+  assert.ok(has(r, /duplicate sku "BEAN-1"/));
+});
+
+test('configurable product: option combination used twice', () => {
+  const r = withConfigurable((d) => { d.variants[1].optionValues = { ...d.variants[0].optionValues }; });
+  assert.ok(has(r, /option combination .* already used/));
+});
+
+test('configurable product: optionValues key or value not in options', () => {
+  assert.ok(has(withConfigurable((d) => { d.variants[0].optionValues.pack = '20'; }), /key "pack" is not in options/));
+  assert.ok(has(withConfigurable((d) => { d.variants[0].optionValues.size = '9'; }), /no value "9"/));
+  assert.ok(has(withConfigurable((d) => { delete d.variants[0].optionValues.roast; }), /missing option "roast"/));
+});
+
+test('configurable product: parent prices, unpriced variant and unknown option attribute', () => {
+  const priced = withConfigurable((d, c) => { d.prices = [{ priceBookId: c.priceBooks[0].priceBookId, regular: 1 }]; });
+  assert.ok(has(priced, /cannot have prices/));
+  assert.ok(has(withConfigurable((d) => { d.variants[0].prices = []; }), /at least one price/));
+  assert.ok(has(withConfigurable((d) => { d.options[0].code = 'weight'; d.variants.forEach((v) => { v.optionValues.weight = v.optionValues.size; delete v.optionValues.size; }); }), /option "weight" has no row/));
+});
+
+test('configurable product: swatch values need a colorHex; unused values warn', () => {
+  const r = withConfigurable((d) => { d.options[0].type = 'SWATCH'; d.options[1].values.push({ id: 'lt', label: 'Light' }); });
+  assert.ok(has(r, /SWATCH.*needs a colorHex/));
+  assert.ok(r.warnings.some((w) => /value "lt" is not used/.test(w.message)));
+});

@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "KTL-TEST",
+    "name": "Test Kettle",
+    "urlKey": "test-kettle",
+    "status": "ENABLED",
+    "category": "Equipment",
+    "brand": "Test Brand",
+    "options": [
+      {
+        "code": "color",
+        "label": "Color",
+        "type": "SWATCH",
+        "values": [
+          {
+            "id": "CRM",
+            "label": "Cream",
+            "colorHex": "#F5EBDD"
+          },
+          {
+            "id": "SLT",
+            "label": "Slate",
+            "colorHex": "#4A545C"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "KTL-TEST-CRM",
+        "name": "Test Kettle Cream",
+        "urlKey": "test-kettle-cream",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "CRM"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 50
+          }
+        ],
+        "images": [
+          {
+            "url": "https://example.com/crm.jpg"
+          }
+        ]
+      },
+      {
+        "sku": "KTL-TEST-SLT",
+        "name": "Test Kettle Slate",
+        "urlKey": "test-kettle-slate",
+        "status": "ENABLED",
+        "optionValues": {
+          "color": "SLT"
+        },
+        "prices": [
+          {
+            "priceBookId": "guest",
+            "regular": 50
+          }
+        ],
+        "images": [
+          {
+            "url": "https://example.com/slt.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

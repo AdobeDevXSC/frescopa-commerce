@@ -3,7 +3,9 @@
     "Image": {
       "type": "object",
       "title": "Image",
-      "required": ["url"],
+      "required": [
+        "url"
+      ],
       "properties": {
         "url": {
           "type": "string",
@@ -17,7 +19,12 @@
         "role": {
           "type": "string",
           "title": "Role",
-          "enum": ["BASE", "SMALL", "THUMBNAIL", "SWATCH"],
+          "enum": [
+            "BASE",
+            "SMALL",
+            "THUMBNAIL",
+            "SWATCH"
+          ],
           "default": "BASE"
         }
       }
@@ -25,7 +32,10 @@
     "Price": {
       "type": "object",
       "title": "Price",
-      "required": ["priceBookId", "regular"],
+      "required": [
+        "priceBookId",
+        "regular"
+      ],
       "properties": {
         "priceBookId": {
           "type": "string",
@@ -42,7 +52,10 @@
     "Attribute": {
       "type": "object",
       "title": "Attribute",
-      "required": ["code", "value"],
+      "required": [
+        "code",
+        "value"
+      ],
       "properties": {
         "code": {
           "type": "string",
@@ -54,11 +67,153 @@
           "title": "Value"
         }
       }
+    },
+    "OptionValue": {
+      "type": "object",
+      "title": "Option value",
+      "required": [
+        "id",
+        "label"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "Value ID (used in variant optionValues and the variant reference)",
+          "pattern": "^[A-Za-z0-9_-]+$"
+        },
+        "label": {
+          "type": "string",
+          "title": "Label"
+        },
+        "colorHex": {
+          "type": "string",
+          "title": "Swatch colour (SWATCH options)",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        }
+      }
+    },
+    "Option": {
+      "type": "object",
+      "title": "Option",
+      "required": [
+        "code",
+        "label",
+        "type",
+        "values"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "Attribute code (from /commerce/settings › metadata)",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "label": {
+          "type": "string",
+          "title": "Label"
+        },
+        "type": {
+          "type": "string",
+          "title": "Type",
+          "enum": [
+            "CONFIGURABLE",
+            "SWATCH"
+          ],
+          "default": "CONFIGURABLE"
+        },
+        "values": {
+          "type": "array",
+          "title": "Values",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "$ref": "#/$defs/OptionValue"
+          }
+        }
+      }
+    },
+    "Variant": {
+      "type": "object",
+      "title": "Variant",
+      "required": [
+        "sku",
+        "name",
+        "urlKey",
+        "optionValues",
+        "status"
+      ],
+      "properties": {
+        "sku": {
+          "type": "string",
+          "title": "Variant SKU (the demo prefix is added at sync)",
+          "minLength": 2,
+          "maxLength": 40,
+          "pattern": "^[A-Za-z0-9_-]+$"
+        },
+        "name": {
+          "type": "string",
+          "title": "Variant name",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "urlKey": {
+          "type": "string",
+          "title": "URL key",
+          "minLength": 2,
+          "maxLength": 80,
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "status": {
+          "type": "string",
+          "title": "Status",
+          "enum": [
+            "ENABLED",
+            "DISABLED"
+          ],
+          "default": "ENABLED"
+        },
+        "optionValues": {
+          "type": "object",
+          "title": "Option values ({option code: value id})",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "images": {
+          "type": "array",
+          "title": "Images (defaults to the parent's)",
+          "maxItems": 10,
+          "items": {
+            "$ref": "#/$defs/Image"
+          }
+        },
+        "prices": {
+          "type": "array",
+          "title": "Prices",
+          "minItems": 1,
+          "maxItems": 10,
+          "items": {
+            "$ref": "#/$defs/Price"
+          }
+        },
+        "attributes": {
+          "type": "array",
+          "title": "Extra attributes",
+          "maxItems": 20,
+          "items": {
+            "$ref": "#/$defs/Attribute"
+          }
+        }
+      }
     }
   },
   "type": "object",
   "title": "ACO Product",
-  "required": ["sku", "name", "urlKey", "status"],
+  "required": [
+    "sku",
+    "name",
+    "urlKey",
+    "status"
+  ],
   "properties": {
     "sku": {
       "type": "string",
@@ -83,13 +238,28 @@
     "status": {
       "type": "string",
       "title": "Status",
-      "enum": ["ENABLED", "DISABLED"],
+      "enum": [
+        "ENABLED",
+        "DISABLED"
+      ],
       "default": "ENABLED"
     },
     "category": {
       "type": "string",
       "title": "Category",
-      "enum": ["Coffee Machines", "Bagged Coffee", "Coffee Pods", "Tea", "Bundles", "Accessories"]
+      "enum": [
+        "Coffee",
+        "Tea",
+        "Drinkware",
+        "Equipment",
+        "Pantry & Treats",
+        "Gifts",
+        "Coffee Machines",
+        "Bagged Coffee",
+        "Coffee Pods",
+        "Bundles",
+        "Accessories"
+      ]
     },
     "brand": {
       "type": "string",
@@ -114,27 +284,54 @@
     "visibleIn": {
       "type": "string",
       "title": "Visible in",
-      "enum": ["CATALOG_AND_SEARCH", "CATALOG", "SEARCH", "HIDDEN"],
+      "enum": [
+        "CATALOG_AND_SEARCH",
+        "CATALOG",
+        "SEARCH",
+        "HIDDEN"
+      ],
       "default": "CATALOG_AND_SEARCH"
     },
     "images": {
       "type": "array",
       "title": "Images",
       "maxItems": 10,
-      "items": { "$ref": "#/$defs/Image" }
+      "items": {
+        "$ref": "#/$defs/Image"
+      }
     },
     "prices": {
       "type": "array",
-      "title": "Prices",
+      "title": "Prices (required unless the product has variants)",
       "minItems": 1,
       "maxItems": 10,
-      "items": { "$ref": "#/$defs/Price" }
+      "items": {
+        "$ref": "#/$defs/Price"
+      }
     },
     "attributes": {
       "type": "array",
       "title": "Extra attributes",
       "maxItems": 20,
-      "items": { "$ref": "#/$defs/Attribute" }
+      "items": {
+        "$ref": "#/$defs/Attribute"
+      }
+    },
+    "options": {
+      "type": "array",
+      "title": "Options (configurable products)",
+      "maxItems": 5,
+      "items": {
+        "$ref": "#/$defs/Option"
+      }
+    },
+    "variants": {
+      "type": "array",
+      "title": "Variants (configurable products; prices go on the variants)",
+      "maxItems": 100,
+      "items": {
+        "$ref": "#/$defs/Variant"
+      }
     }
   }
 }

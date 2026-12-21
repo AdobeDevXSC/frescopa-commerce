@@ -1,0 +1,164 @@
+{
+  ":version": 3,
+  ":names": [
+    "settings",
+    "price-books",
+    "metadata",
+    "shoppers"
+  ],
+  ":type": "multi-sheet",
+  "settings": {
+    "total": 7,
+    "limit": 7,
+    "offset": 0,
+    "data": [
+      {
+        "key": "locale",
+        "value": "en-US"
+      },
+      {
+        "key": "skuPrefix",
+        "value": "T-"
+      },
+      {
+        "key": "catalogViewId",
+        "value": "view-123"
+      },
+      {
+        "key": "defaultPriceBookId",
+        "value": "guest"
+      },
+      {
+        "key": "customer",
+        "value": "Fréscopa (template)"
+      },
+      {
+        "key": "label",
+        "value": "Fréscopa ACO demo"
+      },
+      {
+        "key": "demoId",
+        "value": ""
+      }
+    ]
+  },
+  "price-books": {
+    "total": 2,
+    "limit": 2,
+    "offset": 0,
+    "data": [
+      {
+        "priceBookId": "guest",
+        "name": "Guest",
+        "currency": "USD",
+        "shopperGroup": "guest",
+        "derivedFrom": "",
+        "adjustPercent": ""
+      },
+      {
+        "priceBookId": "member",
+        "name": "MyBarista Members",
+        "currency": "USD",
+        "shopperGroup": "member",
+        "derivedFrom": "guest",
+        "adjustPercent": "-15"
+      }
+    ]
+  },
+  "metadata": {
+    "total": 8,
+    "limit": 8,
+    "offset": 0,
+    "data": [
+      {
+        "code": "brand",
+        "label": "Brand",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "category",
+        "label": "Category",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "true",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "collection",
+        "label": "Collection",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "size",
+        "label": "Size",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "grind",
+        "label": "Grind",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "pack",
+        "label": "Pack",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "color",
+        "label": "Color",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "badge",
+        "label": "Badge",
+        "dataType": "TEXT",
+        "filterable": "false",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      }
+    ]
+  },
+  "shoppers": {
+    "total": 2,
+    "limit": 2,
+    "offset": 0,
+    "data": [
+      {
+        "email": "member@example.com",
+        "name": "Morgan Member",
+        "group": "member"
+      },
+      {
+        "email": "buyer@example.com",
+        "name": "Blake Buyer",
+        "group": "business"
+      }
+    ]
+  }
+}

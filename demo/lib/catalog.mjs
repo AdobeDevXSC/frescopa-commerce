@@ -10,6 +10,19 @@ export const PRODUCTS_FOLDER = 'products';
 export const SETTINGS_PATH = 'commerce/settings.json';
 export const SCHEMA_NAME = 'aco-product';
 
+// DA's HTML round trip turns numeric-looking strings ("12") into numbers; option ids are always strings.
+export function normalizeProduct(data) {
+  if (!data?.options && !data?.variants) return data;
+  return {
+    ...data,
+    options: data.options?.map((o) => ({ ...o, values: o.values?.map((v) => ({ ...v, id: String(v.id) })) })),
+    variants: data.variants?.map((v) => ({
+      ...v,
+      optionValues: Object.fromEntries(Object.entries(v.optionValues || {}).map(([k, id]) => [k, String(id)])),
+    })),
+  };
+}
+
 export function loadLocalCatalog(dir = SEED_DIR) {
   const sheet = JSON.parse(readFileSync(path.join(dir, 'settings.json'), 'utf8'));
   const productDir = path.join(dir, 'products');
@@ -34,7 +47,7 @@ export async function loadDaCatalog() {
     if (error || json?.metadata?.schemaName !== SCHEMA_NAME) {
       skipped.push(rel);
     } else {
-      products.push({ path: `/${rel.replace(/\.html$/, '')}`, data: json.data || {} });
+      products.push({ path: `/${rel.replace(/\.html$/, '')}`, data: normalizeProduct(json.data || {}) });
     }
   }
   return {
@@ -42,4 +55,4 @@ export async function loadDaCatalog() {
   };
 }
 
-export const loadCatalog = ({ source = 'da' } = {}) => (source === 'local' ? loadLocalCatalog() : loadDaCatalog());
+export const loadCatalog = ({ source = 'da', dir } = {}) => (source === 'local' ? loadLocalCatalog(dir) : loadDaCatalog());

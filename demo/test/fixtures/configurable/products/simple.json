@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "schemaName": "aco-product"
+  },
+  "data": {
+    "sku": "SIM-TEST",
+    "name": "Test Simple",
+    "urlKey": "test-simple",
+    "status": "ENABLED",
+    "category": "Tea",
+    "prices": [
+      {
+        "priceBookId": "guest",
+        "regular": 5
+      }
+    ]
+  }
+}
