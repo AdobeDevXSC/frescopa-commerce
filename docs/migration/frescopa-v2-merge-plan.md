@@ -285,7 +285,7 @@ Paste these into every WP prompt.
 - **Goal:** host the 72 distinct images at stable HTTPS URLs that `tryRenderAemAssetsImage()` can render.
 - **Steps:**
   1. Dedupe by `source_image_filename` (72 files).
-  2. Preferred route: upload to AEM Assets environment `p149891-e1546481`, folder `/content/dam/frescopa/products/2026/`. Use `@adobe/aem-upload` or the direct binary upload API, then approve and publish for Dynamic Media OpenAPI delivery.
+  2. Preferred route: upload to AEM Assets environment `p127526-e1367718` (user-directed; replaces `p149891-e1546481`), folder `/content/dam/frescopa/products/2026/`. Use `@adobe/aem-upload` or the direct binary upload API, then approve and publish for Dynamic Media OpenAPI delivery.
   3. Record `image_file → delivery URL (urn:aaid:aem:…)` in `demo/seed/catalog/image-urls.json`.
   4. **Fallback (needs coordinator approval):** WebP-optimise to ≤ 1200 px and host on the EDS media bus via DA. Note that `tryRenderAemAssetsImage` won't optimise non-AEM URLs.
 - **Acceptance:** 72 entries, each URL returns HTTP 200 with an image content type, and labels come from `image_subject`. No credentials are committed.
