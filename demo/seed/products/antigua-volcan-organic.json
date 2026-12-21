@@ -11,7 +11,6 @@
     "brand": "Frescopa",
     "shortDescription": "An organic Guatemalan with cocoa, orange zest, and warm spice.",
     "description": "Grown in the shadow of three volcanoes in Antigua, Guatemala, this organic and fair trade coffee carries the mineral richness of the soil. The cup has cocoa and orange zest up front and a warm spice finish. Tasting notes include cocoa, orange zest, and warm spice, carried by a medium body and medium acidity.\n\nWe buy from a cooperative that pays above the fair trade minimum and shares its harvest data with us. The medium roast keeps the volcanic sweetness and gives a clean, rounded body. It brews well in a drip machine, a pour-over, or a French press, and it holds up with milk. For the freshest cup, keep the bag closed tightly and use it within three weeks of opening.",
-    "featured": true,
     "images": [
       {
         "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:572ecb48-4bea-42de-86d8-37b645533112",
@@ -81,7 +80,7 @@
       },
       {
         "code": "is_featured",
-        "value": "true"
+        "value": "false"
       },
       {
         "code": "is_new",
@@ -157,7 +156,7 @@
           },
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
@@ -288,7 +287,7 @@
           },
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
@@ -364,7 +363,7 @@
               },
               {
                 "code": "is_featured",
-                "value": "true"
+                "value": "false"
               },
               {
                 "code": "is_new",
@@ -465,7 +464,7 @@
           },
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
@@ -541,7 +540,7 @@
               },
               {
                 "code": "is_featured",
-                "value": "true"
+                "value": "false"
               },
               {
                 "code": "is_new",
@@ -642,7 +641,7 @@
           },
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
@@ -718,7 +717,7 @@
               },
               {
                 "code": "is_featured",
-                "value": "true"
+                "value": "false"
               },
               {
                 "code": "is_new",
@@ -819,7 +818,7 @@
           },
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
@@ -895,7 +894,7 @@
               },
               {
                 "code": "is_featured",
-                "value": "true"
+                "value": "false"
               },
               {
                 "code": "is_new",
@@ -996,7 +995,7 @@
           },
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
@@ -1072,7 +1071,7 @@
               },
               {
                 "code": "is_featured",
-                "value": "true"
+                "value": "false"
               },
               {
                 "code": "is_new",
@@ -1173,7 +1172,7 @@
           },
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
@@ -1249,7 +1248,7 @@
               },
               {
                 "code": "is_featured",
-                "value": "true"
+                "value": "false"
               },
               {
                 "code": "is_new",

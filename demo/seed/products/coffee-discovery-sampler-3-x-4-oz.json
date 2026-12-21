@@ -11,7 +11,6 @@
     "brand": "Frescopa",
     "shortDescription": "Three 4 oz bags of our best-loved coffees in a gift box.",
     "description": "The Coffee Discovery Sampler holds three four-ounce bags of our most loved coffees: Casa Dorada, Alba Morning Blend, and Noche Buena Dark Roast. It is the easiest way to find your favorite roast. This set is sized to fit a standard mailer, so it ships quickly and arrives in good shape.\n\nEach bag is packed fresh and comes with a tasting card that describes the coffee and suggests how to brew it. The set ships in a gift box and is ready to give. Everything is packed by hand and shipped in recyclable materials, and gift messages are free at checkout.",
-    "featured": true,
     "images": [
       {
         "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a16927e7-e4ce-468d-8d7c-006a16951558",
@@ -32,7 +31,7 @@
       },
       {
         "code": "is_featured",
-        "value": "true"
+        "value": "false"
       },
       {
         "code": "is_new",
@@ -57,7 +56,7 @@
         "attributes": [
           {
             "code": "is_featured",
-            "value": "true"
+            "value": "false"
           },
           {
             "code": "is_new",
