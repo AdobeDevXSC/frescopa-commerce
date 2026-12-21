@@ -3,6 +3,8 @@ import { getProductSku, fetchIndex } from '../../scripts/commerce.js';
 import { loadFragment } from '../fragment/fragment.js';
 
 function parseList(value) {
+  // The index serves multi-value properties as arrays; older output was a JSON string
+  if (Array.isArray(value)) return value;
   try {
     const list = JSON.parse(value);
     return Array.isArray(list) ? list : [];
