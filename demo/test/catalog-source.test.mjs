@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  buildRows, findParent, parseCsv, parseSuffix, slugify, toCsv,
+  applyOverrides, buildRows, findParent, parseCsv, parseSuffix, slugify, toCsv,
 } from '../bin/build-catalog-source.mjs';
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '../seed/catalog');
@@ -42,4 +42,16 @@ test('buildRows: manifest yields 150 rows, 23/90/37, no B2B, parents exist', () 
   const skus = new Set(rows.map((r) => r.sku));
   rows.filter((r) => r.type === 'variant').forEach((r) => assert.ok(skus.has(r.parent_sku), r.sku));
   assert.equal(rows.find((r) => r.sku === 'FRE-RSV-EG').collection, 'Reserve');
+});
+
+test('applyOverrides fills blanks only and the committed CSV has prices and notes', () => {
+  const out = applyOverrides([{ sku: 'A', guest_price: '', description: 'keep' }], [{
+    sku: 'A', guest_price: '9.00', description: 'x', notes: 'placeholder',
+  }]);
+  assert.deepEqual(out[0], {
+    sku: 'A', guest_price: '9.00', description: 'keep', notes: 'placeholder',
+  });
+  const rows = parseCsv(fs.readFileSync(path.join(dir, 'catalog-source.csv'), 'utf8'));
+  assert.equal(rows.filter((r) => r.type !== 'configurable' && !r.guest_price).length, 2);
+  assert.ok(rows.every((r) => r.notes === 'from-v2' || r.notes === 'placeholder'));
 });

@@ -11,8 +11,23 @@ export const COLUMNS = [
   'sku', 'parent_sku', 'type', 'name', 'brand', 'family', 'category', 'collection',
   'size', 'grind', 'pack', 'color', 'color_hex', 'option_label', 'url_key',
   'image_file', 'image_subject',
-  'guest_price', 'short_description', 'description', 'featured', 'badge',
+  'guest_price', 'short_description', 'description', 'featured', 'badge', 'notes',
 ];
+
+// Fillable fields supplied by catalog-overrides.csv (built by build-catalog-overrides.mjs).
+export const OVERRIDE_FIELDS = ['guest_price', 'short_description', 'description', 'notes'];
+
+// Fills blank fields from overrides keyed by SKU; never replaces a value that is already set.
+export function applyOverrides(rows, overrides) {
+  const bySku = new Map(overrides.map((o) => [o.sku, o]));
+  return rows.map((r) => {
+    const o = bySku.get(r.sku);
+    if (!o) return r;
+    const out = { ...r };
+    OVERRIDE_FIELDS.forEach((f) => { if (!out[f] && o[f]) out[f] = o[f]; });
+    return out;
+  });
+}
 
 export const BRANDS = {
   FRE: 'Frescopa',
@@ -169,7 +184,9 @@ export function buildRows(manifest) {
 
 function main() {
   const manifest = parseCsv(fs.readFileSync(path.join(CATALOG_DIR, 'sku_image_manifest.csv'), 'utf8'));
-  const rows = buildRows(manifest);
+  const overridesPath = path.join(CATALOG_DIR, 'catalog-overrides.csv');
+  const overrides = fs.existsSync(overridesPath) ? parseCsv(fs.readFileSync(overridesPath, 'utf8')) : [];
+  const rows = applyOverrides(buildRows(manifest), overrides);
   fs.writeFileSync(path.join(CATALOG_DIR, 'catalog-source.csv'), toCsv(rows));
   const count = (t) => rows.filter((r) => r.type === t).length;
   console.log(`catalog-source.csv: ${rows.length} rows (${count('configurable')} configurable, ${count('variant')} variant, ${count('simple')} simple)`);
