@@ -18,6 +18,59 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Tumbler"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Vaso térmico aislado Cascade de 20 oz",
+        "shortDescription": "Un vaso térmico de 20 oz aislado al vacío, en tres colores mate.",
+        "description": "El vaso Cascade es de acero inoxidable de doble pared, con un sellado al vacío que mantiene las bebidas calientes durante seis horas y frías durante doce. Un acabado de pintura en polvo da un tacto mate y firme en tres colores. Especificaciones: construcción de acero inoxidable, capacidad de 20 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nLa tapa a presión sella contra salpicaduras y cabe en la mayoría de los portavasos de auto. Es apto para lavavajillas, y el interior de acero inoxidable nunca conserva el sabor de la bebida anterior. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+        "category": "Vajilla y vasos",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Vaso térmico"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "color",
@@ -57,6 +110,65 @@
             "regular": 28
           }
         ],
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Tumbler"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Vaso térmico aislado Cascade de 20 oz, Negro",
+            "shortDescription": "Un vaso térmico de 20 oz aislado al vacío, en tres colores mate.",
+            "description": "El vaso Cascade es de acero inoxidable de doble pared, con un sellado al vacío que mantiene las bebidas calientes durante seis horas y frías durante doce. Un acabado de pintura en polvo da un tacto mate y firme en tres colores. Especificaciones: construcción de acero inoxidable, capacidad de 20 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nLa tapa a presión sella contra salpicaduras y cabe en la mayoría de los portavasos de auto. Es apto para lavavajillas, y el interior de acero inoxidable nunca conserva el sabor de la bebida anterior. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+            "category": "Vajilla y vasos",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Vaso térmico"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Negro"
+              }
+            ]
+          }
+        ],
         "images": [
           {
             "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ed661734-bd07-4a8e-bd8d-9a3b215305cc",
@@ -84,6 +196,65 @@
             "regular": 28
           }
         ],
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Tumbler"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Vaso térmico aislado Cascade de 20 oz, Bosque",
+            "shortDescription": "Un vaso térmico de 20 oz aislado al vacío, en tres colores mate.",
+            "description": "El vaso Cascade es de acero inoxidable de doble pared, con un sellado al vacío que mantiene las bebidas calientes durante seis horas y frías durante doce. Un acabado de pintura en polvo da un tacto mate y firme en tres colores. Especificaciones: construcción de acero inoxidable, capacidad de 20 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nLa tapa a presión sella contra salpicaduras y cabe en la mayoría de los portavasos de auto. Es apto para lavavajillas, y el interior de acero inoxidable nunca conserva el sabor de la bebida anterior. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+            "category": "Vajilla y vasos",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Vaso térmico"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Bosque"
+              }
+            ]
+          }
+        ],
         "images": [
           {
             "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ca2629df-3b0f-4aa9-a48b-e48c91f33907",
@@ -109,6 +280,65 @@
           {
             "priceBookId": "guest",
             "regular": 28
+          }
+        ],
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Tumbler"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Vaso térmico aislado Cascade de 20 oz, Arena",
+            "shortDescription": "Un vaso térmico de 20 oz aislado al vacío, en tres colores mate.",
+            "description": "El vaso Cascade es de acero inoxidable de doble pared, con un sellado al vacío que mantiene las bebidas calientes durante seis horas y frías durante doce. Un acabado de pintura en polvo da un tacto mate y firme en tres colores. Especificaciones: construcción de acero inoxidable, capacidad de 20 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nLa tapa a presión sella contra salpicaduras y cabe en la mayoría de los portavasos de auto. Es apto para lavavajillas, y el interior de acero inoxidable nunca conserva el sabor de la bebida anterior. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+            "category": "Vajilla y vasos",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Vaso térmico"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Arena"
+              }
+            ]
           }
         ],
         "images": [

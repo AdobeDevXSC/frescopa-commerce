@@ -14,6 +14,7 @@ import { parseCsv, slugify } from './build-catalog-source.mjs';
 
 const CATALOG_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '../seed/catalog');
 const DEFAULT_OUT = path.join(CATALOG_DIR, '../products');
+const MASTER_FILE = path.join(CATALOG_DIR, 'products-master.csv');
 const PLACEHOLDER_BASE = 'https://assets.frescopa.example/frescopa/';
 const PRICE_BOOK = 'guest';
 
@@ -25,7 +26,73 @@ const OPTIONS = [
 ];
 const ATTRIBUTE_CODES = ['collection', 'size', 'grind', 'pack', 'badge'];
 
+// Master columns sent as ACO attributes; a pipe-delimited cell becomes a multi-value attribute.
+export const MASTER_ATTRIBUTES = [
+  'roast_level', 'origin_country', 'origin_region', 'flavor_notes', 'flavor_profile', 'coffee_type', 'process',
+  'certifications', 'brew_method', 'caffeine_level', 'tea_type', 'equipment_type',
+  'is_featured', 'is_new', 'is_best_seller', 'on_sale',
+];
+// Master column holding the label of each variant option in the other locales.
+const OPTION_LABEL_COLUMN = {
+  size: 'size_label', pack: 'size_label', grind: 'grind', color: 'color',
+};
+const BASE_LOCALE = 'en_US';
+
 const optionId = (label) => slugify(label);
+
+const toAttribute = (code, cell) => {
+  const values = String(cell).split('|').map((v) => v.trim()).filter(Boolean);
+  if (!values.length) return null;
+  return values.length > 1 ? { code, values } : { code, value: values[0] };
+};
+
+// Indexes the master rows: Map(locale -> Map(sku -> row)).
+export function indexMaster(rows = []) {
+  const out = new Map();
+  rows.forEach((r) => {
+    if (!out.has(r.locale)) out.set(r.locale, new Map());
+    out.get(r.locale).set(r.sku, r);
+  });
+  return out;
+}
+
+const masterAttributes = (m) => (m ? MASTER_ATTRIBUTES.map((c) => toAttribute(c, m[c])).filter(Boolean) : []);
+
+const salePriceOf = (m) => {
+  const sale = parsePrice(m?.price_sale);
+  if (sale === null) return {};
+  return {
+    salePrice: sale,
+    ...(m.sale_start ? { saleStart: m.sale_start } : {}),
+    ...(m.sale_end ? { saleEnd: m.sale_end } : {}),
+    ...(m.discount_pct ? { discountPct: Number(m.discount_pct) } : {}),
+  };
+};
+
+// Localization documents (one per non-base locale) for a master SKU; undefined when the SKU has none.
+function localizationsOf(master, sku, { optionCodes = [], variant = false } = {}) {
+  const out = [...master]
+    .filter(([locale, bySku]) => locale !== BASE_LOCALE && bySku.has(sku))
+    .map(([locale, bySku]) => {
+      const m = bySku.get(sku);
+      const badge = toAttribute('badge', m.badge);
+      const attrs = [...masterAttributes(m), ...(badge ? [badge] : [])];
+      const loc = {
+        locale: locale.replace('_', '-'),
+        name: m.name,
+        ...(m.short_description ? { shortDescription: m.short_description } : {}),
+        ...(m.description ? { description: m.description } : {}),
+        ...(m.product_family ? { category: m.product_family } : {}),
+        ...(attrs.length ? { attributes: attrs } : {}),
+      };
+      if (variant) {
+        const optionLabels = optionCodes.map((code) => ({ code, label: m[OPTION_LABEL_COLUMN[code]] })).filter((o) => o.label);
+        if (optionLabels.length) loc.optionLabels = optionLabels;
+      }
+      return loc;
+    });
+  return out.length ? out : undefined;
+}
 
 // image-urls.json maps image_file to a URL string or to { url }.
 export function loadImageUrls(file) {
@@ -53,12 +120,16 @@ function makeImageResolver({ imageUrls, placeholderImages, missing }) {
   };
 }
 
-function attributesOf(row) {
-  return ATTRIBUTE_CODES.filter((code) => row[code]).map((code) => ({ code, value: row[code] }));
+function attributesOf(row, m) {
+  return [...ATTRIBUTE_CODES.filter((code) => row[code]).map((code) => ({ code, value: row[code] })), ...masterAttributes(m)];
 }
 
 // Builds the product documents; returns { products: [{ file, doc }], missingPrices, missingImages }.
-export function buildProducts(rows, { imageUrls = {}, placeholderImages = false, allowMissingPrices = false } = {}) {
+export function buildProducts(rows, {
+  imageUrls = {}, placeholderImages = false, allowMissingPrices = false, master: masterRows = [],
+} = {}) {
+  const master = indexMaster(masterRows);
+  const baseOf = (sku) => master.get(BASE_LOCALE)?.get(sku);
   const missingImages = new Set();
   const missingPrices = [];
   const image = makeImageResolver({ imageUrls, placeholderImages, missing: missingImages });
@@ -66,7 +137,7 @@ export function buildProducts(rows, { imageUrls = {}, placeholderImages = false,
   const price = (row) => {
     const value = parsePrice(row.guest_price);
     if (value === null) missingPrices.push(row.sku);
-    return [{ priceBookId: PRICE_BOOK, regular: value ?? 0 }];
+    return [{ priceBookId: PRICE_BOOK, regular: value ?? 0, ...salePriceOf(baseOf(row.sku)) }];
   };
 
   const bySku = new Map(rows.map((r) => [r.sku, r]));
@@ -90,13 +161,17 @@ export function buildProducts(rows, { imageUrls = {}, placeholderImages = false,
 
     if (row.type === 'simple') {
       data.prices = price(row);
-      const attrs = attributesOf(row);
+      const attrs = attributesOf(row, baseOf(row.sku));
       if (attrs.length) data.attributes = attrs;
+      const locs = localizationsOf(master, row.sku);
+      if (locs) data.localizations = locs;
     } else {
       const children = rows.filter((r) => r.parent_sku === row.sku);
       if (!children.length) throw new Error(`Configurable ${row.sku} has no variants`);
-      const attrs = attributesOf({ collection: row.collection, badge: row.badge });
+      const attrs = attributesOf({ collection: row.collection, badge: row.badge }, baseOf(row.sku));
       if (attrs.length) data.attributes = attrs;
+      const locs = localizationsOf(master, row.sku);
+      if (locs) data.localizations = locs;
 
       data.options = OPTIONS.filter((o) => children.some((c) => c[o.code])).map((o) => {
         const values = [];
@@ -118,8 +193,10 @@ export function buildProducts(rows, { imageUrls = {}, placeholderImages = false,
           optionValues: Object.fromEntries(OPTIONS.filter((o) => c[o.code]).map((o) => [o.code, optionId(c[o.code])])),
           prices: price(c),
         };
-        const vAttrs = attributesOf({ collection: c.collection || row.collection, badge: c.badge });
+        const vAttrs = attributesOf({ collection: c.collection || row.collection, badge: c.badge }, baseOf(c.sku));
         if (vAttrs.length) variant.attributes = vAttrs;
+        const vLocs = localizationsOf(master, c.sku, { optionCodes: Object.keys(variant.optionValues), variant: true });
+        if (vLocs) variant.localizations = vLocs;
         // Colour variants have their own picture; size and grind variants inherit the parent's.
         if (c.color && c.image_file !== row.image_file) {
           const own = image(c);
@@ -151,6 +228,7 @@ function main() {
   try {
     result = buildProducts(rows, {
       imageUrls,
+      master: fs.existsSync(MASTER_FILE) ? parseCsv(fs.readFileSync(MASTER_FILE, 'utf8')) : [],
       placeholderImages: !!args['placeholder-images'],
       allowMissingPrices: !!args['allow-missing-prices'],
     });

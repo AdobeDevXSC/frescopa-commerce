@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 36
       }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Cup"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Taza y plato para espresso, set de 4",
+        "shortDescription": "Cuatro tazas de porcelana para espresso con sus platos.",
+        "description": "Este set de cuatro tazas de porcelana para espresso incluye platos a juego, en un blanco clásico con un fino borde verde. Las paredes gruesas conservan el calor para que cada shot se mantenga tibio mientras lo saboreas. Especificaciones: construcción de porcelana, capacidad de 3 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nCada taza tiene capacidad para tres onzas, el tamaño justo para un espresso solo o un macchiato. Son aptas para lavavajillas y microondas y llegan en una caja de regalo protectora. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo.",
+        "category": "Vajilla y vasos",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Taza"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

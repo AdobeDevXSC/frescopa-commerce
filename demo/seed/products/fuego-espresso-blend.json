@@ -11,11 +11,173 @@
     "brand": "Frescopa",
     "shortDescription": "A rich espresso blend with dark cocoa, toasted sugar, and orange peel.",
     "description": "Fuego is our espresso blend, built around Brazilian sweetness, Colombian balance, and a measure of Indonesian body. It pulls a thick, golden crema with dark cocoa and toasted sugar and finishes with a bright orange peel note. The flavor leads with dark cocoa, followed by toasted sugar and a finish of orange peel. It has a full body and medium acidity.\n\nWe roast it to a dark medium so it works in a machine, a moka pot, or an AeroPress. It cuts through milk in a latte and still tastes sweet on its own as a straight shot. Dial it in as a double shot for a rich, syrupy extraction, or brew it in a moka pot. Store it airtight at room temperature and avoid the fridge, since moisture dulls the flavor.",
+    "featured": true,
     "images": [
       {
         "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:02203937-8719-4062-b17c-b9d9da56527d",
         "label": "12 oz stand-up pouch, warm off-white matte pouch with a forest green label, label reads Frescopa and Fuego Espresso Blend, deep brown roast band",
         "role": "BASE"
+      }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Dark"
+      },
+      {
+        "code": "origin_country",
+        "values": [
+          "Brazil",
+          "Colombia",
+          "Indonesia"
+        ]
+      },
+      {
+        "code": "origin_region",
+        "values": [
+          "Latin America",
+          "Asia Pacific"
+        ]
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "dark cocoa",
+          "toasted sugar",
+          "orange peel"
+        ]
+      },
+      {
+        "code": "flavor_profile",
+        "value": "Chocolate + Nut"
+      },
+      {
+        "code": "coffee_type",
+        "value": "Espresso blend"
+      },
+      {
+        "code": "process",
+        "value": "Washed"
+      },
+      {
+        "code": "certifications",
+        "value": "Direct trade"
+      },
+      {
+        "code": "brew_method",
+        "values": [
+          "Espresso",
+          "Moka pot"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "true"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "true"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Mezcla para Espresso Fuego",
+        "shortDescription": "Una mezcla rica para espresso con cacao oscuro, azúcar tostada y cáscara de naranja.",
+        "description": "Fuego es nuestra mezcla para espresso, construida sobre el dulzor brasileño, el equilibrio colombiano y una medida de cuerpo indonesio. Extrae una crema espesa y dorada con cacao oscuro y azúcar tostada, y termina con una brillante nota de cáscara de naranja. El sabor comienza con cacao oscuro, sigue con azúcar tostada y cierra con cáscara de naranja. Tiene cuerpo completo y acidez media.\n\nLa tostamos a un oscuro medio para que funcione en máquina, en cafetera moka o en AeroPress. Atraviesa la leche en un latte y sigue sabiendo dulce sola, como shot sencillo. Prepáralo como doble shot para una extracción espesa y sedosa, o en una cafetera moka. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Oscuro"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brasil",
+              "Colombia",
+              "Indonesia"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "América Latina",
+              "Asia-Pacífico"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cacao oscuro",
+              "azúcar tostada",
+              "cáscara de naranja"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nuez"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Mezcla para espresso"
+          },
+          {
+            "code": "process",
+            "value": "Lavado"
+          },
+          {
+            "code": "certifications",
+            "value": "Comercio directo"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Espresso",
+              "Cafetera moka"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
       }
     ],
     "options": [
@@ -65,6 +227,177 @@
             "priceBookId": "guest",
             "regular": 16.5
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Best seller"
+          },
+          {
+            "code": "roast_level",
+            "value": "Dark"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Colombia",
+              "Indonesia"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Asia Pacific"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "dark cocoa",
+              "toasted sugar",
+              "orange peel"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Espresso blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Espresso",
+              "Moka pot"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla para Espresso Fuego, 12 oz, Grano entero",
+            "shortDescription": "Una mezcla rica para espresso con cacao oscuro, azúcar tostada y cáscara de naranja.",
+            "description": "Fuego es nuestra mezcla para espresso, construida sobre el dulzor brasileño, el equilibrio colombiano y una medida de cuerpo indonesio. Extrae una crema espesa y dorada con cacao oscuro y azúcar tostada, y termina con una brillante nota de cáscara de naranja. El sabor comienza con cacao oscuro, sigue con azúcar tostada y cierra con cáscara de naranja. Tiene cuerpo completo y acidez media.\n\nLa tostamos a un oscuro medio para que funcione en máquina, en cafetera moka o en AeroPress. Atraviesa la leche en un latte y sigue sabiendo dulce sola, como shot sencillo. Prepáralo como doble shot para una extracción espesa y sedosa, o en una cafetera moka. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Oscuro"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Colombia",
+                  "Indonesia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "Asia-Pacífico"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cacao oscuro",
+                  "azúcar tostada",
+                  "cáscara de naranja"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla para espresso"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Espresso",
+                  "Cafetera moka"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "true"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Más vendido"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
+          }
         ]
       },
       {
@@ -80,6 +413,177 @@
           {
             "priceBookId": "guest",
             "regular": 16.5
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Best seller"
+          },
+          {
+            "code": "roast_level",
+            "value": "Dark"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Colombia",
+              "Indonesia"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Asia Pacific"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "dark cocoa",
+              "toasted sugar",
+              "orange peel"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Espresso blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Espresso",
+              "Moka pot"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla para Espresso Fuego, 12 oz, Espresso",
+            "shortDescription": "Una mezcla rica para espresso con cacao oscuro, azúcar tostada y cáscara de naranja.",
+            "description": "Fuego es nuestra mezcla para espresso, construida sobre el dulzor brasileño, el equilibrio colombiano y una medida de cuerpo indonesio. Extrae una crema espesa y dorada con cacao oscuro y azúcar tostada, y termina con una brillante nota de cáscara de naranja. El sabor comienza con cacao oscuro, sigue con azúcar tostada y cierra con cáscara de naranja. Tiene cuerpo completo y acidez media.\n\nLa tostamos a un oscuro medio para que funcione en máquina, en cafetera moka o en AeroPress. Atraviesa la leche en un latte y sigue sabiendo dulce sola, como shot sencillo. Prepáralo como doble shot para una extracción espesa y sedosa, o en una cafetera moka. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Oscuro"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Colombia",
+                  "Indonesia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "Asia-Pacífico"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cacao oscuro",
+                  "azúcar tostada",
+                  "cáscara de naranja"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla para espresso"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Espresso",
+                  "Cafetera moka"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "true"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Más vendido"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Espresso"
+              }
+            ]
           }
         ]
       },
@@ -97,6 +601,177 @@
             "priceBookId": "guest",
             "regular": 38
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Best seller"
+          },
+          {
+            "code": "roast_level",
+            "value": "Dark"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Colombia",
+              "Indonesia"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Asia Pacific"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "dark cocoa",
+              "toasted sugar",
+              "orange peel"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Espresso blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Espresso",
+              "Moka pot"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla para Espresso Fuego, 2 lb, Grano entero",
+            "shortDescription": "Una mezcla rica para espresso con cacao oscuro, azúcar tostada y cáscara de naranja.",
+            "description": "Fuego es nuestra mezcla para espresso, construida sobre el dulzor brasileño, el equilibrio colombiano y una medida de cuerpo indonesio. Extrae una crema espesa y dorada con cacao oscuro y azúcar tostada, y termina con una brillante nota de cáscara de naranja. El sabor comienza con cacao oscuro, sigue con azúcar tostada y cierra con cáscara de naranja. Tiene cuerpo completo y acidez media.\n\nLa tostamos a un oscuro medio para que funcione en máquina, en cafetera moka o en AeroPress. Atraviesa la leche en un latte y sigue sabiendo dulce sola, como shot sencillo. Prepáralo como doble shot para una extracción espesa y sedosa, o en una cafetera moka. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Oscuro"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Colombia",
+                  "Indonesia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "Asia-Pacífico"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cacao oscuro",
+                  "azúcar tostada",
+                  "cáscara de naranja"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla para espresso"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Espresso",
+                  "Cafetera moka"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "true"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Más vendido"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
+          }
         ]
       },
       {
@@ -112,6 +787,177 @@
           {
             "priceBookId": "guest",
             "regular": 38
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Best seller"
+          },
+          {
+            "code": "roast_level",
+            "value": "Dark"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Brazil",
+              "Colombia",
+              "Indonesia"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Asia Pacific"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "dark cocoa",
+              "toasted sugar",
+              "orange peel"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Espresso blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Espresso",
+              "Moka pot"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla para Espresso Fuego, 2 lb, Espresso",
+            "shortDescription": "Una mezcla rica para espresso con cacao oscuro, azúcar tostada y cáscara de naranja.",
+            "description": "Fuego es nuestra mezcla para espresso, construida sobre el dulzor brasileño, el equilibrio colombiano y una medida de cuerpo indonesio. Extrae una crema espesa y dorada con cacao oscuro y azúcar tostada, y termina con una brillante nota de cáscara de naranja. El sabor comienza con cacao oscuro, sigue con azúcar tostada y cierra con cáscara de naranja. Tiene cuerpo completo y acidez media.\n\nLa tostamos a un oscuro medio para que funcione en máquina, en cafetera moka o en AeroPress. Atraviesa la leche en un latte y sigue sabiendo dulce sola, como shot sencillo. Prepáralo como doble shot para una extracción espesa y sedosa, o en una cafetera moka. Consérvalo hermético a temperatura ambiente y evita el refrigerador, porque la humedad apaga el sabor.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Oscuro"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Brasil",
+                  "Colombia",
+                  "Indonesia"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "Asia-Pacífico"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cacao oscuro",
+                  "azúcar tostada",
+                  "cáscara de naranja"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla para espresso"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Espresso",
+                  "Cafetera moka"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "true"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Más vendido"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Espresso"
+              }
+            ]
           }
         ]
       }

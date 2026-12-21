@@ -18,6 +18,169 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Medium"
+      },
+      {
+        "code": "origin_country",
+        "values": [
+          "Colombia",
+          "Ethiopia",
+          "Guatemala"
+        ]
+      },
+      {
+        "code": "origin_region",
+        "values": [
+          "Latin America",
+          "Africa"
+        ]
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "cranberry",
+          "baking spice",
+          "milk chocolate"
+        ]
+      },
+      {
+        "code": "flavor_profile",
+        "value": "Fruit + Floral"
+      },
+      {
+        "code": "coffee_type",
+        "value": "Seasonal blend"
+      },
+      {
+        "code": "process",
+        "value": "Washed"
+      },
+      {
+        "code": "certifications",
+        "value": "Direct trade"
+      },
+      {
+        "code": "brew_method",
+        "values": [
+          "Drip",
+          "Pour-over",
+          "French press"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "true"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Mezcla de Fiestas Celebración",
+        "shortDescription": "Una mezcla festiva con arándano rojo, especias de repostería y chocolate con leche.",
+        "description": "Celebración es nuestra mezcla de fiestas, con capas de la fruta y las especias de la temporada. Los granos colombianos dan dulzor a chocolate con leche, los etíopes aportan un brillo de arándano rojo y los guatemaltecos suman un final de especias de repostería. Entre las notas de cata destacan arándano rojo, especias de repostería y chocolate con leche, con cuerpo medio y acidez media.\n\nLa tostamos en lotes limitados de noviembre a diciembre. Está hecha para reuniones, así que rinde bien en cantidades grandes, y es lo bastante dulce para tomarla sola después de una cena larga. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medio"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Colombia",
+              "Etiopía",
+              "Guatemala"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "América Latina",
+              "África"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "arándano rojo",
+              "especias de repostería",
+              "chocolate con leche"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruta + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Mezcla de temporada"
+          },
+          {
+            "code": "process",
+            "value": "Lavado"
+          },
+          {
+            "code": "certifications",
+            "value": "Comercio directo"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Goteo",
+              "Vertido manual",
+              "Prensa francesa"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "size",
@@ -65,6 +228,179 @@
             "priceBookId": "guest",
             "regular": 18.5
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Colombia",
+              "Ethiopia",
+              "Guatemala"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Africa"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cranberry",
+              "baking spice",
+              "milk chocolate"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Seasonal blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla de Fiestas Celebración, 12 oz, Grano entero",
+            "shortDescription": "Una mezcla festiva con arándano rojo, especias de repostería y chocolate con leche.",
+            "description": "Celebración es nuestra mezcla de fiestas, con capas de la fruta y las especias de la temporada. Los granos colombianos dan dulzor a chocolate con leche, los etíopes aportan un brillo de arándano rojo y los guatemaltecos suman un final de especias de repostería. Entre las notas de cata destacan arándano rojo, especias de repostería y chocolate con leche, con cuerpo medio y acidez media.\n\nLa tostamos en lotes limitados de noviembre a diciembre. Está hecha para reuniones, así que rinde bien en cantidades grandes, y es lo bastante dulce para tomarla sola después de una cena larga. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Colombia",
+                  "Etiopía",
+                  "Guatemala"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "África"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "arándano rojo",
+                  "especias de repostería",
+                  "chocolate con leche"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla de temporada"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
+          }
         ]
       },
       {
@@ -80,6 +416,179 @@
           {
             "priceBookId": "guest",
             "regular": 18.5
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Colombia",
+              "Ethiopia",
+              "Guatemala"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Africa"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cranberry",
+              "baking spice",
+              "milk chocolate"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Seasonal blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla de Fiestas Celebración, 12 oz, Goteo",
+            "shortDescription": "Una mezcla festiva con arándano rojo, especias de repostería y chocolate con leche.",
+            "description": "Celebración es nuestra mezcla de fiestas, con capas de la fruta y las especias de la temporada. Los granos colombianos dan dulzor a chocolate con leche, los etíopes aportan un brillo de arándano rojo y los guatemaltecos suman un final de especias de repostería. Entre las notas de cata destacan arándano rojo, especias de repostería y chocolate con leche, con cuerpo medio y acidez media.\n\nLa tostamos en lotes limitados de noviembre a diciembre. Está hecha para reuniones, así que rinde bien en cantidades grandes, y es lo bastante dulce para tomarla sola después de una cena larga. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Colombia",
+                  "Etiopía",
+                  "Guatemala"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "África"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "arándano rojo",
+                  "especias de repostería",
+                  "chocolate con leche"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla de temporada"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -97,6 +606,179 @@
             "priceBookId": "guest",
             "regular": 42
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Colombia",
+              "Ethiopia",
+              "Guatemala"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Africa"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cranberry",
+              "baking spice",
+              "milk chocolate"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Seasonal blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla de Fiestas Celebración, 2 lb, Grano entero",
+            "shortDescription": "Una mezcla festiva con arándano rojo, especias de repostería y chocolate con leche.",
+            "description": "Celebración es nuestra mezcla de fiestas, con capas de la fruta y las especias de la temporada. Los granos colombianos dan dulzor a chocolate con leche, los etíopes aportan un brillo de arándano rojo y los guatemaltecos suman un final de especias de repostería. Entre las notas de cata destacan arándano rojo, especias de repostería y chocolate con leche, con cuerpo medio y acidez media.\n\nLa tostamos en lotes limitados de noviembre a diciembre. Está hecha para reuniones, así que rinde bien en cantidades grandes, y es lo bastante dulce para tomarla sola después de una cena larga. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Colombia",
+                  "Etiopía",
+                  "Guatemala"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "África"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "arándano rojo",
+                  "especias de repostería",
+                  "chocolate con leche"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla de temporada"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
+          }
         ]
       },
       {
@@ -112,6 +794,179 @@
           {
             "priceBookId": "guest",
             "regular": 42
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "values": [
+              "Colombia",
+              "Ethiopia",
+              "Guatemala"
+            ]
+          },
+          {
+            "code": "origin_region",
+            "values": [
+              "Latin America",
+              "Africa"
+            ]
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cranberry",
+              "baking spice",
+              "milk chocolate"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Seasonal blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Mezcla de Fiestas Celebración, 2 lb, Goteo",
+            "shortDescription": "Una mezcla festiva con arándano rojo, especias de repostería y chocolate con leche.",
+            "description": "Celebración es nuestra mezcla de fiestas, con capas de la fruta y las especias de la temporada. Los granos colombianos dan dulzor a chocolate con leche, los etíopes aportan un brillo de arándano rojo y los guatemaltecos suman un final de especias de repostería. Entre las notas de cata destacan arándano rojo, especias de repostería y chocolate con leche, con cuerpo medio y acidez media.\n\nLa tostamos en lotes limitados de noviembre a diciembre. Está hecha para reuniones, así que rinde bien en cantidades grandes, y es lo bastante dulce para tomarla sola después de una cena larga. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "values": [
+                  "Colombia",
+                  "Etiopía",
+                  "Guatemala"
+                ]
+              },
+              {
+                "code": "origin_region",
+                "values": [
+                  "América Latina",
+                  "África"
+                ]
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "arándano rojo",
+                  "especias de repostería",
+                  "chocolate con leche"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla de temporada"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       }

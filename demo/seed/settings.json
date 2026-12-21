@@ -66,8 +66,8 @@
     ]
   },
   "metadata": {
-    "total": 8,
-    "limit": 8,
+    "total": 24,
+    "limit": 24,
     "offset": 0,
     "data": [
       {
@@ -139,6 +139,150 @@
         "dataType": "TEXT",
         "filterable": "false",
         "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "roast_level",
+        "label": "Roast level",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "false",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "origin_country",
+        "label": "Origin country",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "origin_region",
+        "label": "Origin region",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "false",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "flavor_notes",
+        "label": "Flavor notes",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "flavor_profile",
+        "label": "Flavor profile",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "coffee_type",
+        "label": "Coffee type",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "process",
+        "label": "Process",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "false",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "certifications",
+        "label": "Certifications",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "false",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "brew_method",
+        "label": "Brew method",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "false",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "caffeine_level",
+        "label": "Caffeine level",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "false",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "tea_type",
+        "label": "Tea type",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "equipment_type",
+        "label": "Equipment type",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "true",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "is_featured",
+        "label": "Featured",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "false",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "is_new",
+        "label": "New",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "false",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "is_best_seller",
+        "label": "Best seller",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "false",
+        "sortable": "false",
+        "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
+      },
+      {
+        "code": "on_sale",
+        "label": "On sale",
+        "dataType": "TEXT",
+        "filterable": "true",
+        "searchable": "false",
         "sortable": "false",
         "visibleIn": "PRODUCT_DETAIL,PRODUCT_LISTING,SEARCH_RESULTS"
       }

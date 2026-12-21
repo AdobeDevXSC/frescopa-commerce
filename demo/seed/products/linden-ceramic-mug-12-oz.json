@@ -11,11 +11,73 @@
     "brand": "Frescopa",
     "shortDescription": "A hand-glazed 12 oz stoneware mug in three matte colors.",
     "description": "The Linden mug is hand-glazed stoneware with a thick wall that keeps coffee hot and a wide handle that fits two fingers comfortably. Each color has a soft, matte glaze with a small pooling of tone at the rim. Specifications at a glance: ceramic construction, 12 ounce capacity. It is designed for years of daily use and to look good on an open shelf or countertop.\n\nIt holds twelve ounces, enough for a generous cup of coffee or tea. It is dishwasher and microwave safe, and the glaze is finished to resist stains and scratches. Every Frescopa piece is tested in our own kitchen before it joins the catalog, and the 12-month warranty covers manufacturing defects.",
+    "featured": true,
     "images": [
       {
         "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:3de34a8d-5929-4df9-aa32-8f0e141951f5",
         "label": "Linden Ceramic Mug 12 oz, product alone",
         "role": "BASE"
+      }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Best seller"
+      },
+      {
+        "code": "equipment_type",
+        "value": "Mug"
+      },
+      {
+        "code": "is_featured",
+        "value": "true"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "true"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Taza de cerámica Linden de 12 oz",
+        "shortDescription": "Una taza de gres esmaltada a mano de 12 oz en tres colores mate.",
+        "description": "La taza Linden es de gres esmaltado a mano, con una pared gruesa que mantiene el café caliente y un asa ancha donde caben dos dedos con comodidad. Cada color tiene un esmalte mate y suave, con un ligero cambio de tono en el borde. Especificaciones: construcción de cerámica, capacidad de 12 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nTiene capacidad para doce onzas, suficiente para una taza generosa de café o té. Es apta para lavavajillas y microondas, y el esmalte está terminado para resistir manchas y rayones. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 12 meses cubre defectos de fabricación.",
+        "category": "Vajilla y vasos",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Taza"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Más vendido"
+          }
+        ]
       }
     ],
     "options": [
@@ -57,6 +119,73 @@
             "regular": 16
           }
         ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Best seller"
+          },
+          {
+            "code": "equipment_type",
+            "value": "Mug"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Taza de cerámica Linden de 12 oz, Crema",
+            "shortDescription": "Una taza de gres esmaltada a mano de 12 oz en tres colores mate.",
+            "description": "La taza Linden es de gres esmaltado a mano, con una pared gruesa que mantiene el café caliente y un asa ancha donde caben dos dedos con comodidad. Cada color tiene un esmalte mate y suave, con un ligero cambio de tono en el borde. Especificaciones: construcción de cerámica, capacidad de 12 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nTiene capacidad para doce onzas, suficiente para una taza generosa de café o té. Es apta para lavavajillas y microondas, y el esmalte está terminado para resistir manchas y rayones. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 12 meses cubre defectos de fabricación.",
+            "category": "Vajilla y vasos",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Taza"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "true"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Más vendido"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Crema"
+              }
+            ]
+          }
+        ],
         "images": [
           {
             "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:98291e77-9147-4dbb-835d-b1399d7ac0e4",
@@ -84,6 +213,73 @@
             "regular": 16
           }
         ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Best seller"
+          },
+          {
+            "code": "equipment_type",
+            "value": "Mug"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Taza de cerámica Linden de 12 oz, Pizarra",
+            "shortDescription": "Una taza de gres esmaltada a mano de 12 oz en tres colores mate.",
+            "description": "La taza Linden es de gres esmaltado a mano, con una pared gruesa que mantiene el café caliente y un asa ancha donde caben dos dedos con comodidad. Cada color tiene un esmalte mate y suave, con un ligero cambio de tono en el borde. Especificaciones: construcción de cerámica, capacidad de 12 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nTiene capacidad para doce onzas, suficiente para una taza generosa de café o té. Es apta para lavavajillas y microondas, y el esmalte está terminado para resistir manchas y rayones. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 12 meses cubre defectos de fabricación.",
+            "category": "Vajilla y vasos",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Taza"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "true"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Más vendido"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Pizarra"
+              }
+            ]
+          }
+        ],
         "images": [
           {
             "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:9418b751-7fd6-49aa-8fe9-a68ff8eb8dfe",
@@ -109,6 +305,73 @@
           {
             "priceBookId": "guest",
             "regular": 16
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "Best seller"
+          },
+          {
+            "code": "equipment_type",
+            "value": "Mug"
+          },
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Taza de cerámica Linden de 12 oz, Salvia",
+            "shortDescription": "Una taza de gres esmaltada a mano de 12 oz en tres colores mate.",
+            "description": "La taza Linden es de gres esmaltado a mano, con una pared gruesa que mantiene el café caliente y un asa ancha donde caben dos dedos con comodidad. Cada color tiene un esmalte mate y suave, con un ligero cambio de tono en el borde. Especificaciones: construcción de cerámica, capacidad de 12 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nTiene capacidad para doce onzas, suficiente para una taza generosa de café o té. Es apta para lavavajillas y microondas, y el esmalte está terminado para resistir manchas y rayones. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 12 meses cubre defectos de fabricación.",
+            "category": "Vajilla y vasos",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Taza"
+              },
+              {
+                "code": "is_featured",
+                "value": "true"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "true"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Más vendido"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Salvia"
+              }
+            ]
           }
         ],
         "images": [

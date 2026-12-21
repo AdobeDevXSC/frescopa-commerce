@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Builds demo/seed/catalog/catalog-source.csv, the fillable source sheet that stands in for the
-// missing products.csv, from sku_image_manifest.csv. B2B (FRE-B2B-*) SKUs are excluded.
+// Builds demo/seed/catalog/catalog-source.csv from sku_image_manifest.csv (structure and images),
+// catalog-overrides.csv (guest prices) and products-master.csv (names, descriptions, badge, featured).
+// B2B (FRE-B2B-*) SKUs are excluded, as is any SKU that is not in the product master.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -25,6 +26,21 @@ export function applyOverrides(rows, overrides) {
     if (!o) return r;
     const out = { ...r };
     OVERRIDE_FIELDS.forEach((f) => { if (!out[f] && o[f]) out[f] = o[f]; });
+    return out;
+  });
+}
+
+// The product master is authoritative for customer-facing text: it replaces whatever the source holds.
+export const MASTER_FIELDS = ['short_description', 'description', 'badge'];
+
+export function applyMaster(rows, master) {
+  const en = new Map(master.filter((m) => m.locale === 'en_US').map((m) => [m.sku, m]));
+  return rows.map((r) => {
+    const m = en.get(r.sku);
+    if (!m) return r;
+    const out = { ...r, notes: 'products.csv' };
+    MASTER_FIELDS.forEach((f) => { if (m[f]) out[f] = m[f]; });
+    out.featured = m.is_featured === 'true' ? 'true' : '';
     return out;
   });
 }
@@ -138,8 +154,8 @@ export function findParent(sku, skuSet) {
   return best;
 }
 
-export function buildRows(manifest) {
-  const kept = manifest.filter((m) => !m.sku.startsWith('FRE-B2B-'));
+export function buildRows(manifest, { only } = {}) {
+  const kept = manifest.filter((m) => !m.sku.startsWith('FRE-B2B-') && (!only || only.has(m.sku)));
   const skus = new Set(kept.map((m) => m.sku));
   const parents = new Set();
   kept.forEach((m) => { const p = findParent(m.sku, skus); if (p) parents.add(p); });
@@ -186,7 +202,10 @@ function main() {
   const manifest = parseCsv(fs.readFileSync(path.join(CATALOG_DIR, 'sku_image_manifest.csv'), 'utf8'));
   const overridesPath = path.join(CATALOG_DIR, 'catalog-overrides.csv');
   const overrides = fs.existsSync(overridesPath) ? parseCsv(fs.readFileSync(overridesPath, 'utf8')) : [];
-  const rows = applyOverrides(buildRows(manifest), overrides);
+  const masterPath = path.join(CATALOG_DIR, 'products-master.csv');
+  const master = parseCsv(fs.readFileSync(masterPath, 'utf8'));
+  const only = new Set(master.map((m) => m.sku));
+  const rows = applyMaster(applyOverrides(buildRows(manifest, { only }), overrides), master);
   fs.writeFileSync(path.join(CATALOG_DIR, 'catalog-source.csv'), toCsv(rows));
   const count = (t) => rows.filter((r) => r.type === t).length;
   console.log(`catalog-source.csv: ${rows.length} rows (${count('configurable')} configurable, ${count('variant')} variant, ${count('simple')} simple)`);

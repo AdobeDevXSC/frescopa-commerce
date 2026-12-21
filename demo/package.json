@@ -12,6 +12,8 @@
     "sync": "node bin/sync.mjs",
     "verify": "node bin/verify.mjs",
     "reset": "node bin/reset.mjs",
+    "delete-skus": "node bin/delete-skus.mjs",
+    "catalog:master": "node bin/extract-product-master.mjs",
     "seed:push": "node bin/seed-push.mjs",
     "catalog:source": "node bin/build-catalog-source.mjs",
     "catalog:overrides": "node bin/build-catalog-overrides.mjs",

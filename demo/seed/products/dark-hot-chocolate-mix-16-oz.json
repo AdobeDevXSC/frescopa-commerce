@@ -21,7 +21,64 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 15
+        "regular": 15,
+        "salePrice": 12.75,
+        "saleStart": "2026-11-16",
+        "saleEnd": "2026-12-31",
+        "discountPct": 15
+      }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Seasonal"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "true"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Mezcla de chocolate caliente oscuro, 16 oz",
+        "shortDescription": "Una mezcla de chocolate caliente oscuro y amargo, en una lata resellable.",
+        "description": "Esta mezcla de chocolate caliente se hace con cacao oscuro, azúcar de caña y una pizca de sal marina, sin crema en polvo ni sabores artificiales. Prepara una taza rica y agridulce. Cada paquete es de 16 oz. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nMezcla dos cucharadas colmadas en ocho onzas de leche caliente. La lata de dieciséis onzas rinde unas dieciséis tazas y es un detalle ideal junto con una taza. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Despensa",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          },
+          {
+            "code": "badge",
+            "value": "De temporada"
+          }
+        ]
       }
     ]
   }

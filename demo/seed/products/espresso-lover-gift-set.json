@@ -23,6 +23,51 @@
         "priceBookId": "guest",
         "regular": 72
       }
+    ],
+    "attributes": [
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Set de regalo para amantes del espresso",
+        "shortDescription": "Mezcla para espresso, cuatro tazas de porcelana y biscotti en un solo set.",
+        "description": "El set para amantes del espresso incluye una bolsa de doce onzas de la Mezcla para Espresso Fuego, cuatro tazas de porcelana para espresso con sus platos y una caja de biscotti de almendra. Tiene todo para un momento de espresso en casa como se debe. Este set tiene el tamaño justo para caber en un sobre estándar, así que se envía rápido y llega en buen estado.\n\nEl café se tuesta por pedido, y las tazas llegan en una caja protectora junto con los demás artículos. Agrega tu nota al pagar. Todo se empaca a mano y se envía en materiales reciclables, y los mensajes de regalo son gratis al pagar.",
+        "category": "Regalos",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

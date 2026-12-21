@@ -23,6 +23,51 @@
         "priceBookId": "guest",
         "regular": 50
       }
+    ],
+    "attributes": [
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Tarjeta de regalo electrónica Frescopa",
+        "shortDescription": "Una tarjeta de regalo por correo electrónico para cualquier producto de Frescopa.",
+        "description": "La Tarjeta de regalo electrónica de Frescopa se entrega por correo electrónico en minutos y puede usarse en café, té, equipos y regalos. Es el obsequio más sencillo para alguien que ya sabe lo que le gusta. Este set tiene el tamaño justo para caber en un sobre estándar, así que se envía rápido y llega en buen estado.\n\nAgrega un mensaje personal, elige una fecha de entrega y envíala a cualquier dirección de correo electrónico. La tarjeta no tiene cargos y no vence. Todo se empaca a mano y se envía en materiales reciclables, y los mensajes de regalo son gratis al pagar.",
+        "category": "Regalos",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

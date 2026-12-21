@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 32
       }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Coffee scale"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Báscula digital para café Brewlane con temporizador",
+        "shortDescription": "Una báscula digital precisa con temporizador de preparación.",
+        "description": "Esta báscula digital lee hasta una décima de gramo y tiene un temporizador integrado, para que puedas seguir una receta con exactitud. El tapete de silicona protege la superficie de vidrio y evita que la jarra se deslice. Especificaciones: construcción de vidrio y silicona, alimentación a batería. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nFunciona con una batería recargable que dura unas veinte horas y se carga por USB. La superficie resistente al agua se limpia en segundos después de una preparación desordenada. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 12 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Báscula para café"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

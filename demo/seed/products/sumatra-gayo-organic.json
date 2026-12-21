@@ -22,6 +22,159 @@
       {
         "code": "collection",
         "value": "Organic"
+      },
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Dark"
+      },
+      {
+        "code": "origin_country",
+        "value": "Indonesia"
+      },
+      {
+        "code": "origin_region",
+        "value": "Asia Pacific"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "cedar",
+          "dark chocolate",
+          "earthy sweetness"
+        ]
+      },
+      {
+        "code": "flavor_profile",
+        "value": "Smoky + Bold"
+      },
+      {
+        "code": "coffee_type",
+        "value": "Single origin"
+      },
+      {
+        "code": "process",
+        "value": "Wet-hulled"
+      },
+      {
+        "code": "certifications",
+        "values": [
+          "Organic",
+          "Fair trade"
+        ]
+      },
+      {
+        "code": "brew_method",
+        "values": [
+          "French press",
+          "Moka pot",
+          "Drip"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Sumatra Gayo Orgánico",
+        "shortDescription": "Un sumatrano orgánico con cedro, chocolate amargo y cuerpo almibarado.",
+        "description": "Gayo se cultiva en las tierras altas de Aceh, en Sumatra, por pequeños productores que procesan los granos con el método wet-hulled propio de la isla. Ese método crea una taza profunda y terrosa, con cedro, chocolate amargo y un cuerpo almibarado. En la taza encontrarás cedro, chocolate amargo y dulzor terroso, con cuerpo completo y acidez baja.\n\nLo tostamos oscuro, pero sin quemarlo, para conservar el dulzor y la baja acidez. Hace una prensa francesa rica y resiste bien la leche, el hielo o un chorrito de crema. Aguanta la prensa francesa o la cafetera moka y conserva su carácter con leche o con hielo. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Oscuro"
+          },
+          {
+            "code": "origin_country",
+            "value": "Indonesia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Asia-Pacífico"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cedro",
+              "chocolate amargo",
+              "dulzor terroso"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Ahumado + Intenso"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Origen único"
+          },
+          {
+            "code": "process",
+            "value": "Wet-hulled"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Orgánico",
+              "Comercio justo"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Prensa francesa",
+              "Cafetera moka",
+              "Goteo"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
       }
     ],
     "options": [
@@ -80,6 +233,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Dark"
+          },
+          {
+            "code": "origin_country",
+            "value": "Indonesia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Asia Pacific"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cedar",
+              "dark chocolate",
+              "earthy sweetness"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Smoky + Bold"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Wet-hulled"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "French press",
+              "Moka pot",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Sumatra Gayo Orgánico, 12 oz, Grano entero",
+            "shortDescription": "Un sumatrano orgánico con cedro, chocolate amargo y cuerpo almibarado.",
+            "description": "Gayo se cultiva en las tierras altas de Aceh, en Sumatra, por pequeños productores que procesan los granos con el método wet-hulled propio de la isla. Ese método crea una taza profunda y terrosa, con cedro, chocolate amargo y un cuerpo almibarado. En la taza encontrarás cedro, chocolate amargo y dulzor terroso, con cuerpo completo y acidez baja.\n\nLo tostamos oscuro, pero sin quemarlo, para conservar el dulzor y la baja acidez. Hace una prensa francesa rica y resiste bien la leche, el hielo o un chorrito de crema. Aguanta la prensa francesa o la cafetera moka y conserva su carácter con leche o con hielo. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Oscuro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Indonesia"
+              },
+              {
+                "code": "origin_region",
+                "value": "Asia-Pacífico"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cedro",
+                  "chocolate amargo",
+                  "dulzor terroso"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Ahumado + Intenso"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Wet-hulled"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Prensa francesa",
+                  "Cafetera moka",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -102,6 +410,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Dark"
+          },
+          {
+            "code": "origin_country",
+            "value": "Indonesia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Asia Pacific"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cedar",
+              "dark chocolate",
+              "earthy sweetness"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Smoky + Bold"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Wet-hulled"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "French press",
+              "Moka pot",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Sumatra Gayo Orgánico, 12 oz, Goteo",
+            "shortDescription": "Un sumatrano orgánico con cedro, chocolate amargo y cuerpo almibarado.",
+            "description": "Gayo se cultiva en las tierras altas de Aceh, en Sumatra, por pequeños productores que procesan los granos con el método wet-hulled propio de la isla. Ese método crea una taza profunda y terrosa, con cedro, chocolate amargo y un cuerpo almibarado. En la taza encontrarás cedro, chocolate amargo y dulzor terroso, con cuerpo completo y acidez baja.\n\nLo tostamos oscuro, pero sin quemarlo, para conservar el dulzor y la baja acidez. Hace una prensa francesa rica y resiste bien la leche, el hielo o un chorrito de crema. Aguanta la prensa francesa o la cafetera moka y conserva su carácter con leche o con hielo. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Oscuro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Indonesia"
+              },
+              {
+                "code": "origin_region",
+                "value": "Asia-Pacífico"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cedro",
+                  "chocolate amargo",
+                  "dulzor terroso"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Ahumado + Intenso"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Wet-hulled"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Prensa francesa",
+                  "Cafetera moka",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -124,6 +587,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Dark"
+          },
+          {
+            "code": "origin_country",
+            "value": "Indonesia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Asia Pacific"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cedar",
+              "dark chocolate",
+              "earthy sweetness"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Smoky + Bold"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Wet-hulled"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "French press",
+              "Moka pot",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Sumatra Gayo Orgánico, 2 lb, Grano entero",
+            "shortDescription": "Un sumatrano orgánico con cedro, chocolate amargo y cuerpo almibarado.",
+            "description": "Gayo se cultiva en las tierras altas de Aceh, en Sumatra, por pequeños productores que procesan los granos con el método wet-hulled propio de la isla. Ese método crea una taza profunda y terrosa, con cedro, chocolate amargo y un cuerpo almibarado. En la taza encontrarás cedro, chocolate amargo y dulzor terroso, con cuerpo completo y acidez baja.\n\nLo tostamos oscuro, pero sin quemarlo, para conservar el dulzor y la baja acidez. Hace una prensa francesa rica y resiste bien la leche, el hielo o un chorrito de crema. Aguanta la prensa francesa o la cafetera moka y conserva su carácter con leche o con hielo. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Oscuro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Indonesia"
+              },
+              {
+                "code": "origin_region",
+                "value": "Asia-Pacífico"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cedro",
+                  "chocolate amargo",
+                  "dulzor terroso"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Ahumado + Intenso"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Wet-hulled"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Prensa francesa",
+                  "Cafetera moka",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -146,6 +764,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Dark"
+          },
+          {
+            "code": "origin_country",
+            "value": "Indonesia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Asia Pacific"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cedar",
+              "dark chocolate",
+              "earthy sweetness"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Smoky + Bold"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Wet-hulled"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "French press",
+              "Moka pot",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Sumatra Gayo Orgánico, 2 lb, Goteo",
+            "shortDescription": "Un sumatrano orgánico con cedro, chocolate amargo y cuerpo almibarado.",
+            "description": "Gayo se cultiva en las tierras altas de Aceh, en Sumatra, por pequeños productores que procesan los granos con el método wet-hulled propio de la isla. Ese método crea una taza profunda y terrosa, con cedro, chocolate amargo y un cuerpo almibarado. En la taza encontrarás cedro, chocolate amargo y dulzor terroso, con cuerpo completo y acidez baja.\n\nLo tostamos oscuro, pero sin quemarlo, para conservar el dulzor y la baja acidez. Hace una prensa francesa rica y resiste bien la leche, el hielo o un chorrito de crema. Aguanta la prensa francesa o la cafetera moka y conserva su carácter con leche o con hielo. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Oscuro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Indonesia"
+              },
+              {
+                "code": "origin_region",
+                "value": "Asia-Pacífico"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cedro",
+                  "chocolate amargo",
+                  "dulzor terroso"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Ahumado + Intenso"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Wet-hulled"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Prensa francesa",
+                  "Cafetera moka",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -168,6 +941,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Dark"
+          },
+          {
+            "code": "origin_country",
+            "value": "Indonesia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Asia Pacific"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cedar",
+              "dark chocolate",
+              "earthy sweetness"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Smoky + Bold"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Wet-hulled"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "French press",
+              "Moka pot",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Sumatra Gayo Orgánico, 5 lb, Grano entero",
+            "shortDescription": "Un sumatrano orgánico con cedro, chocolate amargo y cuerpo almibarado.",
+            "description": "Gayo se cultiva en las tierras altas de Aceh, en Sumatra, por pequeños productores que procesan los granos con el método wet-hulled propio de la isla. Ese método crea una taza profunda y terrosa, con cedro, chocolate amargo y un cuerpo almibarado. En la taza encontrarás cedro, chocolate amargo y dulzor terroso, con cuerpo completo y acidez baja.\n\nLo tostamos oscuro, pero sin quemarlo, para conservar el dulzor y la baja acidez. Hace una prensa francesa rica y resiste bien la leche, el hielo o un chorrito de crema. Aguanta la prensa francesa o la cafetera moka y conserva su carácter con leche o con hielo. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Oscuro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Indonesia"
+              },
+              {
+                "code": "origin_region",
+                "value": "Asia-Pacífico"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cedro",
+                  "chocolate amargo",
+                  "dulzor terroso"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Ahumado + Intenso"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Wet-hulled"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Prensa francesa",
+                  "Cafetera moka",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "5 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -190,6 +1118,161 @@
           {
             "code": "collection",
             "value": "Organic"
+          },
+          {
+            "code": "roast_level",
+            "value": "Dark"
+          },
+          {
+            "code": "origin_country",
+            "value": "Indonesia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Asia Pacific"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cedar",
+              "dark chocolate",
+              "earthy sweetness"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Smoky + Bold"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Wet-hulled"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Fair trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "French press",
+              "Moka pot",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Sumatra Gayo Orgánico, 5 lb, Goteo",
+            "shortDescription": "Un sumatrano orgánico con cedro, chocolate amargo y cuerpo almibarado.",
+            "description": "Gayo se cultiva en las tierras altas de Aceh, en Sumatra, por pequeños productores que procesan los granos con el método wet-hulled propio de la isla. Ese método crea una taza profunda y terrosa, con cedro, chocolate amargo y un cuerpo almibarado. En la taza encontrarás cedro, chocolate amargo y dulzor terroso, con cuerpo completo y acidez baja.\n\nLo tostamos oscuro, pero sin quemarlo, para conservar el dulzor y la baja acidez. Hace una prensa francesa rica y resiste bien la leche, el hielo o un chorrito de crema. Aguanta la prensa francesa o la cafetera moka y conserva su carácter con leche o con hielo. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Oscuro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Indonesia"
+              },
+              {
+                "code": "origin_region",
+                "value": "Asia-Pacífico"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "cedro",
+                  "chocolate amargo",
+                  "dulzor terroso"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Ahumado + Intenso"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Wet-hulled"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio justo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Prensa francesa",
+                  "Cafetera moka",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "5 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       }

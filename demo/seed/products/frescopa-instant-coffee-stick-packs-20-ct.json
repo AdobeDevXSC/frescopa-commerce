@@ -23,6 +23,97 @@
         "priceBookId": "guest",
         "regular": 12
       }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Medium"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "roasted sweetness",
+          "cocoa"
+        ]
+      },
+      {
+        "code": "coffee_type",
+        "value": "Blend"
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Café instantáneo Frescopa en sobres, 20 unidades",
+        "shortDescription": "Veinte sobres individuales de café instantáneo.",
+        "description": "Estos sobres contienen un café instantáneo liofilizado de tostado medio que se disuelve en segundos. El sabor es suave, con un dulzor tostado que sabe a café de verdad y no a un atajo. Cada paquete es de 20 uds. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nCada sobre prepara una taza con agua caliente o fría, así que viajan bien en una bolsa o en el cajón del escritorio. Los veinte sobres vienen en una caja de cartón reciclable. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medio"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "dulzor tostado",
+              "cacao"
+            ]
+          },
+          {
+            "code": "coffee_type",
+            "value": "Mezcla"
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
+      }
     ]
   }
 }

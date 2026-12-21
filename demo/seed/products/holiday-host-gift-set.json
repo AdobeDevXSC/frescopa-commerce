@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 58
       }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Seasonal"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Set de regalo para anfitriones de fiestas",
+        "shortDescription": "Café de temporada, una taza de cerámica y galletas de mantequilla en una caja de regalo.",
+        "description": "El set para anfitriones tiene todo para la mañana después de una fiesta: una bolsa de doce onzas de la Mezcla de Fiestas Celebración, una taza de cerámica Linden y una lata de galletas de mantequilla. Llega envuelto con un listón. Este set tiene el tamaño justo para caber en un sobre estándar, así que se envía rápido y llega en buen estado.\n\nEl café se tuesta por pedido y la taza se esmalta a mano, así que cada set se siente personal. Cada set se envía en una caja de regalo resistente con una tarjeta para tu mensaje. Todo se empaca a mano y se envía en materiales reciclables, y los mensajes de regalo son gratis al pagar.",
+        "category": "Regalos",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "De temporada"
+          }
+        ]
+      }
     ]
   }
 }

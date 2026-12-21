@@ -23,6 +23,51 @@
         "priceBookId": "guest",
         "regular": 12
       }
+    ],
+    "attributes": [
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Biscotti de almendra, 8 unidades",
+        "shortDescription": "Ocho biscotti crujientes de almendra y naranja, envueltos individualmente.",
+        "description": "Estos biscotti horneados dos veces son crujientes y se hacen con almendras enteras, ralladura de naranja y un poco de anís. Son lo bastante firmes para mojarlos en el café sin que se deshagan. Cada paquete es de 8 uds. Contiene: trigo, almendras, huevo. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nCada caja trae ocho biscotti envueltos individualmente. Se conservan semanas en una lata cerrada y son una botana fácil para acompañar una taza de la tarde. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Despensa",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

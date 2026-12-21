@@ -18,6 +18,59 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Drip coffee maker"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "true"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Cafetera de goteo Harbor de 10 tazas",
+        "shortDescription": "Una cafetera de goteo programable de 10 tazas con jarra térmica.",
+        "description": "La Harbor prepara diez tazas con una regadera que humedece el café de forma pareja y una jarra térmica que lo mantiene caliente sin placa calefactora. Un temporizador programable te permite despertar con una jarra recién hecha. Especificaciones: construcción de acero inoxidable y plástico, capacidad de 50 onzas, alimentación eléctrica. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nLa canasta admite un filtro de papel cónico estándar, y el depósito de agua removible facilita el llenado. Enjuaga la jarra y la canasta después de cada uso y ejecuta un ciclo de descalcificación cada pocos meses. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Cafetera de goteo"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "color",
@@ -54,7 +107,70 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 99
+            "regular": 99,
+            "salePrice": 84.15,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 15
+          }
+        ],
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Drip coffee maker"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Cafetera de goteo Harbor de 10 tazas, Negro",
+            "shortDescription": "Una cafetera de goteo programable de 10 tazas con jarra térmica.",
+            "description": "La Harbor prepara diez tazas con una regadera que humedece el café de forma pareja y una jarra térmica que lo mantiene caliente sin placa calefactora. Un temporizador programable te permite despertar con una jarra recién hecha. Especificaciones: construcción de acero inoxidable y plástico, capacidad de 50 onzas, alimentación eléctrica. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nLa canasta admite un filtro de papel cónico estándar, y el depósito de agua removible facilita el llenado. Enjuaga la jarra y la canasta después de cada uso y ejecuta un ciclo de descalcificación cada pocos meses. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+            "category": "Equipo",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Cafetera de goteo"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Negro"
+              }
+            ]
           }
         ],
         "images": [
@@ -81,7 +197,70 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 99
+            "regular": 99,
+            "salePrice": 89.1,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 10
+          }
+        ],
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Drip coffee maker"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Cafetera de goteo Harbor de 10 tazas, Blanco",
+            "shortDescription": "Una cafetera de goteo programable de 10 tazas con jarra térmica.",
+            "description": "La Harbor prepara diez tazas con una regadera que humedece el café de forma pareja y una jarra térmica que lo mantiene caliente sin placa calefactora. Un temporizador programable te permite despertar con una jarra recién hecha. Especificaciones: construcción de acero inoxidable y plástico, capacidad de 50 onzas, alimentación eléctrica. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nLa canasta admite un filtro de papel cónico estándar, y el depósito de agua removible facilita el llenado. Enjuaga la jarra y la canasta después de cada uso y ejecuta un ciclo de descalcificación cada pocos meses. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+            "category": "Equipo",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Cafetera de goteo"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Blanco"
+              }
+            ]
           }
         ],
         "images": [
@@ -108,7 +287,70 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 99
+            "regular": 99,
+            "salePrice": 89.1,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 10
+          }
+        ],
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Drip coffee maker"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Cafetera de goteo Harbor de 10 tazas, Plateado",
+            "shortDescription": "Una cafetera de goteo programable de 10 tazas con jarra térmica.",
+            "description": "La Harbor prepara diez tazas con una regadera que humedece el café de forma pareja y una jarra térmica que lo mantiene caliente sin placa calefactora. Un temporizador programable te permite despertar con una jarra recién hecha. Especificaciones: construcción de acero inoxidable y plástico, capacidad de 50 onzas, alimentación eléctrica. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nLa canasta admite un filtro de papel cónico estándar, y el depósito de agua removible facilita el llenado. Enjuaga la jarra y la canasta después de cada uso y ejecuta un ciclo de descalcificación cada pocos meses. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+            "category": "Equipo",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Cafetera de goteo"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Plateado"
+              }
+            ]
           }
         ],
         "images": [

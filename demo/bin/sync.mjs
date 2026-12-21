@@ -12,19 +12,36 @@ import { readState, writeState, diff } from '../lib/state.mjs';
 import { sendInBatches } from '../lib/batch.mjs';
 import { printReport } from './validate.mjs';
 
-const HELP = `Usage: npm run sync -- [--source=da|local] [--dry-run] [--prune] [--force]
+const HELP = `Usage: npm run sync -- [--source=da|local] [--dry-run] [--prune] [--force] [--locales=en-US,es-US] [--as-of=YYYY-MM-DD]
   --dry-run  show what would change; no calls to ACO (credentials optional)
+  --locales  catalog locales to send (default: settings › locales, else the base locale only)
+  --as-of    date used to decide which sales are active (default: today)
   --prune    delete demo SKUs, prices, price books and attributes that are no longer in the catalog
   --force    resend everything, ignoring demo/.state/<tenant>.json`;
 
-export function buildFeeds(catalog) {
-  const ctx = { settings: catalog.settings, priceBooks: catalog.priceBooks };
+// Locales to send: --locales wins, then settings › locales (comma list), then the base locale.
+export function localesFor(settings, override) {
+  const raw = typeof override === 'string' ? override : settings.locales;
+  const list = String(raw || '').split(',').map((l) => l.trim()).filter(Boolean);
+  return [settings.locale, ...list.filter((l) => l !== settings.locale)];
+}
+
+// Key of a product record: the SKU for the base locale, "sku|locale" for the others.
+export const productKey = (sku, locale, base) => (locale === base ? sku : `${sku}|${locale}`);
+
+export function buildFeeds(catalog, { locales, asOf } = {}) {
+  const base = catalog.settings.locale;
+  const ctx = {
+    settings: catalog.settings, priceBooks: catalog.priceBooks, locales: locales || localesFor(catalog.settings), asOf,
+  };
   const products = catalog.products.flatMap(({ data }) => toFeedProducts(data, ctx));
   const prices = catalog.products.flatMap(({ data }) => toFeedPrices(data, ctx));
   return {
-    metadata: toFeedMetadata(catalog.metadata, ctx).map((m) => ({ key: m.code, hash: hashOf(m), value: m })),
+    metadata: toFeedMetadata(catalog.metadata, ctx).map((m) => ({
+      key: productKey(m.code, m.source.locale, base), hash: hashOf(m), value: m,
+    })),
     priceBooks: toFeedPriceBooks(catalog.priceBooks).map((b) => ({ key: b.priceBookId, hash: hashOf(b), value: b })),
-    products: products.map((p) => ({ key: p.sku, hash: hashOf(p), value: p })),
+    products: products.map((p) => ({ key: productKey(p.sku, p.source.locale, base), hash: hashOf(p), value: p })),
     prices: prices.map((p) => ({ key: `${p.sku}|${p.priceBookId}`, hash: hashOf(p), value: p })),
   };
 }
@@ -44,11 +61,12 @@ async function main() {
   const { locale } = catalog.settings;
   const tenantId = process.env.ACO_TENANT_ID || (dryRun ? 'dry-run' : acoConfig().tenantId);
   const state = readState(tenantId);
-  const feeds = buildFeeds(catalog);
+  const locales = localesFor(catalog.settings, args.locales);
+  const feeds = buildFeeds(catalog, { locales, asOf: typeof args['as-of'] === 'string' ? args['as-of'] : undefined });
   const opts = { force: Boolean(args.force) };
   const plan = Object.fromEntries(Object.entries(feeds).map(([k, items]) => [k, diff(state[k], items, opts)]));
 
-  console.log(`\nTenant ${tenantId}${dryRun ? ' (dry run)' : ''}:`);
+  console.log(`\nTenant ${tenantId}${dryRun ? ' (dry run)' : ''}, locales ${locales.join(', ')}:`);
   for (const [k, d] of Object.entries(plan)) {
     console.log(`  ${k.padEnd(10)} ${d.changed.length} to send, ${d.unchanged} unchanged${args.prune ? `, ${d.removedKeys.length} to delete` : ''}`);
   }
@@ -84,8 +102,9 @@ async function main() {
 
   // New SKUs are created; SKUs seen in a previous run are updated.
   const known = new Set(Object.keys(state.products || {}));
-  const fresh = plan.products.changed.filter((p) => !known.has(p.sku));
-  const existing = plan.products.changed.filter((p) => known.has(p.sku));
+  const keyOf = (p) => productKey(p.sku, p.source.locale, locale);
+  const fresh = plan.products.changed.filter((p) => !known.has(keyOf(p)));
+  const existing = plan.products.changed.filter((p) => known.has(keyOf(p)));
   if (fresh.length) await sendInBatches('products (create)', fresh, (b) => client.createProducts(b));
   if (existing.length) await sendInBatches('products (update)', existing, (b) => client.updateProducts(b));
   save('products');
@@ -95,11 +114,11 @@ async function main() {
   if (args.prune) {
     const gonePrices = plan.prices.removedKeys.map((k) => { const [sku, priceBookId] = k.split('|'); return { sku, priceBookId }; });
     if (gonePrices.length) await sendInBatches('prices (delete)', gonePrices, (b) => client.deletePrices(b));
-    const goneSkus = plan.products.removedKeys.map((sku) => ({ sku, source: { locale } }));
+    const goneSkus = plan.products.removedKeys.map((k) => { const [sku, l] = k.split('|'); return { sku, source: { locale: l || locale } }; });
     if (goneSkus.length) await sendInBatches('products (delete)', goneSkus, (b) => client.deleteProducts(b));
     const goneBooks = plan.priceBooks.removedKeys.map((priceBookId) => ({ priceBookId }));
     if (goneBooks.length) await sendInBatches('price books (delete)', goneBooks, (b) => client.deletePriceBooks(b));
-    const goneMeta = plan.metadata.removedKeys.map((code) => ({ code, source: { locale } }));
+    const goneMeta = plan.metadata.removedKeys.map((k) => { const [code, l] = k.split('|'); return { code, source: { locale: l || locale } }; });
     if (goneMeta.length) await sendInBatches('metadata (delete)', goneMeta, (b) => client.deleteProductMetadata(b));
   }
   console.log('\nDone. Ingestion is asynchronous: allow a few minutes, then run "npm run verify".');

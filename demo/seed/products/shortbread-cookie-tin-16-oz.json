@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 18
       }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Seasonal"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Lata de galletas de mantequilla, 16 oz",
+        "shortDescription": "Una lata de galletas de mantequilla.",
+        "description": "Estas galletas de mantequilla se hacen con mantequilla de verdad, un poco de sal y un toque de vainilla, y se hornean hasta quedar de un dorado pálido. Se derriten en los bordes y quedan crujientes en el centro. Cada paquete es de 16 oz. Contiene: trigo, leche. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nLa lata de dieciséis onzas contiene unas veinticuatro galletas y funciona muy bien como regalo. Guárdala en un lugar fresco y las galletas se conservarán frescas durante varias semanas. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Despensa",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "De temporada"
+          }
+        ]
+      }
     ]
   }
 }

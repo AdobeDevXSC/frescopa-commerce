@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 349
       }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Espresso machine"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Máquina de espresso Tamperline de 15 barras",
+        "shortDescription": "Una máquina de espresso semiautomática con vaporizador.",
+        "description": "Esta máquina de espresso semiautomática tiene una bomba de quince barras, una caldera de acero inoxidable y un vaporizador que produce microespuma sedosa. Un manómetro al frente te muestra exactamente lo que sucede en el portafiltro. Especificaciones: construcción de acero inoxidable, capacidad de 60 onzas, alimentación eléctrica. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nEl depósito de agua removible tiene capacidad para sesenta onzas, y la bandeja de goteo se levanta para limpiarla. Combínala con un molino de rebabas y un compactador, y descalcifica la caldera cada dos o tres meses. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Máquina de espresso"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

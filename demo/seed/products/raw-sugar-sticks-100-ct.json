@@ -23,6 +23,51 @@
         "priceBookId": "guest",
         "regular": 8
       }
+    ],
+    "attributes": [
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Palitos de azúcar morena, 100 unidades",
+        "shortDescription": "Cien palitos individuales de azúcar de caña sin refinar.",
+        "description": "Estos palitos contienen azúcar de caña cruda sin refinar, con cristales dorados claros y un toque de melaza. Endulzan el café y el té sin disolverse en un dulzor empalagoso. Cada paquete es de 100 uds. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nCada caja trae cien palitos de papel, sellados individualmente y compostables. Son prácticos en la oficina, en eventos y en una bolsa de viaje. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Despensa",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

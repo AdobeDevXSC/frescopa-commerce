@@ -21,7 +21,64 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 34
+        "regular": 34,
+        "salePrice": 28.9,
+        "saleStart": "2026-11-16",
+        "saleEnd": "2026-12-31",
+        "discountPct": 15
+      }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "French press"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "true"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Prensa francesa de vidrio Brewlane de 34 oz",
+        "shortDescription": "Una prensa francesa de vidrio de 34 oz con émbolo de malla fina.",
+        "description": "Esta prensa francesa combina una jarra de vidrio de borosilicato con un marco de acero inoxidable y un émbolo de malla fina. Prepara una taza de cuerpo pleno que conserva los aceites que un filtro de papel retiraría. Especificaciones: construcción de vidrio y acero inoxidable, capacidad de 34 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nLa jarra tiene capacidad para treinta y cuatro onzas, suficiente para cuatro tazas generosas. Usa una molienda gruesa, infunde cuatro minutos y presiona despacio. El vidrio es apto para lavavajillas una vez desarmado el émbolo. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 12 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Prensa francesa"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ]
       }
     ]
   }

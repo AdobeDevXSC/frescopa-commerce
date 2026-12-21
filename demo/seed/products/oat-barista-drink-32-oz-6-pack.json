@@ -23,6 +23,51 @@
         "priceBookId": "guest",
         "regular": 22
       }
+    ],
+    "attributes": [
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Bebida de avena para barista, 32 oz, paquete de 6",
+        "shortDescription": "Una bebida de avena cremosa para lattes, en un paquete de seis.",
+        "description": "Esta bebida de avena está hecha para el café, con una textura cremosa que se convierte en microespuma al vaporizarla y un sabor neutro que deja brillar al café. No contiene lácteos ni azúcar añadida. Cada paquete es de 32 oz x 6. Contiene: avena. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nCada cartón contiene treinta y dos onzas, y un paquete de seis llena un estante. Agita antes de abrir, refrigera después de abrir y consume en una semana. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Despensa",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

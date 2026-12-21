@@ -21,7 +21,64 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 129
+        "regular": 129,
+        "salePrice": 116.1,
+        "saleStart": "2026-11-16",
+        "saleEnd": "2026-12-31",
+        "discountPct": 10
+      }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Electric burr grinder"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "true"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Molino de rebabas Tamperline Pro",
+        "shortDescription": "Un molino de rebabas cónicas con 45 ajustes y temporizador de dosis.",
+        "description": "El Molino de rebabas Pro usa rebabas cónicas de acero endurecido y cuarenta y cinco ajustes de molienda, desde espresso fino hasta prensa francesa gruesa. Un motor silencioso de baja velocidad mantiene los granos fríos y la molienda uniforme. Especificaciones: construcción de acero inoxidable y plástico, capacidad de 8 onzas, alimentación eléctrica. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nLa tolva tiene capacidad para ocho onzas de granos, y el dial del temporizador te permite moler exactamente la dosis que necesitas. Retira las rebabas para limpiarlas cada pocas semanas y usa el cepillo incluido entre usos. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Molino eléctrico de rebabas"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ]
       }
     ]
   }

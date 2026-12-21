@@ -21,7 +21,64 @@
     "prices": [
       {
         "priceBookId": "guest",
-        "regular": 24
+        "regular": 24,
+        "salePrice": 19.2,
+        "saleStart": "2026-11-16",
+        "saleEnd": "2026-12-31",
+        "discountPct": 20
+      }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Cup"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "true"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Vasos de vidrio de doble pared de 8 oz, set de 2",
+        "shortDescription": "Un set de dos vasos de vidrio de doble pared de 8 oz.",
+        "description": "Estos vasos de borosilicato de doble pared mantienen calientes las bebidas calientes y frías las frías, y el vaso se mantiene fresco al tacto. Las paredes transparentes te permiten admirar las capas de un espresso o un latte. Especificaciones: construcción de vidrio de borosilicato, capacidad de 8 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nCada vaso tiene capacidad para ocho onzas y una base plana estable en cualquier mesa. Son aptos para lavavajillas y microondas, y vienen en un set de dos con caja de regalo. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo.",
+        "category": "Vajilla y vasos",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Taza"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ]
       }
     ]
   }

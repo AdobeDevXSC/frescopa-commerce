@@ -18,6 +18,91 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "New"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "cream",
+          "orchid",
+          "toasted nut"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "tea_type",
+        "value": "Oolong"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "true"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Oolong Lechoso",
+        "shortDescription": "Un oolong cremoso con notas de orquídea y nuez tostada.",
+        "description": "Oolong Lechoso es un oolong de tostado ligero con una textura cremosa natural y un aroma a orquídea. La taza es redonda y mantecosa, con dulzor a nuez tostada y un final limpio. Notas de cata: crema, orquídea y nuez tostada.\n\nEl oolong recompensa la paciencia, así que infúndelo a una temperatura más baja y disfruta varias infusiones del mismo sobre. Es un buen té para tomar despacio después de una comida. Infusiona a 195 grados durante 4 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+        "category": "Té",
+        "attributes": [
+          {
+            "code": "flavor_notes",
+            "values": [
+              "crema",
+              "orquídea",
+              "nuez tostada"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Oolong"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Nuevo"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "pack",
@@ -53,6 +138,97 @@
             "priceBookId": "guest",
             "regular": 12
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cream",
+              "orchid",
+              "toasted nut"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Oolong"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Oolong Lechoso, 20 unidades",
+            "shortDescription": "Un oolong cremoso con notas de orquídea y nuez tostada.",
+            "description": "Oolong Lechoso es un oolong de tostado ligero con una textura cremosa natural y un aroma a orquídea. La taza es redonda y mantecosa, con dulzor a nuez tostada y un final limpio. Notas de cata: crema, orquídea y nuez tostada.\n\nEl oolong recompensa la paciencia, así que infúndelo a una temperatura más baja y disfruta varias infusiones del mismo sobre. Es un buen té para tomar despacio después de una comida. Infusiona a 195 grados durante 4 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "crema",
+                  "orquídea",
+                  "nuez tostada"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Oolong"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "20 unidades"
+              }
+            ]
+          }
         ]
       },
       {
@@ -68,6 +244,97 @@
             "priceBookId": "guest",
             "regular": 26
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cream",
+              "orchid",
+              "toasted nut"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Oolong"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Oolong Lechoso, 50 unidades",
+            "shortDescription": "Un oolong cremoso con notas de orquídea y nuez tostada.",
+            "description": "Oolong Lechoso es un oolong de tostado ligero con una textura cremosa natural y un aroma a orquídea. La taza es redonda y mantecosa, con dulzor a nuez tostada y un final limpio. Notas de cata: crema, orquídea y nuez tostada.\n\nEl oolong recompensa la paciencia, así que infúndelo a una temperatura más baja y disfruta varias infusiones del mismo sobre. Es un buen té para tomar despacio después de una comida. Infusiona a 195 grados durante 4 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "crema",
+                  "orquídea",
+                  "nuez tostada"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Oolong"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "50 unidades"
+              }
+            ]
+          }
         ]
       },
       {
@@ -82,6 +349,97 @@
           {
             "priceBookId": "guest",
             "regular": 45
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "cream",
+              "orchid",
+              "toasted nut"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Oolong"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Oolong Lechoso, 100 unidades",
+            "shortDescription": "Un oolong cremoso con notas de orquídea y nuez tostada.",
+            "description": "Oolong Lechoso es un oolong de tostado ligero con una textura cremosa natural y un aroma a orquídea. La taza es redonda y mantecosa, con dulzor a nuez tostada y un final limpio. Notas de cata: crema, orquídea y nuez tostada.\n\nEl oolong recompensa la paciencia, así que infúndelo a una temperatura más baja y disfruta varias infusiones del mismo sobre. Es un buen té para tomar despacio después de una comida. Infusiona a 195 grados durante 4 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "crema",
+                  "orquídea",
+                  "nuez tostada"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Oolong"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "100 unidades"
+              }
+            ]
           }
         ]
       }

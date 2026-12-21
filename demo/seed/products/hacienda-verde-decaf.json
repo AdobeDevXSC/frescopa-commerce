@@ -18,6 +18,147 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Medium"
+      },
+      {
+        "code": "origin_country",
+        "value": "Colombia"
+      },
+      {
+        "code": "origin_region",
+        "value": "Latin America"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "milk chocolate",
+          "caramel",
+          "red apple"
+        ]
+      },
+      {
+        "code": "flavor_profile",
+        "value": "Chocolate + Nut"
+      },
+      {
+        "code": "coffee_type",
+        "value": "Blend"
+      },
+      {
+        "code": "process",
+        "value": "Washed"
+      },
+      {
+        "code": "brew_method",
+        "values": [
+          "Drip",
+          "Pour-over",
+          "French press"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Decaf"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Descafeinado Hacienda Verde",
+        "shortDescription": "Un descafeinado suave con chocolate con leche, caramelo y manzana roja.",
+        "description": "Hacienda Verde es un café descafeinado de una sola región de Colombia, descafeinado con un delicado proceso al agua que protege el sabor. El resultado es una taza suave con chocolate con leche, caramelo y un toque de manzana roja. En la taza encontrarás chocolate con leche, caramelo y manzana roja, con cuerpo medio y acidez media.\n\nEl tostado medio conserva el dulzor para que el descafeinado nunca sepa plano ni a papel. Disfrútalo después de la cena o a cualquier hora, preparado exactamente como prepararías un café con cafeína. Se prepara como cualquier café con cafeína, así que usa tu método habitual: goteo, vertido manual o prensa francesa. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medio"
+          },
+          {
+            "code": "origin_country",
+            "value": "Colombia"
+          },
+          {
+            "code": "origin_region",
+            "value": "América Latina"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "chocolate con leche",
+              "caramelo",
+              "manzana roja"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nuez"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Mezcla"
+          },
+          {
+            "code": "process",
+            "value": "Lavado"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Goteo",
+              "Vertido manual",
+              "Prensa francesa"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Descafeinado"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "size",
@@ -65,6 +206,149 @@
             "priceBookId": "guest",
             "regular": 16.5
           }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Colombia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "milk chocolate",
+              "caramel",
+              "red apple"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Decaf"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Descafeinado Hacienda Verde, 12 oz, Grano entero",
+            "shortDescription": "Un descafeinado suave con chocolate con leche, caramelo y manzana roja.",
+            "description": "Hacienda Verde es un café descafeinado de una sola región de Colombia, descafeinado con un delicado proceso al agua que protege el sabor. El resultado es una taza suave con chocolate con leche, caramelo y un toque de manzana roja. En la taza encontrarás chocolate con leche, caramelo y manzana roja, con cuerpo medio y acidez media.\n\nEl tostado medio conserva el dulzor para que el descafeinado nunca sepa plano ni a papel. Disfrútalo después de la cena o a cualquier hora, preparado exactamente como prepararías un café con cafeína. Se prepara como cualquier café con cafeína, así que usa tu método habitual: goteo, vertido manual o prensa francesa. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Colombia"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "chocolate con leche",
+                  "caramelo",
+                  "manzana roja"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Descafeinado"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
+          }
         ]
       },
       {
@@ -80,6 +364,149 @@
           {
             "priceBookId": "guest",
             "regular": 16.5
+          }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Colombia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "milk chocolate",
+              "caramel",
+              "red apple"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Decaf"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Descafeinado Hacienda Verde, 12 oz, Goteo",
+            "shortDescription": "Un descafeinado suave con chocolate con leche, caramelo y manzana roja.",
+            "description": "Hacienda Verde es un café descafeinado de una sola región de Colombia, descafeinado con un delicado proceso al agua que protege el sabor. El resultado es una taza suave con chocolate con leche, caramelo y un toque de manzana roja. En la taza encontrarás chocolate con leche, caramelo y manzana roja, con cuerpo medio y acidez media.\n\nEl tostado medio conserva el dulzor para que el descafeinado nunca sepa plano ni a papel. Disfrútalo después de la cena o a cualquier hora, preparado exactamente como prepararías un café con cafeína. Se prepara como cualquier café con cafeína, así que usa tu método habitual: goteo, vertido manual o prensa francesa. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Colombia"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "chocolate con leche",
+                  "caramelo",
+                  "manzana roja"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Descafeinado"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "12 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -97,6 +524,149 @@
             "priceBookId": "guest",
             "regular": 38
           }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Colombia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "milk chocolate",
+              "caramel",
+              "red apple"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Decaf"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Descafeinado Hacienda Verde, 2 lb, Grano entero",
+            "shortDescription": "Un descafeinado suave con chocolate con leche, caramelo y manzana roja.",
+            "description": "Hacienda Verde es un café descafeinado de una sola región de Colombia, descafeinado con un delicado proceso al agua que protege el sabor. El resultado es una taza suave con chocolate con leche, caramelo y un toque de manzana roja. En la taza encontrarás chocolate con leche, caramelo y manzana roja, con cuerpo medio y acidez media.\n\nEl tostado medio conserva el dulzor para que el descafeinado nunca sepa plano ni a papel. Disfrútalo después de la cena o a cualquier hora, preparado exactamente como prepararías un café con cafeína. Se prepara como cualquier café con cafeína, así que usa tu método habitual: goteo, vertido manual o prensa francesa. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Colombia"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "chocolate con leche",
+                  "caramelo",
+                  "manzana roja"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Descafeinado"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
+          }
         ]
       },
       {
@@ -112,6 +682,149 @@
           {
             "priceBookId": "guest",
             "regular": 38
+          }
+        ],
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Colombia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Latin America"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "milk chocolate",
+              "caramel",
+              "red apple"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Chocolate + Nut"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Blend"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Decaf"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Descafeinado Hacienda Verde, 2 lb, Goteo",
+            "shortDescription": "Un descafeinado suave con chocolate con leche, caramelo y manzana roja.",
+            "description": "Hacienda Verde es un café descafeinado de una sola región de Colombia, descafeinado con un delicado proceso al agua que protege el sabor. El resultado es una taza suave con chocolate con leche, caramelo y un toque de manzana roja. En la taza encontrarás chocolate con leche, caramelo y manzana roja, con cuerpo medio y acidez media.\n\nEl tostado medio conserva el dulzor para que el descafeinado nunca sepa plano ni a papel. Disfrútalo después de la cena o a cualquier hora, preparado exactamente como prepararías un café con cafeína. Se prepara como cualquier café con cafeína, así que usa tu método habitual: goteo, vertido manual o prensa francesa. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Colombia"
+              },
+              {
+                "code": "origin_region",
+                "value": "América Latina"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "chocolate con leche",
+                  "caramelo",
+                  "manzana roja"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Chocolate + Nuez"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Mezcla"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Descafeinado"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       }

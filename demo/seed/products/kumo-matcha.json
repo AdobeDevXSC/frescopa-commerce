@@ -18,6 +18,91 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "New"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "umami",
+          "sweet greens",
+          "creamy"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "tea_type",
+        "value": "Matcha"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "true"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Matcha Kumo",
+        "shortDescription": "Un matcha molido en piedra con un final cremoso y dulce.",
+        "description": "Kumo es un matcha molido en piedra, hecho con hojas cultivadas a la sombra, de color verde intenso y un dulzor suave y cremoso. Tiene la profundidad sabrosa de las hojas frescas y nada de la aspereza de los grados más bajos. Notas de cata: umami, verdes dulces y cremoso.\n\nBate una cucharadita con dos onzas de agua a 175 grados hasta que haga espuma, o mézclala en un latte con leche espumada. La lata hermética conserva el color y el sabor frescos después de abrirla. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+        "category": "Té",
+        "attributes": [
+          {
+            "code": "flavor_notes",
+            "values": [
+              "umami",
+              "verdes dulces",
+              "cremoso"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Matcha"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Nuevo"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "size",
@@ -53,6 +138,97 @@
             "priceBookId": "guest",
             "regular": 22
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "umami",
+              "sweet greens",
+              "creamy"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Matcha"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Matcha Kumo, lata de 1 oz",
+            "shortDescription": "Un matcha molido en piedra con un final cremoso y dulce.",
+            "description": "Kumo es un matcha molido en piedra, hecho con hojas cultivadas a la sombra, de color verde intenso y un dulzor suave y cremoso. Tiene la profundidad sabrosa de las hojas frescas y nada de la aspereza de los grados más bajos. Notas de cata: umami, verdes dulces y cremoso.\n\nBate una cucharadita con dos onzas de agua a 175 grados hasta que haga espuma, o mézclala en un latte con leche espumada. La lata hermética conserva el color y el sabor frescos después de abrirla. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "umami",
+                  "verdes dulces",
+                  "cremoso"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Matcha"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "lata de 1 oz"
+              }
+            ]
+          }
         ]
       },
       {
@@ -68,6 +244,97 @@
             "priceBookId": "guest",
             "regular": 40
           }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "umami",
+              "sweet greens",
+              "creamy"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Matcha"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Matcha Kumo, lata de 2 oz",
+            "shortDescription": "Un matcha molido en piedra con un final cremoso y dulce.",
+            "description": "Kumo es un matcha molido en piedra, hecho con hojas cultivadas a la sombra, de color verde intenso y un dulzor suave y cremoso. Tiene la profundidad sabrosa de las hojas frescas y nada de la aspereza de los grados más bajos. Notas de cata: umami, verdes dulces y cremoso.\n\nBate una cucharadita con dos onzas de agua a 175 grados hasta que haga espuma, o mézclala en un latte con leche espumada. La lata hermética conserva el color y el sabor frescos después de abrirla. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "umami",
+                  "verdes dulces",
+                  "cremoso"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Matcha"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "lata de 2 oz"
+              }
+            ]
+          }
         ]
       },
       {
@@ -82,6 +349,97 @@
           {
             "priceBookId": "guest",
             "regular": 74
+          }
+        ],
+        "attributes": [
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "umami",
+              "sweet greens",
+              "creamy"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "tea_type",
+            "value": "Matcha"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Matcha Kumo, lata de 4 oz",
+            "shortDescription": "Un matcha molido en piedra con un final cremoso y dulce.",
+            "description": "Kumo es un matcha molido en piedra, hecho con hojas cultivadas a la sombra, de color verde intenso y un dulzor suave y cremoso. Tiene la profundidad sabrosa de las hojas frescas y nada de la aspereza de los grados más bajos. Notas de cata: umami, verdes dulces y cremoso.\n\nBate una cucharadita con dos onzas de agua a 175 grados hasta que haga espuma, o mézclala en un latte con leche espumada. La lata hermética conserva el color y el sabor frescos después de abrirla. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "umami",
+                  "verdes dulces",
+                  "cremoso"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "tea_type",
+                "value": "Matcha"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "lata de 4 oz"
+              }
+            ]
           }
         ]
       }

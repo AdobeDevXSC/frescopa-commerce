@@ -22,6 +22,153 @@
       {
         "code": "collection",
         "value": "Reserve"
+      },
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Medium"
+      },
+      {
+        "code": "origin_country",
+        "value": "Kenya"
+      },
+      {
+        "code": "origin_region",
+        "value": "Africa"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "blackcurrant",
+          "grapefruit",
+          "brown sugar"
+        ]
+      },
+      {
+        "code": "flavor_profile",
+        "value": "Citrus + Bright"
+      },
+      {
+        "code": "coffee_type",
+        "value": "Single origin"
+      },
+      {
+        "code": "process",
+        "value": "Washed"
+      },
+      {
+        "code": "certifications",
+        "value": "Direct trade"
+      },
+      {
+        "code": "brew_method",
+        "values": [
+          "Drip",
+          "Pour-over",
+          "French press"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "true"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Kenia Kiambu AA",
+        "shortDescription": "Un keniano jugoso con grosella negra, toronja y azúcar morena.",
+        "description": "Kiambu AA es un café keniano lavado, cultivado en suelo volcánico rojo cerca de Nairobi y clasificado por tamaño de grano. Espera grosella negra jugosa y toronja, suavizadas por un dulzor a azúcar morena que se queda en el final. En la taza encontrarás grosella negra, toronja y azúcar morena, con cuerpo medio y acidez alta.\n\nLo tostamos a un punto medio para equilibrar la acidez chispeante con el cuerpo. Luce vivo en vertido manual o en goteo, y la fruta se mantiene clara al enfriarse la taza. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medio"
+          },
+          {
+            "code": "origin_country",
+            "value": "Kenia"
+          },
+          {
+            "code": "origin_region",
+            "value": "África"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "grosella negra",
+              "toronja",
+              "azúcar morena"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Cítrico + Brillante"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Origen único"
+          },
+          {
+            "code": "process",
+            "value": "Lavado"
+          },
+          {
+            "code": "certifications",
+            "value": "Comercio directo"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Goteo",
+              "Vertido manual",
+              "Prensa francesa"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
       }
     ],
     "options": [
@@ -76,6 +223,163 @@
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Kenya"
+          },
+          {
+            "code": "origin_region",
+            "value": "Africa"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "blackcurrant",
+              "grapefruit",
+              "brown sugar"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Citrus + Bright"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Kenia Kiambu AA, 10 oz, Grano entero",
+            "shortDescription": "Un keniano jugoso con grosella negra, toronja y azúcar morena.",
+            "description": "Kiambu AA es un café keniano lavado, cultivado en suelo volcánico rojo cerca de Nairobi y clasificado por tamaño de grano. Espera grosella negra jugosa y toronja, suavizadas por un dulzor a azúcar morena que se queda en el final. En la taza encontrarás grosella negra, toronja y azúcar morena, con cuerpo medio y acidez alta.\n\nLo tostamos a un punto medio para equilibrar la acidez chispeante con el cuerpo. Luce vivo en vertido manual o en goteo, y la fruta se mantiene clara al enfriarse la taza. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Kenia"
+              },
+              {
+                "code": "origin_region",
+                "value": "África"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "grosella negra",
+                  "toronja",
+                  "azúcar morena"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Cítrico + Brillante"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "10 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -98,6 +402,163 @@
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Kenya"
+          },
+          {
+            "code": "origin_region",
+            "value": "Africa"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "blackcurrant",
+              "grapefruit",
+              "brown sugar"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Citrus + Bright"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Kenia Kiambu AA, 10 oz, Goteo",
+            "shortDescription": "Un keniano jugoso con grosella negra, toronja y azúcar morena.",
+            "description": "Kiambu AA es un café keniano lavado, cultivado en suelo volcánico rojo cerca de Nairobi y clasificado por tamaño de grano. Espera grosella negra jugosa y toronja, suavizadas por un dulzor a azúcar morena que se queda en el final. En la taza encontrarás grosella negra, toronja y azúcar morena, con cuerpo medio y acidez alta.\n\nLo tostamos a un punto medio para equilibrar la acidez chispeante con el cuerpo. Luce vivo en vertido manual o en goteo, y la fruta se mantiene clara al enfriarse la taza. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Kenia"
+              },
+              {
+                "code": "origin_region",
+                "value": "África"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "grosella negra",
+                  "toronja",
+                  "azúcar morena"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Cítrico + Brillante"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "10 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -120,6 +581,163 @@
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Kenya"
+          },
+          {
+            "code": "origin_region",
+            "value": "Africa"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "blackcurrant",
+              "grapefruit",
+              "brown sugar"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Citrus + Bright"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Kenia Kiambu AA, 2 lb, Grano entero",
+            "shortDescription": "Un keniano jugoso con grosella negra, toronja y azúcar morena.",
+            "description": "Kiambu AA es un café keniano lavado, cultivado en suelo volcánico rojo cerca de Nairobi y clasificado por tamaño de grano. Espera grosella negra jugosa y toronja, suavizadas por un dulzor a azúcar morena que se queda en el final. En la taza encontrarás grosella negra, toronja y azúcar morena, con cuerpo medio y acidez alta.\n\nLo tostamos a un punto medio para equilibrar la acidez chispeante con el cuerpo. Luce vivo en vertido manual o en goteo, y la fruta se mantiene clara al enfriarse la taza. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Kenia"
+              },
+              {
+                "code": "origin_region",
+                "value": "África"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "grosella negra",
+                  "toronja",
+                  "azúcar morena"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Cítrico + Brillante"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -142,6 +760,163 @@
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Medium"
+          },
+          {
+            "code": "origin_country",
+            "value": "Kenya"
+          },
+          {
+            "code": "origin_region",
+            "value": "Africa"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "blackcurrant",
+              "grapefruit",
+              "brown sugar"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Citrus + Bright"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Washed"
+          },
+          {
+            "code": "certifications",
+            "value": "Direct trade"
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Drip",
+              "Pour-over",
+              "French press"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Kenia Kiambu AA, 2 lb, Goteo",
+            "shortDescription": "Un keniano jugoso con grosella negra, toronja y azúcar morena.",
+            "description": "Kiambu AA es un café keniano lavado, cultivado en suelo volcánico rojo cerca de Nairobi y clasificado por tamaño de grano. Espera grosella negra jugosa y toronja, suavizadas por un dulzor a azúcar morena que se queda en el final. En la taza encontrarás grosella negra, toronja y azúcar morena, con cuerpo medio y acidez alta.\n\nLo tostamos a un punto medio para equilibrar la acidez chispeante con el cuerpo. Luce vivo en vertido manual o en goteo, y la fruta se mantiene clara al enfriarse la taza. Funciona muy bien en cafetera de goteo, por vertido manual o en prensa francesa, y resiste bien la leche. Guarda la bolsa cerrada a temperatura ambiente, lejos de la luz, y consúmela dentro de las semanas siguientes a su apertura.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Medio"
+              },
+              {
+                "code": "origin_country",
+                "value": "Kenia"
+              },
+              {
+                "code": "origin_region",
+                "value": "África"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "grosella negra",
+                  "toronja",
+                  "azúcar morena"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Cítrico + Brillante"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Lavado"
+              },
+              {
+                "code": "certifications",
+                "value": "Comercio directo"
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Goteo",
+                  "Vertido manual",
+                  "Prensa francesa"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       }

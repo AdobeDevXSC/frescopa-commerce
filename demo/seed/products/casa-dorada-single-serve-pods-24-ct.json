@@ -23,6 +23,99 @@
         "priceBookId": "guest",
         "regular": 17.5
       }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Medium"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "caramel",
+          "toasted almond",
+          "cocoa"
+        ]
+      },
+      {
+        "code": "coffee_type",
+        "value": "Blend"
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Cápsulas individuales Casa Dorada, 24 unidades",
+        "shortDescription": "Veinticuatro cápsulas Casa Dorada para cafeteras de porción individual.",
+        "description": "Estas cápsulas individuales contienen la misma mezcla Casa Dorada que nuestra bolsa de grano entero, molida y sellada para una taza rápida. Se ajustan a la mayoría de las cafeteras de porción individual y preparan una taza equilibrada con caramelo y cacao. Cada paquete es de 24 uds. Mantenemos la lista de ingredientes corta y las recetas sencillas, para que puedas saborear lo que hay en el paquete.\n\nCada caja trae veinticuatro cápsulas, y cada una se llena con nitrógeno para proteger el sabor. Las cápsulas son de plástico reciclable, y el café se tuesta y se empaca el mismo día. Elaborado en lotes pequeños para Frescopa y empacado para conservarse fresco en el estante. Guárdalo en un lugar fresco y seco y consúmelo antes de la fecha impresa en el paquete.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Medio"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "caramelo",
+              "almendra tostada",
+              "cacao"
+            ]
+          },
+          {
+            "code": "coffee_type",
+            "value": "Mezcla"
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
+      }
     ]
   }
 }

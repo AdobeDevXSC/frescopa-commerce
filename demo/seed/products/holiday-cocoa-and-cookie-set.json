@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 36
       }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Seasonal"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Set de chocolate caliente y galletas de fiestas",
+        "shortDescription": "Chocolate caliente oscuro, biscotti de almendra y palitos de azúcar en una caja de regalo.",
+        "description": "Este set combina nuestra mezcla de chocolate caliente oscuro con una caja de biscotti de almendra y un paquete de palitos de azúcar morena. Está hecho para tardes frías y una cocina cálida. Este set tiene el tamaño justo para caber en un sobre estándar, así que se envía rápido y llega en buen estado.\n\nTodo llega en una caja de regalo reutilizable con un listón, listo para entregar. La mezcla de chocolate rinde unas dieciséis tazas, y tanto los biscotti como el chocolate se hacen sin sabores artificiales. Todo se empaca a mano y se envía en materiales reciclables, y los mensajes de regalo son gratis al pagar.",
+        "category": "Regalos",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "De temporada"
+          }
+        ]
+      }
     ]
   }
 }

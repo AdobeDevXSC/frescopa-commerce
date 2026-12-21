@@ -11,6 +11,7 @@
     "brand": "Frescopa",
     "shortDescription": "Three 4 oz bags of our best-loved coffees in a gift box.",
     "description": "The Coffee Discovery Sampler holds three four-ounce bags of our most loved coffees: Casa Dorada, Alba Morning Blend, and Noche Buena Dark Roast. It is the easiest way to find your favorite roast. This set is sized to fit a standard mailer, so it ships quickly and arrives in good shape.\n\nEach bag is packed fresh and comes with a tasting card that describes the coffee and suggests how to brew it. The set ships in a gift box and is ready to give. Everything is packed by hand and shipped in recyclable materials, and gift messages are free at checkout.",
+    "featured": true,
     "images": [
       {
         "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a16927e7-e4ce-468d-8d7c-006a16951558",
@@ -22,6 +23,59 @@
       {
         "priceBookId": "guest",
         "regular": 34
+      }
+    ],
+    "attributes": [
+      {
+        "code": "badge",
+        "value": "Best seller"
+      },
+      {
+        "code": "is_featured",
+        "value": "true"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "true"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Muestrario de café, 3 x 4 oz",
+        "shortDescription": "Tres bolsas de 4 oz de nuestros cafés favoritos en una caja de regalo.",
+        "description": "El Muestrario de café trae tres bolsas de cuatro onzas de nuestros cafés más queridos: Casa Dorada, Mezcla Alba Matutina y Tostado Oscuro Noche Buena. Es la manera más fácil de encontrar tu tostado favorito. Este set tiene el tamaño justo para caber en un sobre estándar, así que se envía rápido y llega en buen estado.\n\nCada bolsa se empaca fresca y viene con una tarjeta de cata que describe el café y sugiere cómo prepararlo. El set se envía en una caja de regalo y está listo para obsequiar. Todo se empaca a mano y se envía en materiales reciclables, y los mensajes de regalo son gratis al pagar.",
+        "category": "Regalos",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "true"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "true"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          },
+          {
+            "code": "badge",
+            "value": "Más vendido"
+          }
+        ]
       }
     ]
   }

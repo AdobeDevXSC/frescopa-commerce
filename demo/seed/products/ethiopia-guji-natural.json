@@ -22,6 +22,157 @@
       {
         "code": "collection",
         "value": "Reserve"
+      },
+      {
+        "code": "badge",
+        "value": "Black Friday"
+      },
+      {
+        "code": "roast_level",
+        "value": "Light"
+      },
+      {
+        "code": "origin_country",
+        "value": "Ethiopia"
+      },
+      {
+        "code": "origin_region",
+        "value": "Africa"
+      },
+      {
+        "code": "flavor_notes",
+        "values": [
+          "blueberry",
+          "jasmine",
+          "wild honey"
+        ]
+      },
+      {
+        "code": "flavor_profile",
+        "value": "Fruit + Floral"
+      },
+      {
+        "code": "coffee_type",
+        "value": "Single origin"
+      },
+      {
+        "code": "process",
+        "value": "Natural"
+      },
+      {
+        "code": "certifications",
+        "values": [
+          "Organic",
+          "Direct trade"
+        ]
+      },
+      {
+        "code": "brew_method",
+        "values": [
+          "Pour-over",
+          "Drip"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Regular"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "true"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "true"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Etiopía Guji Natural",
+        "shortDescription": "Un natural afrutado con arándano, jazmín y miel silvestre.",
+        "description": "Este lote viene de pequeños productores de la zona de Guji, en el sur de Etiopía, donde las cerezas se secan enteras sobre camas elevadas. Ese proceso natural crea un dulzor a mermelada, con arándano, jazmín y miel silvestre al frente de la taza. Entre las notas de cata destacan arándano, jazmín y miel silvestre, con cuerpo ligero y acidez alta.\n\nLo tostamos claro para proteger el carácter frutal y floral, y catamos cada lote antes de enviarlo. Es un café para preparar despacio y probar con atención, mejor por vertido manual con agua justo por debajo del punto de ebullición. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+        "category": "Café",
+        "attributes": [
+          {
+            "code": "roast_level",
+            "value": "Claro"
+          },
+          {
+            "code": "origin_country",
+            "value": "Etiopía"
+          },
+          {
+            "code": "origin_region",
+            "value": "África"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "arándano",
+              "jazmín",
+              "miel silvestre"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruta + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Origen único"
+          },
+          {
+            "code": "process",
+            "value": "Natural"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Orgánico",
+              "Comercio directo"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Vertido manual",
+              "Goteo"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          },
+          {
+            "code": "badge",
+            "value": "Black Friday"
+          }
+        ]
       }
     ],
     "options": [
@@ -69,13 +220,178 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 24
+            "regular": 24,
+            "salePrice": 21.6,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 10
           }
         ],
         "attributes": [
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "value": "Ethiopia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Africa"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "blueberry",
+              "jasmine",
+              "wild honey"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Natural"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Direct trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Etiopía Guji Natural, 10 oz, Grano entero",
+            "shortDescription": "Un natural afrutado con arándano, jazmín y miel silvestre.",
+            "description": "Este lote viene de pequeños productores de la zona de Guji, en el sur de Etiopía, donde las cerezas se secan enteras sobre camas elevadas. Ese proceso natural crea un dulzor a mermelada, con arándano, jazmín y miel silvestre al frente de la taza. Entre las notas de cata destacan arándano, jazmín y miel silvestre, con cuerpo ligero y acidez alta.\n\nLo tostamos claro para proteger el carácter frutal y floral, y catamos cada lote antes de enviarlo. Es un café para preparar despacio y probar con atención, mejor por vertido manual con agua justo por debajo del punto de ebullición. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Etiopía"
+              },
+              {
+                "code": "origin_region",
+                "value": "África"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "arándano",
+                  "jazmín",
+                  "miel silvestre"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Natural"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio directo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "10 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -91,13 +407,178 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 24
+            "regular": 24,
+            "salePrice": 21.6,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 10
           }
         ],
         "attributes": [
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "value": "Ethiopia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Africa"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "blueberry",
+              "jasmine",
+              "wild honey"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Natural"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Direct trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Etiopía Guji Natural, 10 oz, Goteo",
+            "shortDescription": "Un natural afrutado con arándano, jazmín y miel silvestre.",
+            "description": "Este lote viene de pequeños productores de la zona de Guji, en el sur de Etiopía, donde las cerezas se secan enteras sobre camas elevadas. Ese proceso natural crea un dulzor a mermelada, con arándano, jazmín y miel silvestre al frente de la taza. Entre las notas de cata destacan arándano, jazmín y miel silvestre, con cuerpo ligero y acidez alta.\n\nLo tostamos claro para proteger el carácter frutal y floral, y catamos cada lote antes de enviarlo. Es un café para preparar despacio y probar con atención, mejor por vertido manual con agua justo por debajo del punto de ebullición. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Etiopía"
+              },
+              {
+                "code": "origin_region",
+                "value": "África"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "arándano",
+                  "jazmín",
+                  "miel silvestre"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Natural"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio directo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "10 oz"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       },
@@ -113,13 +594,178 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 58
+            "regular": 58,
+            "salePrice": 46.4,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 20
           }
         ],
         "attributes": [
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "value": "Ethiopia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Africa"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "blueberry",
+              "jasmine",
+              "wild honey"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Natural"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Direct trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Etiopía Guji Natural, 2 lb, Grano entero",
+            "shortDescription": "Un natural afrutado con arándano, jazmín y miel silvestre.",
+            "description": "Este lote viene de pequeños productores de la zona de Guji, en el sur de Etiopía, donde las cerezas se secan enteras sobre camas elevadas. Ese proceso natural crea un dulzor a mermelada, con arándano, jazmín y miel silvestre al frente de la taza. Entre las notas de cata destacan arándano, jazmín y miel silvestre, con cuerpo ligero y acidez alta.\n\nLo tostamos claro para proteger el carácter frutal y floral, y catamos cada lote antes de enviarlo. Es un café para preparar despacio y probar con atención, mejor por vertido manual con agua justo por debajo del punto de ebullición. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Etiopía"
+              },
+              {
+                "code": "origin_region",
+                "value": "África"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "arándano",
+                  "jazmín",
+                  "miel silvestre"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Natural"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio directo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Grano entero"
+              }
+            ]
           }
         ]
       },
@@ -135,13 +781,178 @@
         "prices": [
           {
             "priceBookId": "guest",
-            "regular": 58
+            "regular": 58,
+            "salePrice": 46.4,
+            "saleStart": "2026-11-16",
+            "saleEnd": "2026-12-31",
+            "discountPct": 20
           }
         ],
         "attributes": [
           {
             "code": "collection",
             "value": "Reserve"
+          },
+          {
+            "code": "badge",
+            "value": "New"
+          },
+          {
+            "code": "roast_level",
+            "value": "Light"
+          },
+          {
+            "code": "origin_country",
+            "value": "Ethiopia"
+          },
+          {
+            "code": "origin_region",
+            "value": "Africa"
+          },
+          {
+            "code": "flavor_notes",
+            "values": [
+              "blueberry",
+              "jasmine",
+              "wild honey"
+            ]
+          },
+          {
+            "code": "flavor_profile",
+            "value": "Fruit + Floral"
+          },
+          {
+            "code": "coffee_type",
+            "value": "Single origin"
+          },
+          {
+            "code": "process",
+            "value": "Natural"
+          },
+          {
+            "code": "certifications",
+            "values": [
+              "Organic",
+              "Direct trade"
+            ]
+          },
+          {
+            "code": "brew_method",
+            "values": [
+              "Pour-over",
+              "Drip"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Regular"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "true"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "true"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Etiopía Guji Natural, 2 lb, Goteo",
+            "shortDescription": "Un natural afrutado con arándano, jazmín y miel silvestre.",
+            "description": "Este lote viene de pequeños productores de la zona de Guji, en el sur de Etiopía, donde las cerezas se secan enteras sobre camas elevadas. Ese proceso natural crea un dulzor a mermelada, con arándano, jazmín y miel silvestre al frente de la taza. Entre las notas de cata destacan arándano, jazmín y miel silvestre, con cuerpo ligero y acidez alta.\n\nLo tostamos claro para proteger el carácter frutal y floral, y catamos cada lote antes de enviarlo. Es un café para preparar despacio y probar con atención, mejor por vertido manual con agua justo por debajo del punto de ebullición. Luce en una preparación por vertido manual o por goteo con agua justo por debajo del punto de ebullición, y el tostado claro mantiene nítidas las notas delicadas. Para una taza más fresca, mantén la bolsa bien cerrada y úsala en las tres semanas posteriores a abrirla.",
+            "category": "Café",
+            "attributes": [
+              {
+                "code": "roast_level",
+                "value": "Claro"
+              },
+              {
+                "code": "origin_country",
+                "value": "Etiopía"
+              },
+              {
+                "code": "origin_region",
+                "value": "África"
+              },
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "arándano",
+                  "jazmín",
+                  "miel silvestre"
+                ]
+              },
+              {
+                "code": "flavor_profile",
+                "value": "Fruta + Floral"
+              },
+              {
+                "code": "coffee_type",
+                "value": "Origen único"
+              },
+              {
+                "code": "process",
+                "value": "Natural"
+              },
+              {
+                "code": "certifications",
+                "values": [
+                  "Orgánico",
+                  "Comercio directo"
+                ]
+              },
+              {
+                "code": "brew_method",
+                "values": [
+                  "Vertido manual",
+                  "Goteo"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Regular"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "true"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "true"
+              },
+              {
+                "code": "badge",
+                "value": "Nuevo"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "size",
+                "label": "2 lb"
+              },
+              {
+                "code": "grind",
+                "label": "Goteo"
+              }
+            ]
           }
         ]
       }

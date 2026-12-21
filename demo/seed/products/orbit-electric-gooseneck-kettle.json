@@ -18,6 +18,59 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Electric kettle"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Tetera eléctrica de cuello de cisne Orbit",
+        "shortDescription": "Una tetera eléctrica de precisión con cuello de cisne y temperatura variable.",
+        "description": "La tetera Orbit te da control exacto sobre el vertido con un pico de cuello de cisne delgado y un dial de temperatura de 140 a 212 grados. Una función de mantenimiento conserva el agua a la temperatura elegida durante una hora. Especificaciones: construcción de acero inoxidable, capacidad de 34 onzas, alimentación eléctrica. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nCalienta treinta y cuatro onzas completas en menos de cinco minutos y se apaga sola cuando se queda sin agua. Úsala para café por vertido manual, té o cualquier cosa que necesite agua caliente a una temperatura específica. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Tetera eléctrica"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "color",
@@ -57,6 +110,65 @@
             "regular": 79
           }
         ],
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Electric kettle"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Tetera eléctrica de cuello de cisne Orbit, Negro mate",
+            "shortDescription": "Una tetera eléctrica de precisión con cuello de cisne y temperatura variable.",
+            "description": "La tetera Orbit te da control exacto sobre el vertido con un pico de cuello de cisne delgado y un dial de temperatura de 140 a 212 grados. Una función de mantenimiento conserva el agua a la temperatura elegida durante una hora. Especificaciones: construcción de acero inoxidable, capacidad de 34 onzas, alimentación eléctrica. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nCalienta treinta y cuatro onzas completas en menos de cinco minutos y se apaga sola cuando se queda sin agua. Úsala para café por vertido manual, té o cualquier cosa que necesite agua caliente a una temperatura específica. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+            "category": "Equipo",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Tetera eléctrica"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Negro mate"
+              }
+            ]
+          }
+        ],
         "images": [
           {
             "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:05a1d2b4-0414-4ae6-a3b3-1bad7ad35823",
@@ -84,6 +196,65 @@
             "regular": 79
           }
         ],
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Electric kettle"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Tetera eléctrica de cuello de cisne Orbit, Acero cepillado",
+            "shortDescription": "Una tetera eléctrica de precisión con cuello de cisne y temperatura variable.",
+            "description": "La tetera Orbit te da control exacto sobre el vertido con un pico de cuello de cisne delgado y un dial de temperatura de 140 a 212 grados. Una función de mantenimiento conserva el agua a la temperatura elegida durante una hora. Especificaciones: construcción de acero inoxidable, capacidad de 34 onzas, alimentación eléctrica. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nCalienta treinta y cuatro onzas completas en menos de cinco minutos y se apaga sola cuando se queda sin agua. Úsala para café por vertido manual, té o cualquier cosa que necesite agua caliente a una temperatura específica. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+            "category": "Equipo",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Tetera eléctrica"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Acero cepillado"
+              }
+            ]
+          }
+        ],
         "images": [
           {
             "url": "https://delivery-p127526-e1367718.adobeaemcloud.com/adobe/assets/urn:aaid:aem:14b7a9ce-d2e6-4470-b40f-688729ca0ad3",
@@ -109,6 +280,65 @@
           {
             "priceBookId": "guest",
             "regular": 79
+          }
+        ],
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Electric kettle"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Tetera eléctrica de cuello de cisne Orbit, Crema",
+            "shortDescription": "Una tetera eléctrica de precisión con cuello de cisne y temperatura variable.",
+            "description": "La tetera Orbit te da control exacto sobre el vertido con un pico de cuello de cisne delgado y un dial de temperatura de 140 a 212 grados. Una función de mantenimiento conserva el agua a la temperatura elegida durante una hora. Especificaciones: construcción de acero inoxidable, capacidad de 34 onzas, alimentación eléctrica. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nCalienta treinta y cuatro onzas completas en menos de cinco minutos y se apaga sola cuando se queda sin agua. Úsala para café por vertido manual, té o cualquier cosa que necesite agua caliente a una temperatura específica. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+            "category": "Equipo",
+            "attributes": [
+              {
+                "code": "equipment_type",
+                "value": "Tetera eléctrica"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "color",
+                "label": "Crema"
+              }
+            ]
           }
         ],
         "images": [

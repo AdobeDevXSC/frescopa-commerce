@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 52
       }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "French press"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Prensa francesa de acero inoxidable Brewlane de 34 oz",
+        "shortDescription": "Una prensa francesa de acero inoxidable de doble pared, resistente.",
+        "description": "Esta prensa francesa de acero inoxidable de doble pared mantiene el café caliente mucho después de prepararlo y sobrevive a caídas que romperían una jarra de vidrio. El acabado mate resiste las huellas y es fácil de limpiar. Especificaciones: construcción de acero inoxidable, capacidad de 34 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nPrepara treinta y cuatro onzas y usa el mismo émbolo de malla fina que nuestra prensa de vidrio. Es una buena opción para acampar, viajar y cocinas ajetreadas donde la durabilidad importa. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 24 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Prensa francesa"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

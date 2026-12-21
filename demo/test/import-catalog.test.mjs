@@ -16,12 +16,46 @@ test('parsePrice: blank is missing, numbers and $ prefix parse, junk throws', ()
   assert.throws(() => parsePrice('abc'), /Invalid price/);
 });
 
-test('full catalog yields 60 documents: 23 configurable and 37 simple', () => {
+test('full catalog yields 58 documents: 23 configurable and 35 simple', () => {
   const { products, missingPrices } = buildProducts(rows, opts);
-  assert.equal(products.length, 60);
+  assert.equal(products.length, 58);
   assert.equal(products.filter((p) => p.doc.data.variants).length, 23);
-  assert.equal(products.reduce((n, p) => n + (p.doc.data.variants?.length || 1), 0), 127);
-  assert.equal(missingPrices.length, 127);
+  assert.equal(products.reduce((n, p) => n + (p.doc.data.variants?.length || 1), 0), 125);
+  assert.equal(missingPrices.length, 125);
+});
+
+const master = parseCsv(fs.readFileSync(path.join(dir, 'products-master.csv'), 'utf8'));
+const withMaster = () => buildProducts(rows, { ...opts, master });
+const find = (products, sku) => products.find((p) => p.doc.data.sku === sku).doc.data;
+
+test('master: pipe-delimited cells become multi-value attributes', () => {
+  const d = find(withMaster().products, 'FRE-COF-CD');
+  const attr = (code) => d.attributes.find((a) => a.code === code);
+  assert.deepEqual(attr('origin_country').values, ['Colombia', 'Brazil']);
+  assert.equal(attr('roast_level').value, 'Medium');
+  assert.equal(attr('on_sale').value, 'true');
+  assert.equal(d.attributes.some((a) => a.code === 'tea_type'), false);
+});
+
+test('master: sale fields land on the priced SKUs, parents stay unpriced', () => {
+  const { products } = withMaster();
+  const parent = find(products, 'FRE-COF-CD');
+  assert.equal(parent.prices, undefined);
+  const sale = parent.variants.map((v) => v.prices[0]).filter((p) => p.salePrice !== undefined);
+  assert.equal(sale.length, 6);
+  assert.deepEqual(
+    [sale[0].saleStart, sale[0].saleEnd, sale[0].discountPct],
+    ['2026-11-16', '2026-12-31', 15],
+  );
+});
+
+test('master: es-US localizations carry Spanish text and option labels', () => {
+  const d = find(withMaster().products, 'FRE-COF-CD');
+  const loc = d.localizations.find((l) => l.locale === 'es-US');
+  assert.equal(loc.category, 'Café');
+  assert.ok(loc.attributes.some((a) => a.code === 'roast_level' && a.value === 'Medio'));
+  const v = d.variants.find((x) => x.sku === 'FRE-COF-CD-12-WB');
+  assert.deepEqual(v.localizations[0].optionLabels, [{ code: 'size', label: '12 oz' }, { code: 'grind', label: 'Grano entero' }]);
 });
 
 test('configurable coffee has size and grind options and unique variants', () => {

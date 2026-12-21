@@ -18,6 +18,83 @@
         "role": "BASE"
       }
     ],
+    "attributes": [
+      {
+        "code": "flavor_notes",
+        "values": [
+          "honey",
+          "apple",
+          "soft floral"
+        ]
+      },
+      {
+        "code": "caffeine_level",
+        "value": "Caffeine-free"
+      },
+      {
+        "code": "tea_type",
+        "value": "Herbal"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Infusión de Manzanilla y Miel",
+        "shortDescription": "Una infusión sin cafeína con manzanilla, manzana y miel.",
+        "description": "Manzanilla y Miel es una mezcla herbal sin cafeína de flores de manzanilla enteras y un poco de hierba limón, con un suave dulzor a miel. Sabe a manzana y a flores delicadas, y calma sin resultar insípida. Notas de cata: miel, manzana y floral suave.\n\nMantenemos las flores enteras y las secamos lentamente para conservar el aroma. Déjala infusionar tapada para que los aceites se queden en la taza, y tómala por la noche cuando quieras algo caliente y tranquilo. Infusiona a 208 grados durante 5 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+        "category": "Té",
+        "attributes": [
+          {
+            "code": "flavor_notes",
+            "values": [
+              "miel",
+              "manzana",
+              "floral suave"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Sin cafeína"
+          },
+          {
+            "code": "tea_type",
+            "value": "Herbal"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
+    ],
     "options": [
       {
         "code": "pack",
@@ -53,6 +130,89 @@
             "priceBookId": "guest",
             "regular": 10
           }
+        ],
+        "attributes": [
+          {
+            "code": "flavor_notes",
+            "values": [
+              "honey",
+              "apple",
+              "soft floral"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Caffeine-free"
+          },
+          {
+            "code": "tea_type",
+            "value": "Herbal"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Infusión de Manzanilla y Miel, 20 unidades",
+            "shortDescription": "Una infusión sin cafeína con manzanilla, manzana y miel.",
+            "description": "Manzanilla y Miel es una mezcla herbal sin cafeína de flores de manzanilla enteras y un poco de hierba limón, con un suave dulzor a miel. Sabe a manzana y a flores delicadas, y calma sin resultar insípida. Notas de cata: miel, manzana y floral suave.\n\nMantenemos las flores enteras y las secamos lentamente para conservar el aroma. Déjala infusionar tapada para que los aceites se queden en la taza, y tómala por la noche cuando quieras algo caliente y tranquilo. Infusiona a 208 grados durante 5 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "miel",
+                  "manzana",
+                  "floral suave"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Sin cafeína"
+              },
+              {
+                "code": "tea_type",
+                "value": "Herbal"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "20 unidades"
+              }
+            ]
+          }
         ]
       },
       {
@@ -68,6 +228,89 @@
             "priceBookId": "guest",
             "regular": 22
           }
+        ],
+        "attributes": [
+          {
+            "code": "flavor_notes",
+            "values": [
+              "honey",
+              "apple",
+              "soft floral"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Caffeine-free"
+          },
+          {
+            "code": "tea_type",
+            "value": "Herbal"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Infusión de Manzanilla y Miel, 50 unidades",
+            "shortDescription": "Una infusión sin cafeína con manzanilla, manzana y miel.",
+            "description": "Manzanilla y Miel es una mezcla herbal sin cafeína de flores de manzanilla enteras y un poco de hierba limón, con un suave dulzor a miel. Sabe a manzana y a flores delicadas, y calma sin resultar insípida. Notas de cata: miel, manzana y floral suave.\n\nMantenemos las flores enteras y las secamos lentamente para conservar el aroma. Déjala infusionar tapada para que los aceites se queden en la taza, y tómala por la noche cuando quieras algo caliente y tranquilo. Infusiona a 208 grados durante 5 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "miel",
+                  "manzana",
+                  "floral suave"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Sin cafeína"
+              },
+              {
+                "code": "tea_type",
+                "value": "Herbal"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "50 unidades"
+              }
+            ]
+          }
         ]
       },
       {
@@ -82,6 +325,89 @@
           {
             "priceBookId": "guest",
             "regular": 38
+          }
+        ],
+        "attributes": [
+          {
+            "code": "flavor_notes",
+            "values": [
+              "honey",
+              "apple",
+              "soft floral"
+            ]
+          },
+          {
+            "code": "caffeine_level",
+            "value": "Caffeine-free"
+          },
+          {
+            "code": "tea_type",
+            "value": "Herbal"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ],
+        "localizations": [
+          {
+            "locale": "es-US",
+            "name": "Infusión de Manzanilla y Miel, 100 unidades",
+            "shortDescription": "Una infusión sin cafeína con manzanilla, manzana y miel.",
+            "description": "Manzanilla y Miel es una mezcla herbal sin cafeína de flores de manzanilla enteras y un poco de hierba limón, con un suave dulzor a miel. Sabe a manzana y a flores delicadas, y calma sin resultar insípida. Notas de cata: miel, manzana y floral suave.\n\nMantenemos las flores enteras y las secamos lentamente para conservar el aroma. Déjala infusionar tapada para que los aceites se queden en la taza, y tómala por la noche cuando quieras algo caliente y tranquilo. Infusiona a 208 grados durante 5 minutos. Guárdalo bien cerrado en un lugar fresco y seco, lejos de la luz y de olores fuertes; cada caja se envía en empaque reciclable.",
+            "category": "Té",
+            "attributes": [
+              {
+                "code": "flavor_notes",
+                "values": [
+                  "miel",
+                  "manzana",
+                  "floral suave"
+                ]
+              },
+              {
+                "code": "caffeine_level",
+                "value": "Sin cafeína"
+              },
+              {
+                "code": "tea_type",
+                "value": "Herbal"
+              },
+              {
+                "code": "is_featured",
+                "value": "false"
+              },
+              {
+                "code": "is_new",
+                "value": "false"
+              },
+              {
+                "code": "is_best_seller",
+                "value": "false"
+              },
+              {
+                "code": "on_sale",
+                "value": "false"
+              }
+            ],
+            "optionLabels": [
+              {
+                "code": "pack",
+                "label": "100 unidades"
+              }
+            ]
           }
         ]
       }

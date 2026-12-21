@@ -23,6 +23,51 @@
         "priceBookId": "guest",
         "regular": 24
       }
+    ],
+    "attributes": [
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Muestrario de té, 36 sobres",
+        "shortDescription": "Treinta y seis sobres de seis tés diferentes.",
+        "description": "El Muestrario de té trae treinta y seis sobres de seis tés: verde, negro, chai, herbal, oolong y un segundo verde. Es una manera tranquila de explorar lo que te gusta. Este set tiene el tamaño justo para caber en un sobre estándar, así que se envía rápido y llega en buen estado.\n\nCada sobre está sellado para conservar la frescura, y la caja incluye una guía de infusión con tiempos y temperaturas. Es un detalle ideal para amantes del té y principiantes curiosos. Todo se empaca a mano y se envía en materiales reciclables, y los mensajes de regalo son gratis al pagar.",
+        "category": "Regalos",
+        "attributes": [
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }

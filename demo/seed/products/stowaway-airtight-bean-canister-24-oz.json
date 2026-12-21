@@ -23,6 +23,59 @@
         "priceBookId": "guest",
         "regular": 26
       }
+    ],
+    "attributes": [
+      {
+        "code": "equipment_type",
+        "value": "Storage canister"
+      },
+      {
+        "code": "is_featured",
+        "value": "false"
+      },
+      {
+        "code": "is_new",
+        "value": "false"
+      },
+      {
+        "code": "is_best_seller",
+        "value": "false"
+      },
+      {
+        "code": "on_sale",
+        "value": "false"
+      }
+    ],
+    "localizations": [
+      {
+        "locale": "es-US",
+        "name": "Contenedor hermético Stowaway para granos, 24 oz",
+        "shortDescription": "Un contenedor hermético que bloquea la luz para granos enteros.",
+        "description": "El contenedor Stowaway conserva los granos frescos con una junta de silicona, una tapa de acero con cierre y un cuerpo opaco que bloquea la luz. Una válvula de una sola vía deja salir el gas sin dejar entrar el aire. Especificaciones: construcción de acero inoxidable, capacidad de 24 onzas. Se diseñó para años de uso diario y para lucir bien en un estante abierto o sobre la encimera.\n\nTiene capacidad para veinticuatro onzas completas, aproximadamente dos bolsas estándar, y se apila con orden en un estante o en la encimera. Límpialo con un paño húmedo y déjalo secar por completo antes de volver a llenarlo. Cada pieza de Frescopa se prueba en nuestra propia cocina antes de entrar al catálogo, y la garantía de 12 meses cubre defectos de fabricación.",
+        "category": "Equipo",
+        "attributes": [
+          {
+            "code": "equipment_type",
+            "value": "Contenedor de almacenamiento"
+          },
+          {
+            "code": "is_featured",
+            "value": "false"
+          },
+          {
+            "code": "is_new",
+            "value": "false"
+          },
+          {
+            "code": "is_best_seller",
+            "value": "false"
+          },
+          {
+            "code": "on_sale",
+            "value": "false"
+          }
+        ]
+      }
     ]
   }
 }
