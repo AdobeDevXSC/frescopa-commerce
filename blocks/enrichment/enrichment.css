@@ -1,0 +1,4 @@
+/* The block only fetches fragments and removes itself; it renders nothing. */
+.enrichment-wrapper {
+  display: none;
+}
