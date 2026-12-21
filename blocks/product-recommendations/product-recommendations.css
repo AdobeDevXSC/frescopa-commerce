@@ -55,9 +55,3 @@
     margin: 0;
     scroll-snap-align: start;
 }
-
-.footer__wrapper {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-}
