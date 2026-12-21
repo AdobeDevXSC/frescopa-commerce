@@ -117,6 +117,8 @@ function toFeedVariant(parent, variant, ctx, locale) {
   });
   out.attributes = [...(out.attributes || []), ...optionAttrs];
   out.links = [{ type: 'VARIANT_OF', sku: prefixed(ctx.settings.skuPrefix, parent.sku) }];
+  // An empty visibleIn keeps the variant out of listings and search; it is reached through its parent.
+  out.visibleIn = [];
   return out;
 }
 
