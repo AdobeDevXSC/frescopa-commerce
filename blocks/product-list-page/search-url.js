@@ -23,7 +23,7 @@ function parseSort(sortParam) {
  * @param {string} [filterParam] - Pipe-separated filters, e.g. "color:blue|price:0-100"
  * @returns {Array<{ attribute: string, in?: string[], range?: { from: number, to: number } }>}
  */
-function parseFilter(filterParam) {
+export function parseFilter(filterParam) {
   if (!filterParam) return [];
 
   const decodedParam = decodeURIComponent(filterParam);

@@ -12,7 +12,7 @@ import { events } from '@dropins/tools/event-bus.js';
 // AEM
 import { readBlockConfig } from '../../scripts/aem.js';
 import { fetchPlaceholders, getProductLink } from '../../scripts/commerce.js';
-import { getSearchStateFromUrl, applySearchStateToUrl } from './search-url.js';
+import { getSearchStateFromUrl, applySearchStateToUrl, parseFilter } from './search-url.js';
 
 // Initializers
 import '../../scripts/initializers/search.js';
@@ -55,6 +55,9 @@ export default async function decorate(block) {
   // Default visibility filter for all of our requests
   const visibilityFilter = { attribute: 'visibility', in: ['Search', 'Catalog, Search'] };
   const userFilters = searchState.filter.filter((f) => f.attribute !== 'visibility');
+  // Fixed filters authored on the page, same syntax as the URL `filter` param
+  // (e.g. `roast_level:Dark|certifications:Organic,Fair trade`)
+  const pageFilters = parseFilter(config.filter);
 
   // Normalize URL (e.g. pipe-separated filter values)
   const normalizedUrl = new URL(window.location.href);
@@ -75,6 +78,7 @@ export default async function decorate(block) {
       sort: searchState?.sort?.length ? searchState.sort : [{ attribute: 'position', direction: 'DESC' }],
       filter: [
         categoryFilter,
+        ...pageFilters,
         // Always add visibility filter to the request
         visibilityFilter,
         ...userFilters,
@@ -90,7 +94,7 @@ export default async function decorate(block) {
       pageSize,
       sort: searchState.sort,
       // Always add visibility filter to the request
-      filter: [visibilityFilter, ...userFilters],
+      filter: [visibilityFilter, ...pageFilters, ...userFilters],
     }).catch((e) => {
       console.error('Error searching for products', e);
     });
