@@ -13,3 +13,4 @@ tools/importer/**
 postinstall.js
 build.mjs
 tools/pdp-metadata/**
+docs/omnichannel/**
