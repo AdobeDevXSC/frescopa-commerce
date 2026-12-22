@@ -6,6 +6,7 @@
       "shopper-api": "https://1394629-956scarletgorilla-stage.adobeio-static.net/api/v1/web",
       "demo-id": "6d16357b-04b4-4cb3-8d44-c7b47f28966e",
       "commerce-assets-enabled": true,
+      "preconnect-origins": ["https://delivery-p127526-e1367718.adobeaemcloud.com"],
       "headers": {
         "cs": {
           "ac-view-id": "623ecb6b-b628-4a50-bb01-ba9ce774d3c4",
