@@ -10,17 +10,31 @@ export const PRODUCTS_FOLDER = 'products';
 export const SETTINGS_PATH = 'commerce/settings.json';
 export const SCHEMA_NAME = 'aco-product';
 
-// DA's HTML round trip turns numeric-looking strings ("12") into numbers; option ids are always strings.
+// DA's HTML round trip turns "true"/"12" into booleans/numbers. Option ids and attribute values are always strings.
+const stringAttributes = (list) => list?.map((a) => {
+  const out = { ...a };
+  if (a.value !== undefined && a.value !== null) out.value = String(a.value);
+  if (Array.isArray(a.values)) out.values = a.values.map(String);
+  return out;
+});
+
+const stringLocalizations = (list) => list?.map((l) => (l.attributes ? { ...l, attributes: stringAttributes(l.attributes) } : l));
+
 export function normalizeProduct(data) {
-  if (!data?.options && !data?.variants) return data;
-  return {
-    ...data,
-    options: data.options?.map((o) => ({ ...o, values: o.values?.map((v) => ({ ...v, id: String(v.id) })) })),
-    variants: data.variants?.map((v) => ({
+  if (!data) return data;
+  const out = { ...data };
+  if (data.attributes) out.attributes = stringAttributes(data.attributes);
+  if (data.localizations) out.localizations = stringLocalizations(data.localizations);
+  if (data.options) out.options = data.options.map((o) => ({ ...o, values: o.values?.map((v) => ({ ...v, id: String(v.id) })) }));
+  if (data.variants) {
+    out.variants = data.variants.map((v) => ({
       ...v,
+      ...(v.attributes && { attributes: stringAttributes(v.attributes) }),
+      ...(v.localizations && { localizations: stringLocalizations(v.localizations) }),
       optionValues: Object.fromEntries(Object.entries(v.optionValues || {}).map(([k, id]) => [k, String(id)])),
-    })),
-  };
+    }));
+  }
+  return out;
 }
 
 export function loadLocalCatalog(dir = SEED_DIR) {
