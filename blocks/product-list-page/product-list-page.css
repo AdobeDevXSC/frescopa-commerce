@@ -246,3 +246,8 @@
         justify-content: flex-end;
     }
 }
+
+/* Struck-through regular price: the drop-in's 0.5 opacity fails text contrast */
+.block.product-list-page .product-discovery-product-list .special-price-crossed {
+    opacity: 0.85;
+}
