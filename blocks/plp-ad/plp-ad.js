@@ -60,7 +60,8 @@ function buildAd(cfg) {
   link.className = `${AD_CLASS} ${AD_CLASS}--${cfg.theme}${cfg.image ? ` ${AD_CLASS}--image` : ''}`;
   if (cfg.link) {
     link.href = cfg.link;
-    link.setAttribute('aria-label', cfg.headline || cfg.text || 'Promotion');
+    // the visible headline/text is the accessible name; a differing aria-label breaks label-in-name
+    if (!cfg.headline && !cfg.text) link.setAttribute('aria-label', 'Promotion');
   }
   if (cfg.image) {
     const img = document.createElement('img');

@@ -126,7 +126,7 @@ export default async function decorate(block) {
 
     // View Facets Button
     UI.render(Button, {
-      children: labels.Global?.Filters,
+      children: labels.Global?.Filters || 'Filters',
       icon: Icon({ source: 'Burger' }),
       variant: 'secondary',
       onClick: () => {
@@ -144,7 +144,9 @@ export default async function decorate(block) {
           const { product, defaultImageProps } = ctx;
           const anchorWrapper = document.createElement('a');
           anchorWrapper.href = getProductLink(product.urlKey, product.sku);
-          anchorWrapper.setAttribute('aria-label', product.name || product.sku);
+          // The product name link below the image is the single accessible link
+          anchorWrapper.setAttribute('aria-hidden', 'true');
+          anchorWrapper.tabIndex = -1;
 
           const badge = getBadge(product);
           // The dropin re-renders the link's contents, so a badge sits beside the link
@@ -176,6 +178,14 @@ export default async function decorate(block) {
       },
     })($productList),
   ]);
+
+  // Card links wrapping visible text (price) must be named by that text (label-in-name)
+  const fixCardLinks = () => {
+    $productList.querySelectorAll('.dropin-product-item-card a[aria-label]').forEach((a) => {
+      if (a.textContent.trim()) a.removeAttribute('aria-label');
+    });
+  };
+  new MutationObserver(fixCardLinks).observe($productList, { childList: true, subtree: true });
 
   // Collapsible facets: click (or Enter/Space) on a facet title to fold it
   const toggleFacet = (header) => {

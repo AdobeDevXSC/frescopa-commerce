@@ -152,6 +152,12 @@
     text-decoration: none;
 }
 
+.block.product-list-page .dropin-product-item-card .dropin-price-range__from,
+.block.product-list-page .dropin-product-item-card .dropin-price-range__to,
+.block.product-list-page .dropin-product-item-card .dropin-price-range .dropin-price {
+    color: var(--ink);
+}
+
 .block.product-list-page .dropin-product-item-card .dropin-price {
     color: var(--teal);
     font-weight: 600;

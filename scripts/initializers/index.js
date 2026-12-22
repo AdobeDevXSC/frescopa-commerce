@@ -180,17 +180,6 @@ export default async function initializeDropins() {
 
     // Handle subsequent sign-in/sign-out changes after startup context is ready.
     events.on('authenticated', updateAuthContext);
-
-    import('./cart.js');
-
-    events.on('aem/lcp', async () => {
-      // Recaptcha
-      await import('@dropins/tools/recaptcha.js').then((recaptcha) => {
-        recaptcha.setEndpoint(CORE_FETCH_GRAPHQL);
-        recaptcha.enableLogger(true);
-        return recaptcha.setConfig();
-      });
-    }, { eager: true });
   };
 
   // re-initialize on prerendering changes
