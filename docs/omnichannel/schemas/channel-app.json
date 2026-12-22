@@ -1,0 +1,78 @@
+{
+  "name": "channel-app",
+  "schema": {
+    "type": "object",
+    "title": "App channel",
+    "properties": {
+      "title": {
+        "type": "string",
+        "title": "Title"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "x-semantic-type": "long-text"
+      },
+      "image": {
+        "type": "string",
+        "title": "Image"
+      },
+      "cta": {
+        "type": "object",
+        "title": "Call to action",
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "url": {
+            "type": "string",
+            "title": "URL"
+          }
+        }
+      },
+      "deeplink": {
+        "type": "string",
+        "title": "Deeplink"
+      },
+      "highlights": {
+        "type": "array",
+        "title": "Highlights",
+        "items": {
+          "type": "object",
+          "title": "Highlight",
+          "properties": {
+            "heading": {
+              "type": "string",
+              "title": "Heading"
+            },
+            "text": {
+              "type": "string",
+              "title": "Text",
+              "x-semantic-type": "long-text"
+            },
+            "image": {
+              "type": "string",
+              "title": "Image"
+            },
+            "link": {
+              "type": "string",
+              "title": "Link"
+            }
+          }
+        }
+      },
+      "sourcePage": {
+        "type": "string",
+        "title": "Source page"
+      },
+      "governanceRules": {
+        "type": "string",
+        "title": "Governance rules"
+      }
+    },
+    "required": [
+      "title"
+    ]
+  }
+}
