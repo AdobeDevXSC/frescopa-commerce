@@ -200,7 +200,6 @@ function warmCommerce() {
     ['preload', '/config.json', { as: 'fetch', crossOrigin: 'anonymous' }],
     ['modulepreload', `${window.hlx.codeBasePath}/scripts/commerce.js`],
     ['modulepreload', `${window.hlx.codeBasePath}/scripts/initializers/auth.js`],
-    ['modulepreload', `${window.hlx.codeBasePath}/scripts/initializers/cart.js`],
     ['modulepreload', `${window.hlx.codeBasePath}/scripts/initializers/pdp.js`],
     ['modulepreload', `${window.hlx.codeBasePath}/scripts/initializers/wishlist.js`],
   ];

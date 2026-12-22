@@ -152,6 +152,12 @@
     text-decoration: none;
 }
 
+.block.product-list-page .dropin-product-item-card .dropin-price-range__from,
+.block.product-list-page .dropin-product-item-card .dropin-price-range__to,
+.block.product-list-page .dropin-product-item-card .dropin-price-range .dropin-price {
+    color: var(--ink);
+}
+
 .block.product-list-page .dropin-product-item-card .dropin-price {
     color: var(--teal);
     font-weight: 600;
@@ -239,4 +245,9 @@
         display: flex;
         justify-content: flex-end;
     }
+}
+
+/* Struck-through regular price: the drop-in's 0.5 opacity fails text contrast */
+.block.product-list-page .product-discovery-product-list .special-price-crossed {
+    opacity: 0.85;
 }
