@@ -13,10 +13,12 @@ import {
 } from '../commerce.js';
 import { getMetadata } from '../aem.js';
 
-export const IMAGES_SIZES = {
-  width: 960,
-  height: 1191,
-};
+// Phones render the gallery at roughly 300-400 CSS px, so request a smaller rendition there.
+const isCompactViewport = window.matchMedia('(max-width: 899px)').matches;
+
+export const IMAGES_SIZES = isCompactViewport
+  ? { width: 640, height: 794 }
+  : { width: 960, height: 1191 };
 
 /**
  * Extracts the main product image URL from JSON-LD or meta tags

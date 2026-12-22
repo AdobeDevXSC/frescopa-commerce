@@ -1,7 +1,7 @@
 import { initializers } from '@dropins/tools/initializer.js';
 import { initialize, setEndpoint } from '@dropins/storefront-auth/api.js';
 import { getConfigValue } from '@dropins/tools/lib/aem/configs.js';
-import { initializeDropin } from './index.js';
+import { initializeDropin, getUserTokenCookie } from './index.js';
 import { CORE_FETCH_GRAPHQL, fetchPlaceholders } from '../commerce.js';
 
 await initializeDropin(async () => {
@@ -16,6 +16,8 @@ await initializeDropin(async () => {
     },
   };
 
-  // Initialize auth
-  return initializers.mountImmediately(initialize, { langDefinitions, adobeCommerceOptimizer: getConfigValue('adobe-commerce-optimizer') });
+  // Initialize auth. The ACO price book lookup is skipped for signed-out visitors: it blocks
+  // the catalog request chain and applySessionPriceBook() sets the guest price book at startup.
+  const adobeCommerceOptimizer = !!getConfigValue('adobe-commerce-optimizer') && !!getUserTokenCookie();
+  return initializers.mountImmediately(initialize, { langDefinitions, adobeCommerceOptimizer });
 })();

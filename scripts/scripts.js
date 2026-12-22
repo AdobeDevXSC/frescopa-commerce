@@ -204,13 +204,23 @@ function warmCommerce() {
     ['modulepreload', `${window.hlx.codeBasePath}/scripts/initializers/pdp.js`],
     ['modulepreload', `${window.hlx.codeBasePath}/scripts/initializers/wishlist.js`],
   ];
-  hints.forEach(([rel, href, attrs]) => {
+  const addHint = ([rel, href, attrs]) => {
     const link = document.createElement('link');
     link.rel = rel;
     link.href = href;
     Object.assign(link, attrs);
     document.head.append(link);
-  });
+  };
+  hints.forEach(addHint);
+
+  // Open the catalog and asset connections while the module graph loads
+  fetch('/config.json').then((resp) => resp.json()).then(({ public: { default: cfg } = {} }) => {
+    [cfg?.['commerce-endpoint'], ...(cfg?.['preconnect-origins'] || [])].forEach((url) => {
+      try {
+        addHint(['preconnect', new URL(url).origin, { crossOrigin: 'anonymous' }]);
+      } catch { /* ignore invalid entries */ }
+    });
+  }).catch(() => {});
 }
 
 /**
