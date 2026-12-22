@@ -17,6 +17,19 @@
   color: var(--background-color);
 }
 
+/* scrim keeps the heading and text readable over any photo */
+.hero:not(.arch)::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: color-mix(in oklch, var(--roast) 72%, transparent);
+}
+
+.hero:not(.arch) p {
+  color: var(--crema);
+}
+
 .hero:not(.arch) picture {
   position: absolute;
   z-index: -1;

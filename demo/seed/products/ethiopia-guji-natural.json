@@ -24,10 +24,6 @@
         "value": "Reserve"
       },
       {
-        "code": "badge",
-        "value": "Black Friday"
-      },
-      {
         "code": "roast_level",
         "value": "Light"
       },
@@ -167,10 +163,6 @@
           {
             "code": "on_sale",
             "value": "true"
-          },
-          {
-            "code": "badge",
-            "value": "Black Friday"
           }
         ]
       }
