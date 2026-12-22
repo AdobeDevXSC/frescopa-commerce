@@ -20,10 +20,6 @@
     ],
     "attributes": [
       {
-        "code": "badge",
-        "value": "Black Friday"
-      },
-      {
         "code": "roast_level",
         "value": "Medium"
       },
@@ -173,10 +169,6 @@
           {
             "code": "on_sale",
             "value": "false"
-          },
-          {
-            "code": "badge",
-            "value": "Black Friday"
           }
         ]
       }
