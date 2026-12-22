@@ -34,3 +34,17 @@ test('configurable fixtures: validate, expand and survive the DA structured-cont
   const back = normalizeProduct(convertHtmlToJson({ html }).json.data);
   assert.deepEqual(back, coffee);
 });
+
+test('seed products survive the DA round trip unchanged (booleans and numbers in attribute values)', async () => {
+  const { convertJsonToHtml, convertHtmlToJson } = await import('@adobe/da-sc-sdk');
+  const { normalizeProduct, loadLocalCatalog: load } = await import('../lib/catalog.mjs');
+  const { SEED_DIR } = await import('../lib/config.mjs');
+  const { products } = load(SEED_DIR);
+  const flagged = products.filter((p) => JSON.stringify(p.data).includes('"true"') || JSON.stringify(p.data).includes('"false"'));
+  assert.ok(flagged.length > 0);
+  assert.ok(products.some((p) => p.data.variants?.length));
+  for (const p of products) {
+    const { html } = convertJsonToHtml({ json: { metadata: { schemaName: 'aco-product' }, data: p.data } });
+    assert.deepEqual(normalizeProduct(convertHtmlToJson({ html }).json.data), p.data, p.path);
+  }
+});
